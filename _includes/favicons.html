@@ -1,0 +1,48 @@
+{% comment %}
+  Overrides Chirpy 7.6.0 _includes/favicons.html.
+  Do not link the theme gem's favicon.svg or favicon-96x96.png.
+  Tab and touch icons are the existing purple-face PNGs.
+  favicon.ico is regenerated from those PNGs so browsers that prefer ico
+  do not show the previous white pixel image.
+{% endcomment %}
+{% capture favicon_path %}{{ '/assets/img/favicons' | relative_url }}{% endcapture %}
+<script>
+(function () {
+  var root = document.documentElement;
+  var key = 'theme';
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved !== 'light' && saved !== 'dark') {
+    try {
+      localStorage.removeItem(key);
+      localStorage.removeItem('mode');
+      sessionStorage.removeItem(key);
+      sessionStorage.removeItem('mode');
+    } catch (e) {}
+    saved = null;
+    root.removeAttribute('data-mode');
+  } else {
+    /* data-bs-theme is applied later by Chirpy. Setting it before theme.min.js
+       makes Theme.isToggleable false and clears localStorage. */
+    root.setAttribute('data-mode', saved);
+  }
+  var mode = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var color = mode === 'dark' ? '#161923' : '#ffffff';
+  var nodes = document.getElementsByName('theme-color');
+  for (var i = nodes.length - 1; i >= 0; i--) {
+    nodes[i].parentNode.removeChild(nodes[i]);
+  }
+  var meta = document.createElement('meta');
+  meta.setAttribute('name', 'theme-color');
+  meta.setAttribute('content', color);
+  document.head.appendChild(meta);
+})();
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="{{ favicon_path }}/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ favicon_path }}/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="96x96" href="{{ favicon_path }}/raus0.png">
+<link rel="shortcut icon" href="{{ favicon_path }}/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ favicon_path }}/apple-touch-icon.png">
+{% if site.pwa.enabled %}
+  <link rel="manifest" href="{{ favicon_path }}/site.webmanifest">
+{% endif %}
