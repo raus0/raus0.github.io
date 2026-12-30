@@ -77,7 +77,6 @@ module TwilogCards
     html << %(<div class="twilog-timeline">\n)
     note = options[:metrics_note].to_s
     html << %(<p class="twilog-metrics-note">#{escape(note)}</p>\n) unless note.empty?
-    html << render_preamble(preamble)
     blocks.each do |block|
       case block[0]
       when :date
@@ -505,8 +504,9 @@ module TwilogCards
     end
     text = text.gsub(URL_RE) do |url|
       clean = url.sub(/[.,;:]+$/, "")
-      if (record = link_record(ctx, clean))
-        (ctx[:pending_links] ||= []) << record
+      link = link_record(ctx, clean)
+      if link
+        (ctx[:pending_links] ||= []) << link
         ""
       else
         url
@@ -989,8 +989,7 @@ end
 
 Jekyll::Hooks.register :posts, :pre_render do |post|
   config = post.site.config["twilog_cards"] || {}
-  only = config["only"]
-  next unless only.is_a?(Array) && TwilogCards.targeted?(post, only)
+  next unless TwilogCards.enabled_post?(post, config)
 
   post.data["twilog_raw"] = post.content.dup
 end
@@ -1005,11 +1004,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   css = "#{base}/assets/css/twilog-cards.css"
   avatar = account["avatar"].to_s
   avatar = "#{base}#{avatar}" if avatar.start_with?("/") && !avatar.start_with?(base)
-  data = post.site.data["twilog_quote_sources"] || {}
-  quotes = data["tweets"] || {}
-  embeds = post.site.data["twilog_embeds"] || {}
-  replies = post.site.data["twilog_replies"] || {}
-  reply_posts = replies["posts"] || {}
+  quotes, embeds, reply_posts, metrics_tweets, notes = TwilogCards.merged_catalogs(post.site)
   replies_by_time = {}
   reply_ids = {}
   reply_posts.each do |id, item|
@@ -1019,7 +1014,18 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     reply_ids[id] = true
     replies_by_time[record["time"]] = record if record["time"]
   end
-  metrics_data = post.site.data["twilog_metrics"] || {}
+  slug = post.data["slug"].to_s
+  match = slug.match(/\Atwilog(\d{2})(\d{2})\z/)
+  month_key = match ? "20#{match[1]}-#{match[2]}" : ""
+  year = match ? "20#{match[1]}" : ""
+  root_metrics = post.site.data["twilog_metrics"] || {}
+  note = if month_key == "2026-12"
+           root_metrics["note"].to_s
+         elsif replies_by_time.keys.any? { |time| time.start_with?(month_key) }
+           notes[year].to_s
+         else
+           ""
+         end
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
@@ -1030,16 +1036,21 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     embeds: embeds,
     replies_by_time: replies_by_time,
     reply_ids: reply_ids,
-    metrics: metrics_data["tweets"] || {},
-    metrics_note: metrics_data["note"].to_s,
+    metrics: metrics_tweets,
+    metrics_note: note,
     stats: stats
   })
-  counts = TwilogCards.verify!(raw, html, stats, post.data["slug"])
+  begin
+    counts = TwilogCards.verify!(raw, html, stats, slug)
+  rescue Jekyll::Errors::FatalException => e
+    Jekyll.logger.warn "Twilog cards:", "fallback #{slug}: #{e.message}"
+    next
+  end
   post.content = html
   post.data["twilog_index_text"] = TwilogCards.index_text(raw)
   source = counts[:source]
   actual = counts[:html]
-  Jekyll.logger.info "Twilog cards:", "#{post.data["slug"]} source posts=#{source[:posts]} images=#{source[:images]} links=#{source[:links]} quotes=#{source[:quotes]} retweets=#{source[:retweets]} html posts=#{actual[:posts]} images=#{actual[:images]} links=#{actual[:links]} quotes=#{actual[:quotes]} retweets=#{actual[:retweets]} added_quotes=#{stats[:added_quotes]} added_images=#{stats[:added_images]} hidden_links=#{stats[:hidden_links]}"
+  Jekyll.logger.info "Twilog cards:", "#{slug} source posts=#{source[:posts]} images=#{source[:images]} links=#{source[:links]} quotes=#{source[:quotes]} retweets=#{source[:retweets]} html posts=#{actual[:posts]} images=#{actual[:images]} links=#{actual[:links]} quotes=#{actual[:quotes]} retweets=#{actual[:retweets]} added_quotes=#{stats[:added_quotes]} added_images=#{stats[:added_images]} hidden_links=#{stats[:hidden_links]}"
 end
 
 module TwilogCards
@@ -1049,5 +1060,64 @@ module TwilogCards
     slug = post.data["slug"].to_s
     basename = File.basename(post.path.to_s, File.extname(post.path.to_s))
     only.map(&:to_s).any? { |item| item == slug || basename == item || basename.end_with?("-#{item}") }
+  end
+
+  def enabled_post?(post, config)
+    slug = post.data["slug"].to_s
+    only = config["only"]
+    return true if only.is_a?(Array) && targeted?(post, only)
+
+    match = slug.match(/\Atwilog(\d{2})(\d{2})\z/)
+    return false unless match
+
+    scope = post.site.data.dig("twilog_years", "20#{match[1]}", "scope")
+    return false unless scope.is_a?(Hash) && scope["enabled"]
+
+    !Array(scope["skip"]).map(&:to_s).include?(slug)
+  end
+
+  def merged_catalogs(site)
+    data = site.data
+    root_quotes = (data["twilog_quote_sources"] || {})["tweets"] || {}
+    root_embeds = data["twilog_embeds"] || {}
+    root_replies = (data["twilog_replies"] || {})["posts"] || {}
+    root_metrics = (data["twilog_metrics"] || {})["tweets"] || {}
+    quotes = root_quotes.dup
+    embeds = {
+      "youtube" => (root_embeds["youtube"] || {}).dup,
+      "links" => (root_embeds["links"] || {}).dup,
+      "youtube_dupes" => (root_embeds["youtube_dupes"] || {}).dup
+    }
+    replies = root_replies.dup
+    metrics = root_metrics.dup
+    notes = {}
+    years = data["twilog_years"]
+    if years.is_a?(Hash)
+      years.each do |year, bucket|
+        next unless bucket.is_a?(Hash)
+
+        merge_missing(quotes, bucket.dig("quotes", "tweets"))
+        embed = bucket["embeds"]
+        if embed.is_a?(Hash)
+          merge_missing(embeds["youtube"], embed["youtube"])
+          merge_missing(embeds["links"], embed["links"])
+          merge_missing(embeds["youtube_dupes"], embed["youtube_dupes"])
+        end
+        merge_missing(replies, bucket.dig("replies", "posts"))
+        metric = bucket["metrics"]
+        next unless metric.is_a?(Hash)
+
+        merge_missing(metrics, metric["tweets"])
+        note = metric["note"].to_s
+        notes[year.to_s] = note unless note.empty?
+      end
+    end
+    [quotes, embeds, replies, metrics, notes]
+  end
+
+  def merge_missing(into, extra)
+    return unless extra.is_a?(Hash)
+
+    extra.each { |key, value| into[key] = value unless into.key?(key) }
   end
 end
