@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "fxtwitter replying_to_status / id redirect",
-  "fetched_at": "2026-12-31T03:50:28+09:00",
+  "fetched_at": "2026-12-31T03:51:52+09:00",
   "posts": {
     "1344669852225556481": {
       "time": "2021-01-01T00:40:50",
@@ -20270,6 +20270,1006 @@
     },
     "1426569654571474949": {
       "time": "2021-08-15T00:41:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426570235474186245": {
+      "time": "2021-08-15T00:43:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426570649460363270": {
+      "time": "2021-08-15T00:45:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426571594088947712": {
+      "time": "2021-08-15T00:49:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426571287107817477": {
+      "time": "2021-08-15T00:47:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426571933601067009": {
+      "time": "2021-08-15T00:50:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426607997355102211": {
+      "time": "2021-08-15T03:13:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426608250057748481": {
+      "time": "2021-08-15T03:14:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426608620267970563": {
+      "time": "2021-08-15T03:16:14",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426608781174050819": {
+      "time": "2021-08-15T03:16:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426608989966508032": {
+      "time": "2021-08-15T03:17:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426610823506452480": {
+      "time": "2021-08-15T03:25:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426808682130546691": {
+      "time": "2021-08-15T16:31:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426883188303884288": {
+      "time": "2021-08-15T21:27:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426883294969225219": {
+      "time": "2021-08-15T21:27:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426917105593511941": {
+      "time": "2021-08-15T23:42:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1426949679397228551": {
+      "time": "2021-08-16T01:51:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427233828238548996": {
+      "time": "2021-08-16T20:40:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427406958538084357": {
+      "time": "2021-08-17T08:08:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427407070836387849": {
+      "time": "2021-08-17T08:09:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427233951819571205": {
+      "time": "2021-08-16T20:41:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427468766418399232": {
+      "time": "2021-08-17T12:14:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427468992113889282": {
+      "time": "2021-08-17T12:15:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427468938300956673": {
+      "time": "2021-08-17T12:14:50",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427567987469340680": {
+      "time": "2021-08-17T18:48:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427578116210249739": {
+      "time": "2021-08-17T19:28:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427580088556523522": {
+      "time": "2021-08-17T19:36:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427617740756373506": {
+      "time": "2021-08-17T22:06:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427629710683611148": {
+      "time": "2021-08-17T22:53:41",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427629774516756493": {
+      "time": "2021-08-17T22:53:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427618098668965892": {
+      "time": "2021-08-17T22:07:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427629810642309127": {
+      "time": "2021-08-17T22:54:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427630511585902600": {
+      "time": "2021-08-17T22:56:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427629923842338820": {
+      "time": "2021-08-17T22:54:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427631222780571649": {
+      "time": "2021-08-17T22:59:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427633063069114368": {
+      "time": "2021-08-17T23:07:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427635592800657415": {
+      "time": "2021-08-17T23:17:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427759718991237127": {
+      "time": "2021-08-18T07:30:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1427916324613750787": {
+      "time": "2021-08-18T17:52:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428303899262291970": {
+      "time": "2021-08-19T19:32:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428305214826635269": {
+      "time": "2021-08-19T19:37:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428304073195806724": {
+      "time": "2021-08-19T19:33:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428305347391856647": {
+      "time": "2021-08-19T19:38:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428306294310457345": {
+      "time": "2021-08-19T19:42:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428306138651525132": {
+      "time": "2021-08-19T19:41:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428337478264528902": {
+      "time": "2021-08-19T21:46:06",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428343391423668230": {
+      "time": "2021-08-19T22:09:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428344116606238724": {
+      "time": "2021-08-19T22:12:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428673813575659524": {
+      "time": "2021-08-20T20:02:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428695490988691461": {
+      "time": "2021-08-20T21:28:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428673928667418627": {
+      "time": "2021-08-20T20:03:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428696082729508866": {
+      "time": "2021-08-20T21:31:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428697293302112263": {
+      "time": "2021-08-20T21:35:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428698162009575429": {
+      "time": "2021-08-20T21:39:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428701909204955139": {
+      "time": "2021-08-20T21:54:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428703042484916227": {
+      "time": "2021-08-20T21:58:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428704742541205509": {
+      "time": "2021-08-20T22:05:29",
+      "author": "ampersand_xyz",
+      "self": false,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428704935315607554": {
+      "time": "2021-08-20T22:06:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428724154501517312": {
+      "time": "2021-08-20T23:22:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428974391971389441": {
+      "time": "2021-08-21T15:56:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428976803226341379": {
+      "time": "2021-08-21T16:06:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429006650560573444": {
+      "time": "2021-08-21T18:05:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428993306650808323": {
+      "time": "2021-08-21T17:12:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1428993431557218314": {
+      "time": "2021-08-21T17:12:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429013337761738756": {
+      "time": "2021-08-21T18:31:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429019220373766147": {
+      "time": "2021-08-21T18:55:06",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429018832593580041": {
+      "time": "2021-08-21T18:53:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429019075162693641": {
+      "time": "2021-08-21T18:54:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429026637060861961": {
+      "time": "2021-08-21T19:24:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429032825517318147": {
+      "time": "2021-08-21T19:49:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429045198915477508": {
+      "time": "2021-08-21T20:38:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429045665850482699": {
+      "time": "2021-08-21T20:40:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429060820760023049": {
+      "time": "2021-08-21T21:40:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429061788390232066": {
+      "time": "2021-08-21T21:44:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429081736344788993": {
+      "time": "2021-08-21T23:03:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429110639952240648": {
+      "time": "2021-08-22T00:58:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429083428213776385": {
+      "time": "2021-08-21T23:10:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429111241662877697": {
+      "time": "2021-08-22T01:00:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429111691011256331": {
+      "time": "2021-08-22T01:02:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429111295396044812": {
+      "time": "2021-08-22T01:00:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429112602190225412": {
+      "time": "2021-08-22T01:06:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429112850996338691": {
+      "time": "2021-08-22T01:07:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429113652548804619": {
+      "time": "2021-08-22T01:10:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429113997450563584": {
+      "time": "2021-08-22T01:11:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429114434702647303": {
+      "time": "2021-08-22T01:13:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429114935229837316": {
+      "time": "2021-08-22T01:15:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429114698205515780": {
+      "time": "2021-08-22T01:14:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429314169946341378": {
+      "time": "2021-08-22T14:27:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429319889030844425": {
+      "time": "2021-08-22T14:49:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429320557049225223": {
+      "time": "2021-08-22T14:52:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429324498931621892": {
+      "time": "2021-08-22T15:08:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429323667989696516": {
+      "time": "2021-08-22T15:04:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429460764465586176": {
+      "time": "2021-08-23T00:09:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429471191756984323": {
+      "time": "2021-08-23T00:51:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429471309830836226": {
+      "time": "2021-08-23T00:51:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429477511017033736": {
+      "time": "2021-08-23T01:16:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429484239230181381": {
+      "time": "2021-08-23T01:42:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429484291814158342": {
+      "time": "2021-08-23T01:43:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429484447083106311": {
+      "time": "2021-08-23T01:43:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429785697305591818": {
+      "time": "2021-08-23T21:40:49",
+      "author": "akatsuki_x69",
+      "self": false,
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "1429785734236442629": {
+      "time": "2021-08-23T21:40:57",
       "author": "rauszero",
       "self": true,
       "status": "not_found",

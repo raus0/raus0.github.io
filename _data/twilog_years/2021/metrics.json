@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "fxtwitter",
-  "fetched_at": "2026-12-31T03:50:28+09:00",
+  "fetched_at": "2026-12-31T03:51:52+09:00",
   "note": "リプライ・リツイート・いいね・ブックマークは2026年12月31日時点の公開数です",
   "tweets": {
     "1344669852225556481": {
@@ -5227,6 +5227,70 @@
       "likes": 0,
       "bookmarks": 0,
       "resolved_id": "1426569054035214336"
+    },
+    "1427406958538084357": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1427406958538084357"
+    },
+    "1427407070836387849": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1427407070836387849"
+    },
+    "1427233951819571205": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1427233951819571205"
+    },
+    "1427468766418399232": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1427468766418399232"
+    },
+    "1428305214826635269": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1428305214826635269"
+    },
+    "1429006650560573444": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1429006650560573444"
+    },
+    "1429013337761738756": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1429013337761738756"
+    },
+    "1429019220373766147": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1429019220373766147"
     }
   }
 }
