@@ -1,7 +1,7 @@
 # Bundler cache
 .bundle
 vendor
-Gemfile.lock
+# Gemfile.lock is tracked so the theme version does not change on every build.
 
 # Jekyll cache
 .jekyll-cache

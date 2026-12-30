@@ -1,0 +1,122 @@
+{% comment %}
+  Chirpy 7.6.0 leaves this hook empty at the end of head.html.
+  The shipped script stores light/dark/system on data-bs-theme, while this
+  site's CSS still switches with data-mode. Keep the two attributes in sync
+  and turn the dropdown into an immediate light/dark button.
+{% endcomment %}
+<style>
+  #mode-toggle + .dropdown-menu { display: none !important; }
+  #mode-toggle > i { display: none !important; }
+  html[data-mode='light'] #mode-toggle > i[data-theme-mode='light'],
+  html[data-mode='dark'] #mode-toggle > i[data-theme-mode='dark'] { display: block !important; }
+  @media (prefers-color-scheme: light) {
+    html:not([data-mode]) #mode-toggle > i[data-theme-mode='light'] { display: block !important; }
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-mode]) #mode-toggle > i[data-theme-mode='dark'] { display: block !important; }
+  }
+</style>
+<script>
+(function () {
+  var COLORS = { light: '#ffffff', dark: '#161923' };
+
+  function systemMode() {
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+
+  function explicitMode() {
+    var mode = document.documentElement.getAttribute('data-mode');
+    return mode === 'light' || mode === 'dark' ? mode : null;
+  }
+
+  function resolvedMode() {
+    return explicitMode() || systemMode();
+  }
+
+  function applyChrome(mode) {
+    var nodes = document.getElementsByName('theme-color');
+    if (!nodes.length) {
+      var created = document.createElement('meta');
+      created.setAttribute('name', 'theme-color');
+      document.head.appendChild(created);
+      nodes = document.getElementsByName('theme-color');
+    }
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].removeAttribute('media');
+      nodes[i].setAttribute('content', COLORS[mode]);
+    }
+  }
+
+  function syncButton() {
+    var button = document.getElementById('mode-toggle');
+    if (!button) return;
+    var resolved = resolvedMode();
+    var next = resolved === 'dark' ? 'light' : 'dark';
+    button.removeAttribute('data-bs-toggle');
+    button.setAttribute('aria-haspopup', 'false');
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-pressed', resolved === 'dark' ? 'true' : 'false');
+    button.setAttribute('aria-label', next === 'dark' ? 'ダーク表示に切り替える' : 'ライト表示に切り替える');
+    var menu = button.nextElementSibling;
+    if (menu && menu.classList.contains('dropdown-menu')) {
+      menu.hidden = true;
+      menu.setAttribute('aria-hidden', 'true');
+    }
+  }
+
+  function applyExplicit(mode) {
+    var root = document.documentElement;
+    root.setAttribute('data-mode', mode);
+    root.setAttribute('data-bs-theme', mode);
+    root.setAttribute('data-theme-persisted', '');
+    try { localStorage.setItem('theme', mode); } catch (e) {}
+    if (window.Theme && typeof Theme.update === 'function') {
+      try { Theme.update(mode); } catch (e) {}
+    }
+    root.setAttribute('data-mode', mode);
+    root.setAttribute('data-bs-theme', mode);
+    applyChrome(mode);
+    syncButton();
+  }
+
+  function boot() {
+    var explicit = explicitMode();
+    if (!explicit) {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-mode', saved);
+          document.documentElement.setAttribute('data-bs-theme', saved);
+          document.documentElement.setAttribute('data-theme-persisted', '');
+        }
+      } catch (e) {}
+    }
+    applyChrome(resolvedMode());
+    syncButton();
+    var button = document.getElementById('mode-toggle');
+    if (button && button.getAttribute('data-mode-bound') !== '1') {
+      button.setAttribute('data-mode-bound', '1');
+      button.addEventListener('click', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        applyExplicit(resolvedMode() === 'dark' ? 'light' : 'dark');
+      }, true);
+    }
+    var media = window.matchMedia('(prefers-color-scheme: dark)');
+    if (!media.__themeChromeBound) {
+      media.__themeChromeBound = true;
+      media.addEventListener('change', function () {
+        if (explicitMode()) return;
+        applyChrome(systemMode());
+        syncButton();
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();
+</script>
