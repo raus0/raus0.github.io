@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "source": "fxtwitter public tweet lookup",
+  "fetched_at": "2026-12-31T00:01:00+09:00",
+  "tweets": {
+    "1372823402281459715": {
+      "id": "1372823402281459715",
+      "handle": "sem_sep",
+      "name": "SQUARE ENIX MUSIC",
+      "date": "2021年3月19日",
+      "text": "あなたと一緒に旅した、あのメロディ。\nPiano Collections FINAL FANTASY CRYSTAL CHRONICLES\n\n📢収録曲いよいよ公開！！\nトラックリストと試聴音源を商品HPに掲載しました。\n商品HP🌐 https://sqex.to/ffcc_arr\n\n試聴PVフルバージョンはこちら\n📎 https://youtu.be/Y6shKkaeoCc\n\n#FFCC #クリクロ",
+      "url": "https://twitter.com/sem_sep/status/1372823402281459715",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/Ew07FBXVEAEI_ji.jpg",
+        "url": "https://twitter.com/sem_sep/status/1372823402281459715/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1374787748071010304": {
+      "id": "1374787748071010304",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1422150685299298304": {
+      "id": "1422150685299298304",
+      "handle": "NazologyInfo",
+      "name": "ナゾロジー@科学ニュースメディア",
+      "date": "2021年8月2日",
+      "text": "創造的な人は「意味の遠い単語を組み合わせる」のが得意と明らかに\nhttps://nazology.net/archives/93854\n\nクリエイティブな才能を数値化できました。ハーバード大が作成したテストで「意味が離れていると思う単語」を書くだけで計測できます。例えば「エビと半導体」など。みなさんが思いつく単語も教えて下さい",
+      "url": "https://twitter.com/NazologyInfo/status/1422150685299298304",
+      "images": [
+        "https://pbs.twimg.com/media/E7xeZ0YUYAEr2Y8.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1425505817827151872": {
+      "id": "1425505817827151872",
+      "handle": "github",
+      "name": "GitHub",
+      "date": "2021年8月12日",
+      "text": "🤫  New shortcut: Press . on any GitHub repo.",
+      "url": "https://twitter.com/github/status/1425505817827151872",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/E8hp-_MWEAQRYeB.jpg",
+        "url": "https://twitter.com/github/status/1425505817827151872/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1408552481433407493": {
+      "id": "1408552481433407493",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1425679546200727554": {
+      "id": "1425679546200727554",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "505686403053674496": {
+      "id": "505686403053674496",
+      "handle": "oshiroi_you",
+      "name": "王月よう🐺乙女人狼完結⑦11/17",
+      "date": "2014年8月30日",
+      "text": "エンジニアに作業中話しかけていいタイミングを聞いたら大体こんな感じだったんだけど、プログラムに限らず作業中ってみんなこんな感じなのかもしれない。",
+      "url": "https://twitter.com/oshiroi_you/status/505686403053674496",
+      "images": [
+        "https://pbs.twimg.com/media/BwSPGdrCIAAGznl.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    }
+  }
+}
