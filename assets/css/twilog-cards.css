@@ -22,9 +22,6 @@
   margin: 0.85rem 0 0.35rem;
 }
 .twilog-post {
-  display: grid;
-  grid-template-columns: 46px minmax(0, 1fr);
-  column-gap: 0.75rem;
   margin: 0;
   padding: 0.7rem 0.1rem 0.55rem;
   border: 0;
@@ -32,26 +29,6 @@
   border-radius: 0;
   min-width: 0;
   background: transparent;
-}
-.twilog-post[data-kind="rt"],
-.twilog-post[data-kind="raw"] {
-  grid-template-columns: minmax(0, 1fr);
-}
-.twilog-avatar {
-  width: 46px;
-  height: 46px;
-  margin-top: 2px;
-  display: grid;
-  place-items: center;
-  background: color-mix(in srgb, currentColor 28%, transparent);
-  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
-}
-.twilog-avatar-face {
-  display: block;
-  width: calc(100% - 2px);
-  height: calc(100% - 2px);
-  background: #fff url("/assets/img/favicons/raus0.png") center / 68% no-repeat;
-  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
 }
 .twilog-main,
 .twilog-body,
@@ -82,6 +59,9 @@
 .twilog-quote-date,
 .twilog-dot {
   font-size: 15px;
+}
+.twilog-time-short {
+  display: none;
 }
 .twilog-rt-label {
   margin: 0 0 0.15rem;
@@ -123,15 +103,40 @@
 }
 @media (max-width: 575.98px) {
   .twilog-timeline {
+    contain: inline-size;
+    width: 100%;
     max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
   }
-  .twilog-post {
-    grid-template-columns: 40px minmax(0, 1fr);
-    column-gap: 0.65rem;
-    padding-top: 0.65rem;
+  .twilog-post,
+  .twilog-main,
+  .twilog-head {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
-  .twilog-avatar {
-    width: 40px;
-    height: 40px;
+  .twilog-head {
+    flex-wrap: nowrap;
+    gap: 0.2rem 0.28rem;
+  }
+  .twilog-name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .twilog-handle,
+  .twilog-time,
+  .twilog-quote-date,
+  .twilog-dot {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+  .twilog-time-full {
+    display: none;
+  }
+  .twilog-time-short {
+    display: inline;
   }
 }

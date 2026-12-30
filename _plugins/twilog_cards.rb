@@ -182,7 +182,6 @@ module TwilogCards
 
   def article(kind, options, date, time, lines, name:, handle:, avatar: nil, label: false)
     html = +%(<article class="twilog-post" data-kind="#{kind}">\n)
-    html << %(<div class="twilog-avatar" aria-hidden="true"><span class="twilog-avatar-face"></span></div>\n) if avatar && kind == "post"
     html << %(<div class="twilog-main">\n)
     html << %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n) if label
     html << render_identity(name, handle, date, time)
@@ -195,7 +194,7 @@ module TwilogCards
   def article_raw(lines, date, time)
     html = +%(<article class="twilog-post" data-kind="raw">\n<div class="twilog-main">\n<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines))
-    html << %(<p><time datetime="#{escape_attr(datetime_value(date, time))}">#{escape(visible_time(date, time))}</time></p>\n)
+    html << %(<p><time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{time_markup(date, time)}</time></p>\n)
     html << "</div>\n</div>\n</article>\n"
     html
   end
@@ -205,7 +204,7 @@ module TwilogCards
     html << %(<span class="twilog-name">#{escape(name)}</span>) unless name.to_s.empty?
     html << %(<span class="twilog-handle">@#{escape(handle)}</span>) unless handle.to_s.empty?
     html << %(<span class="twilog-dot" aria-hidden="true">·</span>) if name.to_s != "" || handle.to_s != ""
-    html << %(<time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{escape(visible_time(date, time))}</time>)
+    html << %(<time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{time_markup(date, time)}</time>)
     html << "</header>\n"
     html
   end
@@ -373,13 +372,21 @@ module TwilogCards
   end
 
   def visible_time(date, time)
+    full, _short = time_texts(date, time)
+    full
+  end
+
+  def time_markup(date, time)
+    full, short = time_texts(date, time)
+    %(<span class="twilog-time-full">#{escape(full)}</span><span class="twilog-time-short">#{escape(short)}</span>)
+  end
+
+  def time_texts(date, time)
     clock = time.to_s.sub(/:\d{2}\z/, "")
-    return clock if date.nil?
+    day = date && date["iso"].to_s.split("-")
+    return [clock, clock] unless day && day.length == 3
 
-    day = date["iso"].to_s.split("-")
-    return clock unless day.length == 3
-
-    "#{day[0]}年#{day[1]}月#{day[2]}日 #{clock}"
+    ["#{day[0]}年#{day[1]}月#{day[2]}日 #{clock}", "#{day[0]}/#{day[1]}/#{day[2]} #{clock}"]
   end
 
   def drop_nonblank(lines, count)
