@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "source": "fxtwitter",
+  "fetched_at": "2026-12-31T00:01:00+09:00",
+  "note": "リプライ・リツイート・いいね・ブックマークは2026年12月31日時点の公開数です",
+  "tweets": {
+    "1212025636815925250": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 5,
+      "bookmarks": 0,
+      "resolved_id": "1212025636815925250"
+    },
+    "1212211737681788928": {
+      "status": "ok",
+      "replies": 2,
+      "retweets": 87,
+      "likes": 299,
+      "bookmarks": 7,
+      "resolved_id": "1211973330426724352"
+    },
+    "1211973330426724352": {
+      "status": "ok",
+      "replies": 2,
+      "retweets": 87,
+      "likes": 299,
+      "bookmarks": 7,
+      "resolved_id": "1211973330426724352"
+    },
+    "1212211782225317888": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1212211782225317888"
+    },
+    "1212411548141899776": {
+      "status": "ok",
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1212411548141899776"
+    },
+    "1212662536417341441": {
+      "status": "ok",
+      "replies": 37,
+      "retweets": 15620,
+      "likes": 46600,
+      "bookmarks": 822,
+      "resolved_id": "1212332685537861632"
+    },
+    "1212332685537861632": {
+      "status": "ok",
+      "replies": 37,
+      "retweets": 15620,
+      "likes": 46600,
+      "bookmarks": 822,
+      "resolved_id": "1212332685537861632"
+    },
+    "1213725899310239746": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1213725899310239746"
+    },
+    "1214492328427020288": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1214492328427020288"
+    },
+    "1215297938005430277": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1215297938005430277"
+    },
+    "1216644706513252353": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1216644706513252353"
+    },
+    "1219993458795876352": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1219993458795876352"
+    },
+    "1220342783564599296": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1220342783564599296"
+    },
+    "1220674159946022912": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1220674159946022912"
+    },
+    "1221050098492116992": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1221050098492116992"
+    },
+    "1221063927900979205": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1221063927900979205"
+    },
+    "1221450177627574272": {
+      "status": "ok",
+      "replies": 32,
+      "retweets": 7511,
+      "likes": 33273,
+      "bookmarks": 1041,
+      "resolved_id": "1221424564850196480"
+    },
+    "1221424564850196480": {
+      "status": "ok",
+      "replies": 32,
+      "retweets": 7511,
+      "likes": 33273,
+      "bookmarks": 1041,
+      "resolved_id": "1221424564850196480"
+    },
+    "1222160299714732032": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1222160299714732032"
+    },
+    "1222155948208214019": {
+      "status": "ok",
+      "replies": 5,
+      "retweets": 948,
+      "likes": 5122,
+      "bookmarks": 46,
+      "resolved_id": "1221781317542531072"
+    },
+    "1221781317542531072": {
+      "status": "ok",
+      "replies": 5,
+      "retweets": 948,
+      "likes": 5122,
+      "bookmarks": 46,
+      "resolved_id": "1221781317542531072"
+    },
+    "1221450213417574400": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1221450213417574400"
+    },
+    "1222794856759562240": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1222794856759562240"
+    },
+    "1222701987008958464": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1222701987008958464"
+    },
+    "1222795739220213761": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1222795739220213761"
+    },
+    "1222960897418612736": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 5,
+      "bookmarks": 0,
+      "resolved_id": "1222960897418612736"
+    },
+    "1223604850459475968": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1223604850459475968"
+    },
+    "1223977646628859904": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1223977646628859904"
+    },
+    "1226123032369885184": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1226123032369885184"
+    },
+    "1226254071423614976": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1226254071423614976"
+    },
+    "1229241941268713472": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1229241941268713472"
+    },
+    "1234066021482319872": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1234066021482319872"
+    },
+    "1234473549894537216": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1234473549894537216"
+    },
+    "1235210392432869376": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1235210392432869376"
+    },
+    "1238146162948837377": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238146162948837377"
+    },
+    "1238144384912068609": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238144384912068609"
+    },
+    "1238296660406439937": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238296660406439937"
+    },
+    "1238304636747927552": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238304636747927552"
+    },
+    "1238305499113652224": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238305499113652224"
+    },
+    "1238306891958071301": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238306891958071301"
+    },
+    "1238306729684652032": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238306729684652032"
+    },
+    "1238305743553449984": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238305743553449984"
+    },
+    "1238311511753277440": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238311511753277440"
+    },
+    "1238308562025115648": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238308562025115648"
+    },
+    "1238311642833629185": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238311642833629185"
+    },
+    "1238310398450749441": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 1,
+      "likes": 6,
+      "bookmarks": 0,
+      "resolved_id": "1238308181912080386"
+    },
+    "1238308181912080386": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 1,
+      "likes": 6,
+      "bookmarks": 0,
+      "resolved_id": "1238308181912080386"
+    },
+    "1238312285271031808": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238312285271031808"
+    },
+    "1238312731960152064": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238312731960152064"
+    },
+    "1238825819528560641": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238825819528560641"
+    },
+    "1238321058702217216": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "resolved_id": "1238321058702217216"
+    },
+    "1238827304714817537": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238827304714817537"
+    },
+    "1238827363665760256": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1238827363665760256"
+    },
+    "1240098202155487233": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "resolved_id": "1240098202155487233"
+    },
+    "1243873737096589315": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1243873737096589315"
+    },
+    "1244975619311431692": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1244975619311431692"
+    },
+    "1245365003156246529": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1245365003156246529"
+    },
+    "1245818415719141377": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1245818415719141377"
+    },
+    "1247126747016867841": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1247126747016867841"
+    },
+    "1248235092914257920": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1248235092914257920"
+    },
+    "1249331239435132928": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1249331239435132928"
+    },
+    "1250740952425091072": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "resolved_id": "1250740952425091072"
+    },
+    "1254330146238001152": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1254330146238001152"
+    },
+    "1257561615894851584": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1257561615894851584"
+    },
+    "1260548381136400384": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1260548381136400384"
+    },
+    "1267471234284941312": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "resolved_id": "1267471234284941312"
+    },
+    "1282297359511089152": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1282297359511089152"
+    },
+    "1282301926424469504": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1282301926424469504"
+    },
+    "1282302798772617216": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1282302798772617216"
+    },
+    "1282332452443176960": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1282332452443176960"
+    },
+    "1283408391499464704": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1283408391499464704"
+    },
+    "1284628410346508289": {
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "1284628410346508289"
+    }
+  }
+}
