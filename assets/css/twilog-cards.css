@@ -80,6 +80,9 @@
   border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
   border-radius: 16px;
 }
+.twilog-timeline a.anchor {
+  display: none;
+}
 .twilog-embed {
   margin: 0.35rem 0 0.45rem;
 }
