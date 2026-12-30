@@ -75,18 +75,22 @@ module TwilogCards
     html = +""
     html << %(<link rel="stylesheet" href="#{escape_attr(options[:css])}">\n) if options[:css]
     html << %(<div class="twilog-timeline">\n)
-    note = options[:metrics_note].to_s
-    html << %(<p class="twilog-metrics-note">#{escape(note)}</p>\n) unless note.empty?
+    body = +""
     blocks.each do |block|
       case block[0]
       when :date
-        html << render_date(block[1])
+        body << render_date(block[1])
       when :post
-        html << render_post(block[1], block[2], block[3], options)
+        body << render_post(block[1], block[2], block[3], options)
       when :loose
-        html << render_loose(block[1], options)
+        body << render_loose(block[1], options)
       end
     end
+    note = options[:metrics_note].to_s
+    if !note.empty? && body.include?('class="twilog-count"')
+      html << %(<p class="twilog-metrics-note">#{escape(note)}</p>\n)
+    end
+    html << body
     html << "</div>\n"
     html
   end
@@ -1021,10 +1025,8 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   root_metrics = post.site.data["twilog_metrics"] || {}
   note = if month_key == "2026-12"
            root_metrics["note"].to_s
-         elsif replies_by_time.keys.any? { |time| time.start_with?(month_key) }
-           notes[year].to_s
          else
-           ""
+           notes[year].to_s
          end
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
