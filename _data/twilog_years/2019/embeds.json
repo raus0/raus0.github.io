@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "source": "youtube oembed and open graph",
+  "youtube": {
+    "B9wvTuDC-H0": {
+      "id": "B9wvTuDC-H0",
+      "title": "Bring Me The Horizon - Ludens (Official Video)",
+      "author": "BMTHOfficialVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/B9wvTuDC-H0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B9wvTuDC-H0",
+      "status": "ok",
+      "reason": ""
+    },
+    "BCND-L3dlTE": {
+      "id": "BCND-L3dlTE",
+      "title": "Pokémon Blaze Red - Rival Tom Battle Theme (Version 1)",
+      "author": "Mixeli",
+      "thumbnail": "https://i.ytimg.com/vi/BCND-L3dlTE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BCND-L3dlTE",
+      "status": "ok",
+      "reason": ""
+    },
+    "VglYtY9kijY": {
+      "id": "VglYtY9kijY",
+      "title": "Uma sombra....",
+      "author": "Derlo",
+      "thumbnail": "https://i.ytimg.com/vi/VglYtY9kijY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VglYtY9kijY",
+      "status": "ok",
+      "reason": ""
+    },
+    "ch13bq3cDXw": {
+      "id": "ch13bq3cDXw",
+      "title": "Kingdom Hearts | Utada Hikaru - Final Distance M-Flow Remix",
+      "author": "Tim F",
+      "thumbnail": "https://i.ytimg.com/vi/ch13bq3cDXw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ch13bq3cDXw",
+      "status": "ok",
+      "reason": ""
+    }
+  },
+  "links": {
+    "http://katzplus.com/mac/macbook-pro-%E3%81%AE-us%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%92-vmware-fusion-%E3%81%AB%E8%BC%89%E3%81%A3%E3%81%9F-windows7-%E3%81%AB%E6%AD%A3%E3%81%97%E3%81%8F%E8%AA%8D%E8%AD%98/": {
+      "url": "http://katzplus.com/mac/macbook-pro-%E3%81%AE-us%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%92-vmware-fusion-%E3%81%AB%E8%BC%89%E3%81%A3%E3%81%9F-windows7-%E3%81%AB%E6%AD%A3%E3%81%97%E3%81%8F%E8%AA%8D%E8%AD%98/",
+      "title": "MacBook Pro の USキーボードを VMware Fusion に載った Windows7 に正しく認識させる – katz+",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "http://matagotch.hatenablog.com/entry/gocoedit": {
+      "url": "http://matagotch.hatenablog.com/entry/gocoedit",
+      "title": "Textasticを超えたiPad用テキストエディタ「GoCoEdit」で快適プログラミング - YDブログ",
+      "thumbnail": "https://cdn.image.st-hatena.com/image/scale/b29944a8a30c7a3e43c88457c97cd6554e96c4ca/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmatagotch%2F20170622%2F20170622210619.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "http://problemkaputt.de/gba.htm#debug": {
+      "url": "http://problemkaputt.de/gba.htm#debug",
+      "title": "no$gba - nocash gameboy advance / nintendo ds / dsi emulator",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "http://web.wakayama-u.ac.jp/~takehiko/honkarac/elde/strfunctions.htm": {
+      "url": "http://web.wakayama-u.ac.jp/~takehiko/honkarac/elde/strfunctions.htm",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "http://www.ntv.co.jp/gyoten/backnumber/article/20190827_01.html": {
+      "url": "http://www.ntv.co.jp/gyoten/backnumber/article/20190827_01.html",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 404"
+    },
+    "http://www9.plala.or.jp/sgwr-t/c/sec09.html": {
+      "url": "http://www9.plala.or.jp/sgwr-t/c/sec09.html",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "http://yellow.ribbon.to/~joke/joketop.html": {
+      "url": "http://yellow.ribbon.to/~joke/joketop.html",
+      "title": "�A�����J���E�W���[�N�W",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://backlog.com/ja/git-tutorial/stepup/14/": {
+      "url": "https://backlog.com/ja/git-tutorial/stepup/14/",
+      "title": "pull｜サル先生のGit入門【プロジェクト管理ツールBacklog】",
+      "thumbnail": "https://git-tutorial.backlog.com/site_image.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://blog.hiros-dot.net/?p=1122": {
+      "url": "https://blog.hiros-dot.net/?p=1122",
+      "title": "[Tips][OpenFileDialog] ダイアログの表示と選択されたファイルの取得",
+      "thumbnail": "http://blog.hiros-dot.net/wp-content/uploads/2019/11/HIROSNET_EyeCatch.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://dev.infohub.cc/install-vs2019/": {
+      "url": "https://dev.infohub.cc/install-vs2019/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://dic.nicovideo.jp/a/%E3%83%8F%E3%83%83%E3%82%AF%E3%83%AD%E3%83%A0": {
+      "url": "https://dic.nicovideo.jp/a/%E3%83%8F%E3%83%83%E3%82%AF%E3%83%AD%E3%83%A0",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    "https://gist.github.com/raus0/0bdb08450ec3f28439604c382252bb62": {
+      "url": "https://gist.github.com/raus0/0bdb08450ec3f28439604c382252bb62",
+      "title": "titleani3.asm",
+      "thumbnail": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/Gamer2020/Unofficial_XSE/releases": {
+      "url": "https://github.com/Gamer2020/Unofficial_XSE/releases",
+      "title": "Releases · Gamer2020/Unofficial_XSE",
+      "thumbnail": "https://opengraph.githubassets.com/53a109940375d48c7e8404bbf178da4dd3d9de08def4249678272db3a93be57a/Gamer2020/Unofficial_XSE",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/SiD3W4y/binja-toolkit": {
+      "url": "https://github.com/SiD3W4y/binja-toolkit",
+      "title": "GitHub - SiD3W4y/binja-toolkit: Personal scripts for binary ninja",
+      "thumbnail": "https://opengraph.githubassets.com/2662e93394cb6b77b22cda5b939d6d63ae7ffc133e3a6ebb4dc68fcf29789faa/SiD3W4y/binja-toolkit",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/0cf242bf7e2a22af48bebe03bc6eadf02faf291f": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/0cf242bf7e2a22af48bebe03bc6eadf02faf291f",
+      "title": "first commit · raus0/Script_Editor_Reverse@0cf242b",
+      "thumbnail": "https://opengraph.githubassets.com/5e85b432f49ace6901ed5330427fcb41ce584b911ccc7d0afc46c059661c8654/raus0/Script_Editor_Reverse/commit/0cf242bf7e2a22af48bebe03bc6eadf02faf291f",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/136b151314c6f0a1eb3b45173d767b664e0a712b": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/136b151314c6f0a1eb3b45173d767b664e0a712b",
+      "title": "movement.xml · raus0/Script_Editor_Reverse@136b151",
+      "thumbnail": "https://opengraph.githubassets.com/70fa26de63e5077c881562e1a72d58c110ccb66ba1adfbe20b9023480df3928e/raus0/Script_Editor_Reverse/commit/136b151314c6f0a1eb3b45173d767b664e0a712b",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/2b4fc21d1d7e04b562b920ccbd946fc1786dbe27": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/2b4fc21d1d7e04b562b920ccbd946fc1786dbe27",
+      "title": "条件式(非等価) 演算子を論理積に変更 · raus0/Script_Editor_Reverse@2b4fc21",
+      "thumbnail": "https://opengraph.githubassets.com/bedb0bed1deafa4be390b45a7560295d3c18c729648d0fe25b8fb7f33b674af5/raus0/Script_Editor_Reverse/commit/2b4fc21d1d7e04b562b920ccbd946fc1786dbe27",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/2e82c94235a88de9b3f12d64fa71b4795b2fe4d4": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/2e82c94235a88de9b3f12d64fa71b4795b2fe4d4",
+      "title": "仕様改変 イベントとセリフを纏めて分離 · raus0/Script_Editor_Reverse@2e82c94",
+      "thumbnail": "https://opengraph.githubassets.com/811ea5cfccdf1cab7075e53488c8ad8546e9bb7ede96c33060b884665d7dedbc/raus0/Script_Editor_Reverse/commit/2e82c94235a88de9b3f12d64fa71b4795b2fe4d4",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/39b10491b92f5c58e6fceccdd6f92abee624950e": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/39b10491b92f5c58e6fceccdd6f92abee624950e",
+      "title": "FC XX 漢字対応 · raus0/Script_Editor_Reverse@39b1049",
+      "thumbnail": "https://opengraph.githubassets.com/1d1c9856f6f45dddea9f124ede5b527c21e59efae8d9c7dcf8ebff9b86affac1/raus0/Script_Editor_Reverse/commit/39b10491b92f5c58e6fceccdd6f92abee624950e",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/61b346c7625a2a19c7e29c573b7d421cc732ad20": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/61b346c7625a2a19c7e29c573b7d421cc732ad20",
+      "title": "微修正(人) · raus0/Script_Editor_Reverse@61b346c",
+      "thumbnail": "https://opengraph.githubassets.com/22d78d97232d4b6e13833ac5248d286ae423ae435c53743d2eedfc1e676e1e1f/raus0/Script_Editor_Reverse/commit/61b346c7625a2a19c7e29c573b7d421cc732ad20",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/7c807653fa5d9e42c9fe2ba85fa35c6db94034da": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/7c807653fa5d9e42c9fe2ba85fa35c6db94034da",
+      "title": "コマンド名一部修正 · raus0/Script_Editor_Reverse@7c80765",
+      "thumbnail": "https://opengraph.githubassets.com/78801a640199f30abe6d320269b3e104d4180b4c07abd2a9a7355001f9bc626a/raus0/Script_Editor_Reverse/commit/7c807653fa5d9e42c9fe2ba85fa35c6db94034da",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/883bd2189485493ae3f5508d2d9ec0a9cb4031f9": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/883bd2189485493ae3f5508d2d9ec0a9cb4031f9",
+      "title": "goto 仕様改変 · raus0/Script_Editor_Reverse@883bd21",
+      "thumbnail": "https://opengraph.githubassets.com/a1740012e69a5ddb18c6929f5b9a6d3ebc54beabecdb05061b4a1c391b2de634/raus0/Script_Editor_Reverse/commit/883bd2189485493ae3f5508d2d9ec0a9cb4031f9",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/d4f0b94c6056fe90fe2b4152f9efa8b373a4b340": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/d4f0b94c6056fe90fe2b4152f9efa8b373a4b340",
+      "title": "バイナリ形式の逆コンパイル · raus0/Script_Editor_Reverse@d4f0b94",
+      "thumbnail": "https://opengraph.githubassets.com/4e66d447e15e904b10e354b3d0f273942f8c84bc28e6f2fd362be585731a9581/raus0/Script_Editor_Reverse/commit/d4f0b94c6056fe90fe2b4152f9efa8b373a4b340",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/fd86b32375be404ac1b25831337d8635d3f79645": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/fd86b32375be404ac1b25831337d8635d3f79645",
+      "title": "resultbuffer 速度改善 · raus0/Script_Editor_Reverse@fd86b32",
+      "thumbnail": "https://opengraph.githubassets.com/6e5a20694846df89e08f1b5825428f0a8f68323db444cebcde46f82a200d5ef5/raus0/Script_Editor_Reverse/commit/fd86b32375be404ac1b25831337d8635d3f79645",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://marycore.jp/coding/why-goto-statement-is-bad/": {
+      "url": "https://marycore.jp/coding/why-goto-statement-is-bad/",
+      "title": "goto文とは｜goto文はなぜ禁止されるのか【goto文と教養】",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/Hiraku/items/babed27bc1d750c2e12d": {
+      "url": "https://qiita.com/Hiraku/items/babed27bc1d750c2e12d",
+      "title": "C言語の引数に多次元配列を渡す - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTEyNiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTQ5Mzg4MDM2MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MGUyZDlmNmI4M2RiM2UwODFmMDY1YjhhM2NiZGNmMzE%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkYyYTA0NTZjMzY0Mzg0MzU1MTllYzliYzJkMDExNTE4OTJiMTc4NzhmJTJGb3JpZ2luYWwuanBnJTNGMTU0MDk2MjkyOT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1mOTM0OTRiZDk1ODlhZWQzNDFiNDZkZGE2NDAxZmYxMg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D9a1a83781414c046cc0ddb57d400d1a0?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QyVFOCVBOCU4MCVFOCVBQSU5RSVFMyU4MSVBRSVFNSVCQyU5NSVFNiU5NSVCMCVFMyU4MSVBQiVFNSVBNCU5QSVFNiVBQyVBMSVFNSU4NSU4MyVFOSU4NSU4RCVFNSU4OCU5NyVFMyU4MiU5MiVFNiVCOCVBMSVFMyU4MSU5OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTRkYzViYmRhNjAxODBiNjAxODY1MmZkODliY2NkY2I4&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBIaXJha3UmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hOWM4MjY2ODVlOThmOGQxZjU2ZDZjMTg2OTI2YjYzMQ&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=TWVyY2FyaQ&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=ddf89e147661c9c63e23c7c7a912e139",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/SkyBluePHOENIX/items/dd71c96ed2d1b18dd6b8": {
+      "url": "https://qiita.com/SkyBluePHOENIX/items/dd71c96ed2d1b18dd6b8",
+      "title": "Visual Studio 2008 Express 版の入手方法 - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTkyMzUzJTJGcHJvZmlsZS1pbWFnZXMlMkYxNTAyNTI5NDEwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz00ZjIxODIzMTU3MGMyNzNiNjI5MDQzODY4YmUwNDU2Yg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1449f0a00a8460fb4536b63822d0d0cb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VmlzdWFsJTIwU3R1ZGlvJTIwMjAwOCUyMEV4cHJlc3MlMjAlRTclODklODglRTMlODElQUUlRTUlODUlQTUlRTYlODklOEIlRTYlOTYlQjklRTYlQjMlOTUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02MTRiZDA1OTkwYjJmYTcyMzZhM2I4ZjU1M2ExODRkOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBTa3lCbHVlUEhPRU5JWCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWI4ZTRiZDhhODZjM2I2NjNhMDUzNDU1YTlmZTE5ZjQy&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=154bb9df4b6f8104d6abe5dadb5743f5",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/elu_jaune/items/eb354558d0dc39add152": {
+      "url": "https://qiita.com/elu_jaune/items/eb354558d0dc39add152",
+      "title": "VisualStudioとGitHubを連携させてみた - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMTg0OTM5JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzkyNzM4MjkzP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZWM1ZWRhZjQ1ZjkwMmE2MGVlOWI5NzhlMjlhNjkzMw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D552887e455efb89c7595e2380b8130af?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VmlzdWFsU3R1ZGlvJUUzJTgxJUE4R2l0SHViJUUzJTgyJTkyJUU5JTgwJUEzJUU2JTkwJUJBJUUzJTgxJTk1JUUzJTgxJTlCJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YzUwNmM1NGQyNWRhOTVkOTI1ZGQwOGRmZGI4MmUwYzM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBpc2FtdWtpbXVyYV9wZXRhc2l0ZXMmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00OTZiY2Q2NWY0MzhlMjg3NGMxNDUyNTAzNjA4MTQ3OA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b66c3167ad1510f3c73fa67fdc5d3257",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/ku_suke/items/172625ff41ce45abae3a": {
+      "url": "https://qiita.com/ku_suke/items/172625ff41ce45abae3a",
+      "title": "ブラウザでVS CodeがうごくVisual Studio Onlineを使ってみた - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGODcyNyUyRnByb2ZpbGUtaW1hZ2VzJTJGMTU1MTE1MDcwND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDA5OGZhODgxZDMzMmE1ZThjODVjNjQ3MTg2MmI3NTI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Da3f5e7fb90efd50fe3fb0e5c6cdd7357?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgyJUI2JUUzJTgxJUE3VlMlMjBDb2RlJUUzJTgxJThDJUUzJTgxJTg2JUUzJTgxJTk0JUUzJTgxJThGVmlzdWFsJTIwU3R1ZGlvJTIwT25saW5lJUUzJTgyJTkyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzJmNzE0ZGFmY2U3YmU4ZTg0Y2VkZWI0ZWU4M2I1Mzk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrdV9zdWtlJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MGRmNTYwMzVjODhlZjA0MmE4MTZlYzk1ZGM4ZmQ4NWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8d0de319c93971355352fea107fffc99",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/kure/items/a11a4136770f596025ea": {
+      "url": "https://qiita.com/kure/items/a11a4136770f596025ea",
+      "title": "Githubで遭遇したエラーメモ - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNTA2OTAlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2OTIxOTI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTVkYmFkOWQxNDgxZTJiNDJjYzMyZjIxOTZiNDQ1YWI0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D64cfd69020d6217a4b88d93ae56dafdd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R2l0aHViJUUzJTgxJUE3JUU5JTgxJUFEJUU5JTgxJTg3JUUzJTgxJTk3JUUzJTgxJTlGJUUzJTgyJUE4JUUzJTgzJUE5JUUzJTgzJUJDJUUzJTgzJUExJUUzJTgzJUEyJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTk0YjQwOWI0MDIzZGZiNjBmYTA2MGE2NDg4NzBiYzY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrdXJlJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjM1OWJiOWUxNjAwMTBjNWIyNzRkMzIxMWI2OThjYWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e545f36f3ca18fda558b8bfb3ab0144d",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/yaju/items/3afb486bfbbddc1e6aa8": {
+      "url": "https://qiita.com/yaju/items/3afb486bfbbddc1e6aa8",
+      "title": "Visual BasicからC#への変換について - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTQwNTMlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODMxNjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTlmMGNhNTQyZjY0ZjI0NDEzYjVlYjkyYWFhYTZkYTU4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5e4139f00b90f65eef76a982841e2fd2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VmlzdWFsJTIwQmFzaWMlRTMlODElOEIlRTMlODIlODlDJTIzJUUzJTgxJUI4JUUzJTgxJUFFJUU1JUE0JTg5JUU2JThGJTlCJUUzJTgxJUFCJUUzJTgxJUE0JUUzJTgxJTg0JUUzJTgxJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NmJhZmRmYjhlNGI2NzY2ZTAzYzMyYzUwZjJmMWMwNmY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YWp1JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MmUxNjNhODcwYzllNWI5ZmFkZDRlMzJjMDJmZDJkNmM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9035ad3fe794fe3ac48163c8d579b60b",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://sbux.jp/32imXTX": {
+      "url": "https://sbux.jp/32imXTX",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 503"
+    },
+    "https://sideway.re/Reverse-Engineering-alttp-GBA-ep1/": {
+      "url": "https://sideway.re/Reverse-Engineering-alttp-GBA-ep1/",
+      "title": "Reverse Engineering 'A Link to the Past (GBA)' ep 1 | Sideway",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.flashsale-products.com/twnsss?utm_source=ad&utm_medium=JMS-A0592-ZJX&utm_content=1k-SP&from=twitter&opt_id=3061": {
+      "url": "https://www.flashsale-products.com/twnsss?utm_source=ad&utm_medium=JMS-A0592-ZJX&utm_content=1k-SP&from=twitter&opt_id=3061",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://www.ipentec.com/document/visual-studio-scale-displayed-differently-in-multi-display": {
+      "url": "https://www.ipentec.com/document/visual-studio-scale-displayed-differently-in-multi-display",
+      "title": "Visual Studio でWindows Formのデザイナで本来のフォームのサイズより大きいサイズで表示される | iPentec",
+      "thumbnail": "https://www.ipentec.com/document/images/visual-studio-scale-displayed-differently-in-multi-display-01?width=1200&image_format=jpeg&v=20150801150003",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.itmedia.co.jp/news/articles/1905/07/news064.html": {
+      "url": "https://www.itmedia.co.jp/news/articles/1905/07/news064.html",
+      "title": "Microsoft、Webブラウザで動作する「Visual Studio Online」を発表",
+      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/1905/07/1190507064/485165/2048",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.pokecommunity.com/showthread.php?t=205687": {
+      "url": "https://www.pokecommunity.com/showthread.php?t=205687",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    "https://www.pokecommunity.com/showthread.php?t=314750": {
+      "url": "https://www.pokecommunity.com/showthread.php?t=314750",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    }
+  },
+  "youtube_dupes": {}
+}
