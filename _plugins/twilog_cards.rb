@@ -11,6 +11,7 @@ module TwilogCards
   RT_HEAD_RE = /\A(.+?)@([A-Za-z0-9_]+)\z/
   URL_RE = %r{https?://[^\s)>]+}
   STATUS_RE = %r{https?://(?:twitter\.com|x\.com)/([A-Za-z0-9_]+)/status/(\d+)(?:/video/\d+)?(?:\?[^\s)>]*)?}i
+  YOUTUBE_RE = %r{https?://(?:www\.|m\.)?(?:youtube\.com/(?:watch\?|shorts/)|youtu\.be/)[^\s)>]+}i
   MD_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/
   STAR_RE = /\A[*＊]+\z/
   RT_MARK = "リツイートしました"
@@ -173,7 +174,7 @@ module TwilogCards
       match = head && RT_HEAD_RE.match(head)
       if match && nonblank.length >= 2
         body = strip_leading_blanks(drop_nonblank(lines, 2))
-        return article("rt", options, date, time, body, name: match[1], handle: match[2], label: true)
+        return article("rt", options, date, time, body, name: "", handle: match[2], label: true)
       end
     end
 
@@ -292,8 +293,18 @@ module TwilogCards
       count = block[1].length
       imgs = block[1].map do |match|
         alt = match[1].empty? ? "画像" : match[1]
-        %(<img src="#{escape_attr(match[2])}" alt="#{escape_attr(alt)}">)
+        img = %(<img src="#{escape_attr(match[2])}" alt="#{escape_attr(alt)}">)
+        video = ctx[:pending_video]
+        if video && !ctx[:video_linked] && match[2] =~ /video_thumb|amplify_video_thumb/
+          ctx[:video_linked] = true
+          ctx[:stats][:added_links] += 1
+          %(<a class="twilog-video" href="#{escape_attr(video)}">#{img}</a>)
+        else
+          img
+        end
       end
+      ctx[:pending_video] = nil
+      ctx[:video_linked] = false
       %(<div class="twilog-media" data-count="#{count}">#{imgs.join}</div>\n)
     when :quote
       render_quote(block[1], ctx)
@@ -306,16 +317,14 @@ module TwilogCards
 
   def render_paragraph(lines, ctx)
     cards = []
+    embeds = []
     kept = []
     lines.each do |line|
-      text = ctx[:in_quote] ? strip_status_display(line, ctx) : strip_quoted_status(line, ctx, cards)
-      text = text.strip
+      text = rewrite_line(line, ctx, cards, embeds).strip
       kept << text unless text.empty?
     end
     html = +""
     html << %(<p>#{kept.map { |line| inline(line) }.join("<br>\n")}</p>\n) unless kept.empty?
-    return html if ctx[:in_quote]
-
     cards.uniq.each do |id|
       next if ctx[:emitted][id] || ctx[:covered][id]
 
@@ -323,7 +332,17 @@ module TwilogCards
       next unless record && record["status"] == "ok"
 
       ctx[:emitted][id] = true
-      html << render_external_quote(record, ctx[:stats])
+      html << render_external_quote(record, ctx)
+    end
+    embeds.uniq.each do |id|
+      key = "yt:#{id}"
+      next if ctx[:emitted][key]
+
+      record = (ctx[:embeds]["youtube"] || {})[id]
+      next unless record && record["status"] == "ok"
+
+      ctx[:emitted][key] = true
+      html << render_youtube(record, ctx[:stats])
     end
     html
   end
@@ -343,14 +362,18 @@ module TwilogCards
       html << %(<span class="twilog-quote-date">#{escape(head[3])}</span></header>\n)
     end
     previous = ctx[:in_quote]
+    previous_image = ctx[:quote_has_image]
     ctx[:in_quote] = true
+    ctx[:quote_has_image] = body.any? { |line| IMAGE_RE.match?(line.to_s.strip) }
     html << render_blocks(group_blocks(body), ctx)
     ctx[:in_quote] = previous
+    ctx[:quote_has_image] = previous_image
     html << "</blockquote>\n"
     html
   end
 
-  def render_external_quote(record, stats)
+  def render_external_quote(record, ctx)
+    stats = ctx[:stats]
     stats[:added_quotes] += 1
     html = +%(<blockquote class="twilog-quote">\n)
     html << %(<header class="twilog-head">)
@@ -358,7 +381,19 @@ module TwilogCards
     html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
     html << %(<span class="twilog-quote-date">#{escape(record["date"])}</span>) unless record["date"].to_s.empty?
     html << "</header>\n"
-    text = without_status_urls(record["text"].to_s).strip
+    text = without_status_urls(record["text"].to_s)
+    youtube_ids = []
+    text = text.gsub(YOUTUBE_RE) do |url|
+      yid = youtube_id(url)
+      embed = (ctx[:embeds]["youtube"] || {})[yid]
+      if yid && embed && embed["status"] == "ok"
+        youtube_ids << yid
+        ""
+      else
+        url
+      end
+    end
+    text = text.strip
     unless text.empty?
       html << %(<p>#{plain_inline(text)}</p>\n)
       stats[:added_links] += link_count_for(text)
@@ -377,8 +412,107 @@ module TwilogCards
       stats[:added_links] += 1
     end
     html << %(<div class="twilog-media" data-count="#{media.length}">#{media.join}</div>\n) unless media.empty?
+    youtube_ids.uniq.each do |yid|
+      key = "yt:#{yid}"
+      next if ctx[:emitted][key]
+
+      embed = (ctx[:embeds]["youtube"] || {})[yid]
+      next unless embed && embed["status"] == "ok"
+
+      ctx[:emitted][key] = true
+      html << render_youtube(embed, stats)
+    end
     html << "</blockquote>\n"
     html
+  end
+
+  def render_youtube(record, stats)
+    stats[:added_images] += 1
+    title = record["title"].to_s
+    url = record["url"]
+    html = +%(<figure class="twilog-embed">\n)
+    html << %(<a href="#{escape_attr(url)}">)
+    html << %(<img src="#{escape_attr(record["thumbnail"])}" alt="#{escape_attr(title.empty? ? "YouTube" : title)}">)
+    html << "</a>\n"
+    stats[:added_links] += 1
+    unless title.empty?
+      html << %(<a class="twilog-embed-title" href="#{escape_attr(url)}">#{escape(title)}</a>\n)
+      stats[:added_links] += 1
+    end
+    html << "</figure>\n"
+    html
+  end
+
+  def rewrite_line(line, ctx, cards, embeds)
+    masked = []
+    working = line.gsub(MD_LINK_RE) do
+      url = Regexp.last_match(2)
+      if drop_url?(url, ctx, cards, embeds)
+        ""
+      else
+        masked << Regexp.last_match(0)
+        "\u0000MDL#{masked.length - 1}\u0000"
+      end
+    end
+    working = working.gsub(STATUS_RE) do
+      drop_url?(Regexp.last_match(0), ctx, cards, embeds) ? "" : Regexp.last_match(0)
+    end
+    working = working.gsub(YOUTUBE_RE) do
+      drop_url?(Regexp.last_match(0), ctx, cards, embeds) ? "" : Regexp.last_match(0)
+    end
+    working = working.gsub(/\u0000MDL(\d+)\u0000/) { masked[Regexp.last_match(1).to_i] }
+    working.gsub(/[ \t]{2,}/, " ")
+  end
+
+  def drop_url?(url, ctx, cards, embeds)
+    if (id = status_id(url))
+      return consume_status_url(url, id, ctx, cards)
+    end
+    if (id = youtube_id(url))
+      return consume_youtube(id, ctx, embeds)
+    end
+    false
+  end
+
+  def consume_status_url(url, id, ctx, cards)
+    match = STATUS_RE.match(url.to_s)
+    return false unless match
+
+    handle = match[1]
+    video = url.to_s.include?("/video/")
+    record = ctx[:catalog][id]
+    if record && record["status"] == "ok" && !ctx[:covered][id] && !own_media?(handle, video, ctx)
+      ctx[:stats][:hidden_links] += 1
+      cards << id
+      return true
+    end
+    return false unless ctx[:covered][id] || own_media?(handle, video, ctx)
+
+    ctx[:stats][:hidden_links] += 1
+    ctx[:pending_video] = url if video
+    true
+  end
+
+  def own_media?(handle, video, ctx)
+    own = handle.to_s.casecmp("rauszero").zero?
+    if ctx[:in_quote]
+      own || (video && ctx[:quote_has_image])
+    else
+      own && video && ctx[:has_image]
+    end
+  end
+
+  def consume_youtube(id, ctx, embeds)
+    record = (ctx[:embeds]["youtube"] || {})[id]
+    return false unless record && record["status"] == "ok"
+
+    ctx[:stats][:hidden_links] += 1
+    embeds << id
+    true
+  end
+
+  def youtube_id(url)
+    url.to_s[/(?:[?&]v=|youtu\.be\/|shorts\/)([A-Za-z0-9_-]{11})/, 1]
   end
 
   def strip_status_display(line, ctx)
@@ -434,19 +568,29 @@ module TwilogCards
   end
 
   def quote_context(lines, options)
+    has_quote = lines.any? { |line| line.strip.start_with?(">") }
     covered = {}
-    lines.each do |line|
-      stripped = line.strip
-      next unless stripped.start_with?(">")
+    if has_quote
+      lines.each do |line|
+        stripped = line.strip
+        next if stripped.start_with?(">")
 
-      stripped.scan(STATUS_RE) { covered[Regexp.last_match(2)] = true }
+        stripped.scan(STATUS_RE) do
+          covered[Regexp.last_match(2)] = true if Regexp.last_match(1).casecmp("rauszero").zero?
+        end
+      end
     end
     {
       covered: covered,
       emitted: {},
       catalog: options[:quotes] || {},
+      embeds: options[:embeds] || {},
       stats: options[:stats] || Hash.new(0),
-      in_quote: false
+      in_quote: false,
+      quote_has_image: false,
+      pending_video: nil,
+      video_linked: false,
+      has_image: lines.any? { |line| IMAGE_RE.match?(line.strip) }
     }
   end
 
@@ -568,6 +712,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   avatar = "#{base}#{avatar}" if avatar.start_with?("/") && !avatar.start_with?(base)
   data = post.site.data["twilog_quote_sources"] || {}
   quotes = data["tweets"] || {}
+  embeds = post.site.data["twilog_embeds"] || {}
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
@@ -575,6 +720,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     handle: account["handle"].to_s,
     avatar: avatar,
     quotes: quotes,
+    embeds: embeds,
     stats: stats
   })
   counts = TwilogCards.verify!(raw, html, stats, post.data["slug"])
