@@ -10,6 +10,7 @@ module TwilogCards
   QUOTE_HEAD_RE = /\A(.+?)@([A-Za-z0-9_]+)（(.+?)）\z/
   RT_HEAD_RE = /\A(.+?)@([A-Za-z0-9_]+)\z/
   URL_RE = %r{https?://[^\s)>]+}
+  STATUS_RE = %r{https?://(?:twitter\.com|x\.com)/([A-Za-z0-9_]+)/status/(\d+)(?:/video/\d+)?(?:\?[^\s)>]*)?}i
   MD_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/
   STAR_RE = /\A[*＊]+\z/
   RT_MARK = "リツイートしました"
@@ -81,7 +82,7 @@ module TwilogCards
       when :post
         html << render_post(block[1], block[2], block[3], options)
       when :loose
-        html << render_loose(block[1])
+        html << render_loose(block[1], options)
       end
     end
     html << "</div>\n"
@@ -121,18 +122,25 @@ module TwilogCards
     {
       posts: html.scan(/<article class="twilog-post"/).length,
       images: html.scan(/<img\b/).length,
-      links: html.scan(/<a href="https?:/).length,
+      links: html.scan(/<a\b[^>]* href="https?:/).length,
       quotes: html.scan(/<blockquote class="twilog-quote"/).length,
       retweets: html.scan(/class="twilog-rt-label"/).length
     }
   end
 
-  def verify!(markdown, html, label)
+  def verify!(markdown, html, stats, label)
     expected = source_counts(markdown)
     actual = html_counts(html)
-    return expected if expected == actual
+    adjusted = {
+      posts: expected[:posts],
+      images: expected[:images] + stats[:added_images].to_i,
+      links: expected[:links] - stats[:hidden_links].to_i + stats[:added_links].to_i,
+      quotes: expected[:quotes] + stats[:added_quotes].to_i,
+      retweets: expected[:retweets]
+    }
+    return { source: expected, html: actual } if adjusted == actual
 
-    diffs = expected.keys.map { |key| "#{key}: markdown #{expected[key]}, html #{actual[key]}" unless expected[key] == actual[key] }.compact
+    diffs = adjusted.keys.map { |key| "#{key}: expected #{adjusted[key]}, html #{actual[key]}" unless adjusted[key] == actual[key] }.compact
     raise Jekyll::Errors::FatalException, "Twilog count mismatch (#{label}): #{diffs.join('; ')}"
   end
 
@@ -170,14 +178,14 @@ module TwilogCards
     end
 
     if nonblank.first == RT_MARK
-      return article_raw(lines, date, time)
+      return article_raw(lines, date, time, options)
     end
 
     article("post", options, date, time, lines, name: options[:name], handle: options[:handle], avatar: options[:avatar])
   end
 
-  def render_loose(lines)
-    render_blocks(group_blocks(lines))
+  def render_loose(lines, options)
+    render_blocks(group_blocks(lines), quote_context(lines, options))
   end
 
   def article(kind, options, date, time, lines, name:, handle:, avatar: nil, label: false)
@@ -187,16 +195,16 @@ module TwilogCards
     html << render_identity(name, handle) if kind == "rt"
     html << clock_markup(date, time)
     html << %(<div class="twilog-body">\n)
-    html << render_blocks(group_blocks(lines))
+    html << render_blocks(group_blocks(lines), quote_context(lines, options))
     html << "</div>\n</div>\n</article>\n"
     html
   end
 
-  def article_raw(lines, date, time)
+  def article_raw(lines, date, time, options)
     html = +%(<article class="twilog-post" data-kind="raw">\n<div class="twilog-main">\n)
     html << clock_markup(date, time)
     html << %(<div class="twilog-body">\n)
-    html << render_blocks(group_blocks(lines))
+    html << render_blocks(group_blocks(lines), quote_context(lines, options))
     html << "</div>\n</div>\n</article>\n"
     html
   end
@@ -272,14 +280,14 @@ module TwilogCards
     blocks
   end
 
-  def render_blocks(blocks)
-    blocks.map { |block| render_block(block) }.join
+  def render_blocks(blocks, ctx)
+    blocks.map { |block| render_block(block, ctx) }.join
   end
 
-  def render_block(block)
+  def render_block(block, ctx)
     case block[0]
     when :p
-      %(<p>#{block[1].map { |line| inline(line) }.join("<br>\n")}</p>\n)
+      render_paragraph(block[1], ctx)
     when :images
       count = block[1].length
       imgs = block[1].map do |match|
@@ -288,7 +296,7 @@ module TwilogCards
       end
       %(<div class="twilog-media" data-count="#{count}">#{imgs.join}</div>\n)
     when :quote
-      render_quote(block[1])
+      render_quote(block[1], ctx)
     when :rt
       %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n)
     else
@@ -296,7 +304,31 @@ module TwilogCards
     end
   end
 
-  def render_quote(lines)
+  def render_paragraph(lines, ctx)
+    cards = []
+    kept = []
+    lines.each do |line|
+      text = ctx[:in_quote] ? strip_status_display(line, ctx) : strip_quoted_status(line, ctx, cards)
+      text = text.strip
+      kept << text unless text.empty?
+    end
+    html = +""
+    html << %(<p>#{kept.map { |line| inline(line) }.join("<br>\n")}</p>\n) unless kept.empty?
+    return html if ctx[:in_quote]
+
+    cards.uniq.each do |id|
+      next if ctx[:emitted][id] || ctx[:covered][id]
+
+      record = ctx[:catalog][id]
+      next unless record && record["status"] == "ok"
+
+      ctx[:emitted][id] = true
+      html << render_external_quote(record, ctx[:stats])
+    end
+    html
+  end
+
+  def render_quote(lines, ctx)
     content = lines.dup
     while content.first && content.first.strip.empty?
       content.shift
@@ -305,14 +337,131 @@ module TwilogCards
     body = head ? content.drop(1) : content
     html = +%(<blockquote class="twilog-quote">\n)
     if head
-      html << %(<header class="twilog-head"><span class="twilog-name">#{escape(head[1])}</span>)
+      html << %(<header class="twilog-head">)
       html << %(<span class="twilog-handle">@#{escape(head[2])}</span>)
       html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
       html << %(<span class="twilog-quote-date">#{escape(head[3])}</span></header>\n)
     end
-    html << render_blocks(group_blocks(body))
+    previous = ctx[:in_quote]
+    ctx[:in_quote] = true
+    html << render_blocks(group_blocks(body), ctx)
+    ctx[:in_quote] = previous
     html << "</blockquote>\n"
     html
+  end
+
+  def render_external_quote(record, stats)
+    stats[:added_quotes] += 1
+    html = +%(<blockquote class="twilog-quote">\n)
+    html << %(<header class="twilog-head">)
+    html << %(<span class="twilog-handle">@#{escape(record["handle"])}</span>)
+    html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
+    html << %(<span class="twilog-quote-date">#{escape(record["date"])}</span>) unless record["date"].to_s.empty?
+    html << "</header>\n"
+    text = without_status_urls(record["text"].to_s).strip
+    unless text.empty?
+      html << %(<p>#{plain_inline(text)}</p>\n)
+      stats[:added_links] += link_count_for(text)
+    end
+    media = []
+    Array(record["images"]).each do |src|
+      next if src.to_s.empty?
+
+      media << %(<img src="#{escape_attr(src)}" alt="画像">)
+      stats[:added_images] += 1
+    end
+    video = record["video"]
+    if video.is_a?(Hash) && !video["thumbnail"].to_s.empty?
+      media << %(<a class="twilog-video" href="#{escape_attr(video["url"])}"><img src="#{escape_attr(video["thumbnail"])}" alt="動画"></a>)
+      stats[:added_images] += 1
+      stats[:added_links] += 1
+    end
+    html << %(<div class="twilog-media" data-count="#{media.length}">#{media.join}</div>\n) unless media.empty?
+    html << "</blockquote>\n"
+    html
+  end
+
+  def strip_status_display(line, ctx)
+    working = line.gsub(MD_LINK_RE) do
+      status_id(Regexp.last_match(2)) ? (ctx[:stats][:hidden_links] += 1) && "" : Regexp.last_match(0)
+    end
+    working = working.gsub(STATUS_RE) do
+      ctx[:stats][:hidden_links] += 1
+      ""
+    end
+    working.gsub(/[ \t]{2,}/, " ")
+  end
+
+  def without_status_urls(text)
+    text.gsub(MD_LINK_RE) { status_id(Regexp.last_match(2)) ? "" : Regexp.last_match(0) }
+        .gsub(STATUS_RE, "")
+        .gsub(/[ \t]{2,}/, " ")
+  end
+
+  def strip_quoted_status(line, ctx, cards)
+    masked = []
+    working = line.gsub(MD_LINK_RE) do
+      url = Regexp.last_match(2)
+      id = status_id(url)
+      if id && consume_status(id, ctx, cards)
+        ""
+      else
+        masked << Regexp.last_match(0)
+        "\u0000MDL#{masked.length - 1}\u0000"
+      end
+    end
+    working = working.gsub(STATUS_RE) do
+      id = Regexp.last_match(2)
+      consume_status(id, ctx, cards) ? "" : Regexp.last_match(0)
+    end
+    working = working.gsub(/\u0000MDL(\d+)\u0000/) { masked[Regexp.last_match(1).to_i] }
+    working.gsub(/[ \t]{2,}/, " ")
+  end
+
+  def consume_status(id, ctx, cards)
+    record = ctx[:catalog][id]
+    card = record && record["status"] == "ok" && !ctx[:covered][id]
+    return false unless card || ctx[:covered][id]
+
+    ctx[:stats][:hidden_links] += 1
+    cards << id if card
+    true
+  end
+
+  def status_id(url)
+    match = STATUS_RE.match(url.to_s)
+    match && match[2]
+  end
+
+  def quote_context(lines, options)
+    covered = {}
+    lines.each do |line|
+      stripped = line.strip
+      next unless stripped.start_with?(">")
+
+      stripped.scan(STATUS_RE) { covered[Regexp.last_match(2)] = true }
+    end
+    {
+      covered: covered,
+      emitted: {},
+      catalog: options[:quotes] || {},
+      stats: options[:stats] || Hash.new(0),
+      in_quote: false
+    }
+  end
+
+  def plain_inline(text)
+    urls = []
+    working = text.gsub(URL_RE) do
+      raw = Regexp.last_match(0)
+      clean = raw.sub(/[.,;:]+$/, "")
+      urls << clean
+      "\u0000URL#{urls.length - 1}\u0000#{raw[clean.length..]}"
+    end
+    escape(working).gsub(/\u0000URL(\d+)\u0000/) do
+      url = urls[Regexp.last_match(1).to_i]
+      %(<a href="#{escape_attr(url)}">#{escape(url)}</a>)
+    end
   end
 
   def inline(text)
@@ -417,16 +566,23 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   css = "#{base}/assets/css/twilog-cards.css"
   avatar = account["avatar"].to_s
   avatar = "#{base}#{avatar}" if avatar.start_with?("/") && !avatar.start_with?(base)
+  data = post.site.data["twilog_quote_sources"] || {}
+  quotes = data["tweets"] || {}
+  stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
     name: account["name"].to_s,
     handle: account["handle"].to_s,
-    avatar: avatar
+    avatar: avatar,
+    quotes: quotes,
+    stats: stats
   })
-  counts = TwilogCards.verify!(raw, html, post.data["slug"])
+  counts = TwilogCards.verify!(raw, html, stats, post.data["slug"])
   post.content = html
   post.data["twilog_index_text"] = TwilogCards.index_text(raw)
-  Jekyll.logger.info "Twilog cards:", "#{post.data["slug"]} posts=#{counts[:posts]} images=#{counts[:images]} links=#{counts[:links]} quotes=#{counts[:quotes]} retweets=#{counts[:retweets]}"
+  source = counts[:source]
+  actual = counts[:html]
+  Jekyll.logger.info "Twilog cards:", "#{post.data["slug"]} source posts=#{source[:posts]} images=#{source[:images]} links=#{source[:links]} quotes=#{source[:quotes]} retweets=#{source[:retweets]} html posts=#{actual[:posts]} images=#{actual[:images]} links=#{actual[:links]} quotes=#{actual[:quotes]} retweets=#{actual[:retweets]} added_quotes=#{stats[:added_quotes]} added_images=#{stats[:added_images]} hidden_links=#{stats[:hidden_links]}"
 end
 
 module TwilogCards
