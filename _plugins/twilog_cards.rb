@@ -308,7 +308,7 @@ module TwilogCards
     cards = []
     kept = []
     lines.each do |line|
-      text = ctx[:in_quote] ? line : strip_quoted_status(line, ctx, cards)
+      text = ctx[:in_quote] ? strip_status_display(line, ctx) : strip_quoted_status(line, ctx, cards)
       text = text.strip
       kept << text unless text.empty?
     end
@@ -337,9 +337,7 @@ module TwilogCards
     body = head ? content.drop(1) : content
     html = +%(<blockquote class="twilog-quote">\n)
     if head
-      own = head[2].casecmp("rauszero").zero?
       html << %(<header class="twilog-head">)
-      html << %(<span class="twilog-name">#{escape(head[1])}</span>) unless own
       html << %(<span class="twilog-handle">@#{escape(head[2])}</span>)
       html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
       html << %(<span class="twilog-quote-date">#{escape(head[3])}</span></header>\n)
@@ -356,12 +354,11 @@ module TwilogCards
     stats[:added_quotes] += 1
     html = +%(<blockquote class="twilog-quote">\n)
     html << %(<header class="twilog-head">)
-    html << %(<span class="twilog-name">#{escape(record["name"])}</span>)
     html << %(<span class="twilog-handle">@#{escape(record["handle"])}</span>)
     html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
     html << %(<span class="twilog-quote-date">#{escape(record["date"])}</span>) unless record["date"].to_s.empty?
     html << "</header>\n"
-    text = record["text"].to_s.strip
+    text = without_status_urls(record["text"].to_s).strip
     unless text.empty?
       html << %(<p>#{plain_inline(text)}</p>\n)
       stats[:added_links] += link_count_for(text)
@@ -380,10 +377,25 @@ module TwilogCards
       stats[:added_links] += 1
     end
     html << %(<div class="twilog-media" data-count="#{media.length}">#{media.join}</div>\n) unless media.empty?
-    html << %(<p class="twilog-quote-source"><a href="#{escape_attr(record["url"])}">#{escape(record["url"])}</a></p>\n)
-    stats[:added_links] += 1
     html << "</blockquote>\n"
     html
+  end
+
+  def strip_status_display(line, ctx)
+    working = line.gsub(MD_LINK_RE) do
+      status_id(Regexp.last_match(2)) ? (ctx[:stats][:hidden_links] += 1) && "" : Regexp.last_match(0)
+    end
+    working = working.gsub(STATUS_RE) do
+      ctx[:stats][:hidden_links] += 1
+      ""
+    end
+    working.gsub(/[ \t]{2,}/, " ")
+  end
+
+  def without_status_urls(text)
+    text.gsub(MD_LINK_RE) { status_id(Regexp.last_match(2)) ? "" : Regexp.last_match(0) }
+        .gsub(STATUS_RE, "")
+        .gsub(/[ \t]{2,}/, " ")
   end
 
   def strip_quoted_status(line, ctx, cards)
