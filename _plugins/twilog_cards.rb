@@ -13,6 +13,7 @@ module TwilogCards
   MD_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/
   STAR_RE = /\A[*＊]+\z/
   RT_MARK = "リツイートしました"
+  RT_DISPLAY = "ЯT"
   KRAMDOWN = { auto_ids: true, input: "GFM" }.freeze
 
   module_function
@@ -181,9 +182,9 @@ module TwilogCards
 
   def article(kind, options, date, time, lines, name:, handle:, avatar: nil, label: false)
     html = +%(<article class="twilog-post" data-kind="#{kind}">\n)
-    html << %(<div class="twilog-avatar" aria-hidden="true"></div>\n) if avatar && kind == "post"
+    html << %(<div class="twilog-avatar" aria-hidden="true"><span class="twilog-avatar-face"></span></div>\n) if avatar && kind == "post"
     html << %(<div class="twilog-main">\n)
-    html << %(<p class="twilog-rt-label">#{escape(RT_MARK)}</p>\n) if label
+    html << %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n) if label
     html << render_identity(name, handle, date, time)
     html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines))
@@ -203,6 +204,7 @@ module TwilogCards
     html = +%(<header class="twilog-head">)
     html << %(<span class="twilog-name">#{escape(name)}</span>) unless name.to_s.empty?
     html << %(<span class="twilog-handle">@#{escape(handle)}</span>) unless handle.to_s.empty?
+    html << %(<span class="twilog-dot" aria-hidden="true">·</span>) if name.to_s != "" || handle.to_s != ""
     html << %(<time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{escape(visible_time(date, time))}</time>)
     html << "</header>\n"
     html
@@ -285,7 +287,7 @@ module TwilogCards
     when :quote
       render_quote(block[1])
     when :rt
-      %(<p class="twilog-rt-label">#{escape(RT_MARK)}</p>\n)
+      %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n)
     else
       ""
     end
@@ -302,6 +304,7 @@ module TwilogCards
     if head
       html << %(<header class="twilog-head"><span class="twilog-name">#{escape(head[1])}</span>)
       html << %(<span class="twilog-handle">@#{escape(head[2])}</span>)
+      html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
       html << %(<span class="twilog-quote-date">#{escape(head[3])}</span></header>\n)
     end
     html << render_blocks(group_blocks(body))
@@ -370,12 +373,13 @@ module TwilogCards
   end
 
   def visible_time(date, time)
-    return time if date.nil?
+    clock = time.to_s.sub(/:\d{2}\z/, "")
+    return clock if date.nil?
 
     day = date["iso"].to_s.split("-")
-    return time unless day.length == 3
+    return clock unless day.length == 3
 
-    "#{day[0]}年#{day[1]}月#{day[2]}日 #{time}"
+    "#{day[0]}年#{day[1]}月#{day[2]}日 #{clock}"
   end
 
   def drop_nonblank(lines, count)
