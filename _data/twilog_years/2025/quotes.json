@@ -1,0 +1,4410 @@
+{
+  "version": 1,
+  "source": "fxtwitter public tweet lookup",
+  "fetched_at": "2026-12-31T00:01:00+09:00",
+  "tweets": {
+    "1372009661004582914": {
+      "id": "1372009661004582914",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1439092018370646022": {
+      "id": "1439092018370646022",
+      "handle": "oryzae1824",
+      "name": "麹",
+      "date": "2021年9月18日",
+      "text": "現場からは以上です",
+      "url": "https://twitter.com/oryzae1824/status/1439092018370646022",
+      "images": [
+        "https://pbs.twimg.com/media/E_iuj8ZVUAII-uY.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1600830270386900994": {
+      "id": "1600830270386900994",
+      "handle": "raus9",
+      "name": "Яa",
+      "date": "2022年12月8日",
+      "text": "悲愴2楽章",
+      "url": "https://twitter.com/raus9/status/1600830270386900994",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1600830211582726145/pu/img/ifYTk3zOszZCnf5d.jpg",
+        "url": "https://twitter.com/raus9/status/1600830270386900994/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1613116003885400064": {
+      "id": "1613116003885400064",
+      "handle": "710_Nanao",
+      "name": "710.🐈🐾",
+      "date": "2023年1月11日",
+      "text": "【#ポケモンSV】エリアゼロの戦闘BGMのベースがかっこよすぎる😹\n\nFull\nY：https://youtu.be/aw170l7VVVA\nN：https://www.nicovideo.jp/watch/sm41636523\n\n#ポケモンスカーレット #ポケモンバイオレット #Pokemon #NintendoSwitch\n#ベース #スラップ #弾いてみた #演奏してみた\n#拡散希望 #少しでもいいなと思ったらRTorいいね",
+      "url": "https://twitter.com/710_Nanao/status/1613116003885400064",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/FmLimf4aEAQCFGz.jpg",
+        "url": "https://twitter.com/710_Nanao/status/1613116003885400064/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1623120127746260993": {
+      "id": "1623120127746260993",
+      "handle": "ToshiShibataBE",
+      "name": "柴田俊幸 / Toshiyuki Shibata@priv.はインスタに引越し中📷",
+      "date": "2023年2月8日",
+      "text": "とんでもない誤植があった。",
+      "url": "https://twitter.com/ToshiShibataBE/status/1623120127746260993",
+      "images": [
+        "https://pbs.twimg.com/media/FoZ7FkbacAAiMfk.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1627902439012855810": {
+      "id": "1627902439012855810",
+      "handle": "rocksforthe",
+      "name": "Rocks for the Spirit",
+      "date": "2023年2月21日",
+      "text": "6 lb Etched Aquamarine Crystal from Brazil - One of the best in the world - Will Johnson Collection",
+      "url": "https://twitter.com/rocksforthe/status/1627902439012855810",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1627902014004035584/pu/img/Zvc2woXZUzZAxnyf.jpg",
+        "url": "https://twitter.com/rocksforthe/status/1627902439012855810/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1690258587074060288": {
+      "id": "1690258587074060288",
+      "handle": "vF5Q4cou1GTYDie",
+      "name": "💰ちゃん",
+      "date": "2023年8月12日",
+      "text": "このメンタルくれ",
+      "url": "https://twitter.com/vF5Q4cou1GTYDie/status/1690258587074060288",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1690258544971726848/pu/img/65mVV7wyNfDZtl9h.jpg",
+        "url": "https://twitter.com/vF5Q4cou1GTYDie/status/1690258587074060288/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1775505177153343509": {
+      "id": "1775505177153343509",
+      "handle": "medicitv",
+      "name": "medici.tv",
+      "date": "2024年4月3日",
+      "text": "The “force of nature” Georgian pianist @BuniatishviliKh takes her art into the wilderness in this recital of pianistic masterpieces by Debussy, Chopin or Brahms.",
+      "url": "https://twitter.com/medicitv/status/1775505177153343509",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/GKPch_YWIAAlFe_.jpg",
+        "url": "https://twitter.com/medicitv/status/1775505177153343509/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1798299392279285927": {
+      "id": "1798299392279285927",
+      "handle": "game_watch",
+      "name": "GAME Watch",
+      "date": "2024年6月5日",
+      "text": "2.2m、150kgの迫力サイズ！「モンハン大狩猟展」の展示物情報が公開　太刀「狐刀カカルクモナキ」が展示決定 https://game.watch.impress.co.jp/docs/news/1597763.html #モンハン大狩猟展",
+      "url": "https://twitter.com/game_watch/status/1798299392279285927",
+      "images": [
+        "https://pbs.twimg.com/media/GPTXw7DbcAApf7x.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1804128032124473535": {
+      "id": "1804128032124473535",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2024年6月21日",
+      "text": "動画更新しました\nプケプケの狩猟から大蟻塚の荒地での護衛任務🛡️\n3-tri-でお馴染みのボルボロスとFFのあのキャラも🌵\nヴォルガノスによく似たモンスターと対峙\n\nMHWIB: PS5から新しい世代の狩猟に part4\nhttps://youtu.be/nYBa_U3BrEw?si=xmBRBWPR91TbkAkB\n\n#PS5から新しい世代の狩猟に #MHWIB_r0play",
+      "url": "https://twitter.com/rausfive/status/1804128032124473535",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1804127782336892934/pu/img/tU7x8BjE608Nv58D.jpg",
+        "url": "https://twitter.com/rausfive/status/1804128032124473535/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1805918901865529755": {
+      "id": "1805918901865529755",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2024年6月26日",
+      "text": "次回作のWildsは6匹の竜がタイトルロゴに\nこの作品は5匹の竜 \nつまり実質モンスターハンター5ということに\n\n過去作を振り返ると\n2【dos】 3【tri】 4は数字のまま\n\n#MHWilds #MHWIB #5匹の竜の間 \n#MHWIB_r0play",
+      "url": "https://twitter.com/rausfive/status/1805918901865529755",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1805918845208875009/pu/img/tj80MD7-IeJzwQ--.jpg",
+        "url": "https://twitter.com/rausfive/status/1805918901865529755/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1815552413207846971": {
+      "id": "1815552413207846971",
+      "handle": "N_Officialstore",
+      "name": "Nintendo TOKYO/OSAKA/KYOTO/FUKUOKA",
+      "date": "2024年7月23日",
+      "text": "[新商品]カプセルトイ「コントローラーボタンコレクション」第2弾が新登場。スーパーファミコン・NINTENDO 64・ニンテンドー ゲームキューブをモチーフにしています。ファミコン・NESがモチーフの第1弾とともに、#NintendoTOKYO/OSAKA/KYOTO と 成田空港にて販売中です。\nhttps://www.nintendo.com/jp/officialstore/index.html",
+      "url": "https://twitter.com/N_Officialstore/status/1815552413207846971",
+      "images": [
+        "https://pbs.twimg.com/media/GTIbvplbEAA6fJT.jpg?name=orig",
+        "https://pbs.twimg.com/media/GTIbvzGbsAArCLB.jpg?name=orig",
+        "https://pbs.twimg.com/media/GTIbvpKbgAAk-Ze.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1849773137132650822": {
+      "id": "1849773137132650822",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2024年10月25日",
+      "text": "動画更新しました \nオトモの装備変更(南国風)\n凍てつく国の白い騎士🗡️\n強敵ベリオロスと激突\n\n3Gで戦ってきたモンスター達に苦戦する\nガンキンやジョーでもやられてるし\n\nMHWIB: PS5から新しい世代の狩猟に part17\nhttps://youtu.be/ZuQc9xQGCCY?si=evER5ekmSW9t83Nr\n\n#PS5から新しい世代の狩猟に #MHWIB_r0play",
+      "url": "https://twitter.com/rausfive/status/1849773137132650822",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1849771456458354688/pu/img/Qw61iBH97q6ZsJSd.jpg",
+        "url": "https://twitter.com/rausfive/status/1849773137132650822/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1852350397144506834": {
+      "id": "1852350397144506834",
+      "handle": "ShinatsuHikoWhy",
+      "name": "しなつひこ(仮",
+      "date": "2024年11月1日",
+      "text": "#MHWilds #モンハンワイルズ\n#モンハンワイルズOBT\n\n【スナノリュウセイ】\n\n隔ての砂原に生息する、青いネズミか鳥みたいなレア環境生物。\n夜間にのみ出現し、セクレトを遥かに凌駕する速さで逃げていく。\n捕獲するには音爆弾で動きを止めるのが最適。\n正直、捕獲難易度はフワフワクイナを越える。",
+      "url": "https://twitter.com/ShinatsuHikoWhy/status/1852350397144506834",
+      "images": [
+        "https://pbs.twimg.com/media/GbTe3kla8AAMRk4.jpg?name=orig",
+        "https://pbs.twimg.com/media/GbTe3kjb0AAOU2V.jpg?name=orig",
+        "https://pbs.twimg.com/media/GbTe3kla4AAtE6H.jpg?name=orig",
+        "https://pbs.twimg.com/media/GbTe3kja0AES6Cp.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1853419344262508678": {
+      "id": "1853419344262508678",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2024年11月4日",
+      "text": "本日終了したワイルズβ版の動画を更新しました🗡️\n製品版でも太刀と双剣を主軸に戦っていきます\n \nモンハンワイルズオープンβ版テスト\nTwitchで配信していました🚩\n\nMHWilds: PS5から新しい世代の狩猟へ β-2\nhttps://youtu.be/BYalqNrObHE?si=K51hka6-0T5J7STi\n\n#PS5から新しい世代の狩猟へ #MHWilds_r0play",
+      "url": "https://twitter.com/rausfive/status/1853419344262508678",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1853418289751547904/pu/img/4dk_u7u2fxIMR_8H.jpg",
+        "url": "https://twitter.com/rausfive/status/1853419344262508678/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1859593737279590592": {
+      "id": "1859593737279590592",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1870384131017932842": {
+      "id": "1870384131017932842",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2024年12月21日",
+      "text": "なんとか手に入れました\n#転身の装衣 #平伏するより他に無し",
+      "url": "https://twitter.com/rausfive/status/1870384131017932842",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1870383734958194689/pu/img/WwL6sBbAElSTo4Q7.jpg",
+        "url": "https://twitter.com/rausfive/status/1870384131017932842/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1870394339924574372": {
+      "id": "1870394339924574372",
+      "handle": "3m1ek",
+      "name": "𝚋𝚒𝚛𝚍",
+      "date": "2024年12月21日",
+      "text": "島根にある美術館の庭がもはや絵画",
+      "url": "https://twitter.com/3m1ek/status/1870394339924574372",
+      "images": [
+        "https://pbs.twimg.com/media/GfT5vQiagAEBLgC.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1872791982382432540": {
+      "id": "1872791982382432540",
+      "handle": "Heavy_Ninja",
+      "name": "ヘビィ・ニンジャ",
+      "date": "2024年12月28日",
+      "text": "ワールドとライズはどっちも新規層開拓をかなり意識した内容あるいはプロモーションだったけど、ワイルズは「顧客層はもう盤石だからシリーズファンの為だけに記念大作作ったれ」みたいな心意気を感じてるヘビィね\n\n発売前に武器種バランスの話ひたすら詰めてるのすごいよね",
+      "url": "https://twitter.com/Heavy_Ninja/status/1872791982382432540",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1874638044374204918": {
+      "id": "1874638044374204918",
+      "handle": "muchatanu",
+      "name": "ゆっくりむちゃたぬき【ゆっくり実況】",
+      "date": "2025年1月2日",
+      "text": "この当時の攻略本の\n絶対全部読まないだろってくらいクソ分厚いのがね\n\nそそるんだよね",
+      "url": "https://twitter.com/muchatanu/status/1874638044374204918",
+      "images": [
+        "https://pbs.twimg.com/media/GgQNXW6bkAA8Btf.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1875867362253250688": {
+      "id": "1875867362253250688",
+      "handle": "fashionpressnet",
+      "name": "Fashion Press",
+      "date": "2025年1月5日",
+      "text": "「パイの実」×チョコレート バンクの“生”スイーツ、ココア香るパイ生地に濃厚オリジナルチョコ - https://www.fashion-press.net/news/128161",
+      "url": "https://twitter.com/fashionpressnet/status/1875867362253250688",
+      "images": [
+        "https://pbs.twimg.com/media/GghrbAsagAAIRA4.jpg?name=orig",
+        "https://pbs.twimg.com/media/GghrbHfbUAEIZxM.jpg?name=orig",
+        "https://pbs.twimg.com/media/GghrbPAbMAAIuBu.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1876483676659397039": {
+      "id": "1876483676659397039",
+      "handle": "ntv_rd",
+      "name": "日テレR&Dラボ",
+      "date": "2025年1月7日",
+      "text": "世界で唯一、三菱電機しか製造していない『スパイラルエスカレーター』、ラスベガスで発見！美しい。世界で輝く日本の技術",
+      "url": "https://twitter.com/ntv_rd/status/1876483676659397039",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1876483456940769280/img/7m7-wjTWrhQy5hGH.jpg",
+        "url": "https://twitter.com/ntv_rd/status/1876483676659397039/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1876595252947202278": {
+      "id": "1876595252947202278",
+      "handle": "uchuzine",
+      "name": "uchuzine👊格ゲー開発",
+      "date": "2025年1月7日",
+      "text": "バーチャファイターの新作が「過去の格ゲーと違う！」のがガードの処理。\n\n現実では格ゲーのようにガード（ブロック）するより捌き（パリィ）が多いけど、\n相手の打撃位置に合わせて適切なパリィに分岐し、反撃に転じる動作まで表現されてる👀\n\n格ゲーの戦い方そのものを問い直す開発の気概を感じる。",
+      "url": "https://twitter.com/uchuzine/status/1876595252947202278",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1876594571951656960/pu/img/mlLb9Q1SELac7wLE.jpg",
+        "url": "https://twitter.com/uchuzine/status/1876595252947202278/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1876903206736794035": {
+      "id": "1876903206736794035",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年1月8日",
+      "text": "第2回のオープンベータテストが期間限定で実施決定！\n\n発売迫る『モンスターハンターワイルズ』プロデューサー辻󠄀本良三より、ハンターの皆様へ新年のご挨拶をお届けします！ぜひご覧ください！\n\n第2回オープンベータテストの情報はこちら\nhttps://www.monsterhunter.com/wilds/ja-jp/obt/\n#モンハンワイルズ #MHWs #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1876903206736794035",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1876901151616180224/pu/img/89c972GAZRSq-CM8.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1876903206736794035/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1875902821582909617": {
+      "id": "1875902821582909617",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1874025396351705104": {
+      "id": "1874025396351705104",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1877691889509613972": {
+      "id": "1877691889509613972",
+      "handle": "mina_bass3737",
+      "name": "MINA",
+      "date": "2025年1月10日",
+      "text": "5弦🎸🎸🎸🎸🎸\nタッピングもしてみたよ！\nここにも載せるね💙💙💙\nI also tried tapping on a 5-string bass:)\n\nUNDEAD / YOASOBI さん",
+      "url": "https://twitter.com/mina_bass3737/status/1877691889509613972",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1877691848925511680/pu/img/I2EB9JWH0ugbCc9e.jpg",
+        "url": "https://twitter.com/mina_bass3737/status/1877691889509613972/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1877170794079334701": {
+      "id": "1877170794079334701",
+      "handle": "ka2aki86",
+      "name": "佐藤航陽（さとうかつあき）",
+      "date": "2025年1月9日",
+      "text": "宇宙ステーション船内で水をぶつけ合ったシミュレーションしてみた結果が面白い。微小重力下での流体の相互作用を解析して可視化。あらゆる宇宙物理現象をデジタル上で再現していく実験中🪐",
+      "url": "https://twitter.com/ka2aki86/status/1877170794079334701",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1877170701712633859/img/nexZHiWFH5ELBYKn.jpg",
+        "url": "https://twitter.com/ka2aki86/status/1877170794079334701/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1877628110486614177": {
+      "id": "1877628110486614177",
+      "handle": "rausfive",
+      "name": "raus 🎮",
+      "date": "2025年1月10日",
+      "text": "動画更新しました \nライド解放 ボワボワとの文化交流\n暴れん坊大将狩猟大作戦\n亜種モンスターの活性化\n\n今回で全てのモンスターライドを解放\nジャナフ亜種は氷牙刀で行けば良かった…\n\nMHWIB: PS5から新しい世代の狩猟に part25\nhttps://youtu.be/WyeRCpkHx2U\n\n#PS5から新しい世代の狩猟に #MHWIB_r0play",
+      "url": "https://twitter.com/rausfive/status/1877628110486614177",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1877627990118707200/pu/img/aRZTvVl5hVYwmbXE.jpg",
+        "url": "https://twitter.com/rausfive/status/1877628110486614177/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1877903235316637958": {
+      "id": "1877903235316637958",
+      "handle": "Kaze3681",
+      "name": "Kaze-3681",
+      "date": "2025年1月11日",
+      "text": "全国のイオンモールを対象にテナントの観点から見たTier表を作成しました。",
+      "url": "https://twitter.com/Kaze3681/status/1877903235316637958",
+      "images": [
+        "https://pbs.twimg.com/media/Gg-m1rybQAADCpZ.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1878263694507069662": {
+      "id": "1878263694507069662",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年1月12日",
+      "text": "狩猟解禁まであと【47日】！！\n\n広大な、禁じられた地。\n押し寄せるモンスターの群れに、大地を覆う異常気象。\nそして、まだ見ぬ生態系。\n仲間たちと壮大な物語を紡ぎ、圧巻の狩猟体験へ、突き進め！\n\n驚天動地の、狩りがくる。\nhttps://www.monsterhunter.com/wilds/ja-jp/product/\n#モンハンワイルズ #MHWs #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1878263694507069662",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1839315981489025029/pu/img/o3bUJAHyFQ8wTGQg.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1878263694507069662/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1879386569112769022": {
+      "id": "1879386569112769022",
+      "handle": "4GamerNews",
+      "name": "4Gamer",
+      "date": "2025年1月15日",
+      "text": "定評のある8BitDoの小型ゲームパッドをスマートフォンに取り付けて，携帯ゲーム機のようにして遊べる周辺機器が登場\n\nhttps://www.4gamer.net/games/999/G999905/20250115020/\n\n「8BitDo Micro/Zero2 clip」は，「8BitDo Micro」や「8BitDo Zero2」をスマートフォンに取り付けられる",
+      "url": "https://twitter.com/4GamerNews/status/1879386569112769022",
+      "images": [
+        "https://pbs.twimg.com/media/GhTsHzLaEAApv0p.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1879818975078690831": {
+      "id": "1879818975078690831",
+      "handle": "kuma_d_fes",
+      "name": "熊野寮広報局",
+      "date": "2025年1月16日",
+      "text": "この書き初めちょっとおもろいな。",
+      "url": "https://twitter.com/kuma_d_fes/status/1879818975078690831",
+      "images": [
+        "https://pbs.twimg.com/media/GhZ1YAibIAARo4y.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1880317598040223873": {
+      "id": "1880317598040223873",
+      "handle": "IaaIto",
+      "name": "SITO.(シト)",
+      "date": "2025年1月18日",
+      "text": "@DrYametai キャベツ農家です。\n力の限り水かけまくりましたがやはり自然降雨には遠く及びませんでした。",
+      "url": "https://twitter.com/IaaIto/status/1880317598040223873",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1880317511788556289/img/q5kaoVVxdeItEIS6.jpg",
+        "url": "https://twitter.com/IaaIto/status/1880317598040223873/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1880583102290157925": {
+      "id": "1880583102290157925",
+      "handle": "LWITBR1906",
+      "name": "石川貴也",
+      "date": "2025年1月18日",
+      "text": "ビックマックセットが2300円くらいするし、ホテルは3万円払ってもギリ個室みたいな部屋しか泊まれないし、あまりの物価の高さに渡航する前から幾度となく心折れそうになるけど、帰る頃にはまたいつか絶対行きたいと思わせてくれる国がスイス。時計の国のハイキングは永遠に虜。",
+      "url": "https://twitter.com/LWITBR1906/status/1880583102290157925",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1880582886342160384/img/lWSlO-osVj30SRKD.jpg",
+        "url": "https://twitter.com/LWITBR1906/status/1880583102290157925/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1881864521498935651": {
+      "id": "1881864521498935651",
+      "handle": "piao_piano",
+      "name": "ぴあお",
+      "date": "2025年1月22日",
+      "text": "時々無性にショパンが沁み入る時があるんです。 いや、結構頻繁か。\n\nショパン 夜想曲Op.9-1",
+      "url": "https://twitter.com/piao_piano/status/1881864521498935651",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1881864409678745600/pu/img/5kTFcth9__UFVS_Y.jpg",
+        "url": "https://twitter.com/piao_piano/status/1881864521498935651/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1882032034706858136": {
+      "id": "1882032034706858136",
+      "handle": "tomaton1018",
+      "name": "とまとん",
+      "date": "2025年1月22日",
+      "text": "任天堂のロゴの歴史ってこんなにあったんだ…",
+      "url": "https://twitter.com/tomaton1018/status/1882032034706858136",
+      "images": [
+        "https://pbs.twimg.com/media/Gh5SKMXagAAux5Y.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1882189534697492803": {
+      "id": "1882189534697492803",
+      "handle": "PokemonOST",
+      "name": "Pokémon Music 🎵",
+      "date": "2025年1月23日",
+      "text": "Route 104, from Pokémon Ruby, Sapphire and Emerald (2002)",
+      "url": "https://twitter.com/PokemonOST/status/1882189534697492803",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1882189244359122945/pu/img/ls-kDI5bmj_NH8pJ.jpg",
+        "url": "https://twitter.com/PokemonOST/status/1882189534697492803/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1882269514139849005": {
+      "id": "1882269514139849005",
+      "handle": "ore825",
+      "name": "リュウジ@料理のおじさんバズレシピ",
+      "date": "2025年1月23日",
+      "text": "えっ、炎上してんのこれ！？\n\nいや、独り暮らしでパスタとソースを一緒の鍋で茹でるとかみんなやるでしょ…！？やらない！？\n\nhttps://haisoku.jp/archives/26771886.html",
+      "url": "https://twitter.com/ore825/status/1882269514139849005",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1882369823293993106": {
+      "id": "1882369823293993106",
+      "handle": "7a_airuuu",
+      "name": "7a",
+      "date": "2025年1月23日",
+      "text": "MHW:IB 寒空に響く凱歌(クエストクリアBGM)",
+      "url": "https://twitter.com/7a_airuuu/status/1882369823293993106",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1882369352831467521/img/zW-2d_K9S3ANVdtc.jpg",
+        "url": "https://twitter.com/7a_airuuu/status/1882369823293993106/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1879815871410897287": {
+      "id": "1879815871410897287",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1882460375700128211": {
+      "id": "1882460375700128211",
+      "handle": "acchucastform",
+      "name": "Acchu",
+      "date": "2025年1月24日",
+      "text": "やったことなかったけど荒地の穴ってモンスター投げて落とせるんだね😇",
+      "url": "https://twitter.com/acchucastform/status/1882460375700128211",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1882460313456607235/img/eLg5LffsEBoceg0t.jpg",
+        "url": "https://twitter.com/acchucastform/status/1882460375700128211/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1882805595427971076": {
+      "id": "1882805595427971076",
+      "handle": "TheYisusOne",
+      "name": "Yisuno ⚝ | SKARM BELIEVER",
+      "date": "2025年1月25日",
+      "text": "WIP of my next Pokemon animation",
+      "url": "https://twitter.com/TheYisusOne/status/1882805595427971076",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1882803825687289856/pu/img/OHfZCMH-Wove_fgd.jpg",
+        "url": "https://twitter.com/TheYisusOne/status/1882805595427971076/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1883530830217355452": {
+      "id": "1883530830217355452",
+      "handle": "TheYisusOne",
+      "name": "Yisuno ⚝ | SKARM BELIEVER",
+      "date": "2025年1月27日",
+      "text": "When Pikachu raises its tail, it might get struck by lightning, which this Pokemon would absorb and store in its cheeks as electricity.",
+      "url": "https://twitter.com/TheYisusOne/status/1883530830217355452",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1883529733004017664/pu/img/Nje0XPVB0uQegj0L.jpg",
+        "url": "https://twitter.com/TheYisusOne/status/1883530830217355452/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1883949469638803476": {
+      "id": "1883949469638803476",
+      "handle": "MARCROSMMM14",
+      "name": "マルクロス /恐竜公式声優 🎙🦖🔞🇯🇵use VPN",
+      "date": "2025年1月28日",
+      "text": "プレイステーション 2 でオンラインが機能するかどうかを確認したかった \nI wanted to check if the online mode works on my Playstation 2 [yes it works] \nMONSTER HUNTER  G AND MH2Dos",
+      "url": "https://twitter.com/MARCROSMMM14/status/1883949469638803476",
+      "images": [
+        "https://pbs.twimg.com/media/GiUiCR8XwAEc4D7.jpg?name=orig",
+        "https://pbs.twimg.com/media/GiUiCWhWIAAg0jV.jpg?name=orig",
+        "https://pbs.twimg.com/media/GiUiCbIWcAAooog.jpg?name=orig"
+      ],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1883949428249092096/pu/img/s8z1X3wDeMf-GMnp.jpg",
+        "url": "https://twitter.com/MARCROSMMM14/status/1883949469638803476/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1884389716608356728": {
+      "id": "1884389716608356728",
+      "handle": "PokemonOST",
+      "name": "Pokémon Music 🎵",
+      "date": "2025年1月29日",
+      "text": "National Park, from Pokémon Gold, Silver and Crystal (1999)",
+      "url": "https://twitter.com/PokemonOST/status/1884389716608356728",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1884389201606512640/pu/img/7pNmID0uV3U5Z-uV.jpg",
+        "url": "https://twitter.com/PokemonOST/status/1884389716608356728/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1884522498609316036": {
+      "id": "1884522498609316036",
+      "handle": "PokemonOST",
+      "name": "Pokémon Music 🎵",
+      "date": "2025年1月29日",
+      "text": "Verdanturf Town, from Pokémon Ruby, Sapphire and Emerald (2002)",
+      "url": "https://twitter.com/PokemonOST/status/1884522498609316036",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1884521980918980608/pu/img/xG444oqrMIG7Y759.jpg",
+        "url": "https://twitter.com/PokemonOST/status/1884522498609316036/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1885013858726674560": {
+      "id": "1885013858726674560",
+      "handle": "PlayStation",
+      "name": "PlayStation",
+      "date": "2025年1月31日",
+      "text": "Ride, hunt, and triumph together on PS5 in Monster Hunter Wilds: http://play.st/4gjmczs",
+      "url": "https://twitter.com/PlayStation/status/1885013858726674560",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1884970150098558976/img/gCkRyJ_axuTkdcMe.jpg",
+        "url": "https://twitter.com/PlayStation/status/1885013858726674560/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1885613607830130936": {
+      "id": "1885613607830130936",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年2月1日",
+      "text": "『モンスターハンターワイルズ』\n2025年2月28日(金)の狩猟解禁まであと【27日】！！\n\n予約をして、限定特典「ギルドナイトシリーズ」や「希望の護石」を必ず入手しよう。\n\nhttps://www.monsterhunter.com/wilds/ja-jp/product/\n#モンハンワイルズ #MHWs #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1885613607830130936",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1885613440145989632/pu/img/0OEQYEriueSCz5d_.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1885613607830130936/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1885251686815691004": {
+      "id": "1885251686815691004",
+      "handle": "akindosushiroco",
+      "name": "スシロー",
+      "date": "2025年1月31日",
+      "text": "",
+      "url": "https://twitter.com/akindosushiroco/status/1885251686815691004",
+      "images": [
+        "https://pbs.twimg.com/media/GicoLaSaYAM8PMH.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1882650236012945900": {
+      "id": "1882650236012945900",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1886905149349941457": {
+      "id": "1886905149349941457",
+      "handle": "kotoriChaMao",
+      "name": "Kotori🕊️",
+      "date": "2025年2月5日",
+      "text": "アルシュベルド龍属性使ってるぅぅ！？かっこよ！",
+      "url": "https://twitter.com/kotoriChaMao/status/1886905149349941457",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1886905088113041409/img/ie-7hHkcnbY5N09m.jpg",
+        "url": "https://twitter.com/kotoriChaMao/status/1886905149349941457/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1888057055048778147": {
+      "id": "1888057055048778147",
+      "handle": "akaisuneo",
+      "name": "まっちゃん",
+      "date": "2025年2月8日",
+      "text": "PSN障害で原神もモンハンもできないし外寒いのでお昼からお鍋食べてぬくぬくします🍲",
+      "url": "https://twitter.com/akaisuneo/status/1888057055048778147",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1888057027689381888/pu/img/IG7DhmLI4XEz5PNL.jpg",
+        "url": "https://twitter.com/akaisuneo/status/1888057055048778147/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1888182236270272969": {
+      "id": "1888182236270272969",
+      "handle": "snack_tanukana_",
+      "name": "スナックたぬかな【まとめ&切り抜き】",
+      "date": "2025年2月8日",
+      "text": "【たぬかな相談室】「彼女が浮気もしくはパパ活をしています、どうしたらいいですか？」←こんなとこで聞くような男やから浮気されんねん、情けなw【2025/2/4切り抜き】https://youtu.be/tKZHDUQtcBw",
+      "url": "https://twitter.com/snack_tanukana_/status/1888182236270272969",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1887746573083508737/pu/img/poof5dSFYPilM6_g.jpg",
+        "url": "https://twitter.com/snack_tanukana_/status/1888182236270272969/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1888388164559220736": {
+      "id": "1888388164559220736",
+      "handle": "ice_flower87",
+      "name": "氷菓",
+      "date": "2025年2月9日",
+      "text": "おはようございます🌸\n捕獲用麻酔玉が枯渇するので採取する事が多いですが、個人的にマップを開いた後に左下のアイコンフィルター→草マーク→採取を選択\nってした方が自動で連れて行ってくれるから便利✨\n皆で楽しんでこー٩(｡•ω<｡)و\n#MHWilds",
+      "url": "https://twitter.com/ice_flower87/status/1888388164559220736",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1888387929309110272/pu/img/lCowTrj26Ok-ot0w.jpg",
+        "url": "https://twitter.com/ice_flower87/status/1888388164559220736/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1888474629825843265": {
+      "id": "1888474629825843265",
+      "handle": "Carutea_",
+      "name": "Kazu",
+      "date": "2025年2月9日",
+      "text": "構図的にナタが言ってるっぽくて笑う",
+      "url": "https://twitter.com/Carutea_/status/1888474629825843265",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1889806780269732240": {
+      "id": "1889806780269732240",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年2月13日",
+      "text": "見たことのない姿のリオレウスが登場！？\n \nhttps://www.monsterhunter.com/wilds/ja-jp/\n#モンハンワイルズ #MHWs #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1889806780269732240",
+      "images": [
+        "https://pbs.twimg.com/media/GjnxAyOaIAIYJK-.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1889328809054224698": {
+      "id": "1889328809054224698",
+      "handle": "duolingo",
+      "name": "Duolingo",
+      "date": "2025年2月12日",
+      "text": "an important message from Duolingo",
+      "url": "https://twitter.com/duolingo/status/1889328809054224698",
+      "images": [
+        "https://pbs.twimg.com/media/Gjg5y9wWUAE0SnR.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1889848069929460072": {
+      "id": "1889848069929460072",
+      "handle": "NETNODAIDANCHOU",
+      "name": "モンハンネタbot",
+      "date": "2025年2月13日",
+      "text": "モンハンクロス思い出した",
+      "url": "https://twitter.com/NETNODAIDANCHOU/status/1889848069929460072",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1889848045686456320/img/6oa7ZMfeCLel5E_j.jpg",
+        "url": "https://twitter.com/NETNODAIDANCHOU/status/1889848069929460072/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1890276610211041433": {
+      "id": "1890276610211041433",
+      "handle": "itotamotsu",
+      "name": "伊藤存",
+      "date": "2025年2月14日",
+      "text": "COFFEEってRGBとして読み込めるじゃんと気づいて調べてみたら綺麗な翡翠色だった",
+      "url": "https://twitter.com/itotamotsu/status/1890276610211041433",
+      "images": [
+        "https://pbs.twimg.com/media/GjucjrhacAE_gIi.jpg?name=orig",
+        "https://pbs.twimg.com/media/GjucjsdbMAAFTfv.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1890793190728360415": {
+      "id": "1890793190728360415",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年2月16日",
+      "text": "「モンスターハンター」シリーズの歴代料理🐱🍖\n\n『モンスターハンターポータブル 2nd G』から『モンスターハンターワイルズ』まで、アイルーたちの料理を振り返る！\n\nPS5®『モンスターハンターワイルズ』は2月28日（金）発売！",
+      "url": "https://twitter.com/PlayStation_jp/status/1890793190728360415",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/Gjkfb7FbkAAr90r.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1890793190728360415/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1891781009978556865": {
+      "id": "1891781009978556865",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年2月18日",
+      "text": "「雪獅子 ドドブランゴ」登場！\n \n新TVCM「止まらない狩りの熱狂」をご覧になった方はお気づきの通り、「モンスターハンターワイルズ」には「ドドブランゴ」も登場！\n \n本作の生態系の中で、いつどのように登場するのか、お楽しみに。\n\nhttps://www.youtube.com/watch?v=1gAJDxyQL08\n#モンハンワイルズ #MHWs #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1891781009978556865",
+      "images": [
+        "https://pbs.twimg.com/media/GkD0oxQboAAxSNc.jpg?name=orig"
+      ],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1891780836338585600/pu/img/Uh45D4ROL4U1muTQ.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1891781009978556865/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1892078641653350853": {
+      "id": "1892078641653350853",
+      "handle": "TDS_Noel",
+      "name": "Noel",
+      "date": "2025年2月19日",
+      "text": "SteamとPS5と併せて123時間遊んでいたワイルズベータで一番面白かったのは、クナファ村の家を破壊できることを発見した時です\n多分世界初の瞬間をみてみましょう\n\nIn my 123 hours on Wilds beta, accidentally destroying a house in Kunafa was the funniest moment ever\n\n#MHWilds #MHWildsbeta",
+      "url": "https://twitter.com/TDS_Noel/status/1892078641653350853",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1892077013139382272/pu/img/K9Tw0sGztQEaM6Lg.jpg",
+        "url": "https://twitter.com/TDS_Noel/status/1892078641653350853/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1892186062392565976": {
+      "id": "1892186062392565976",
+      "handle": "oleo_arts",
+      "name": "Leo Suzuki / 禮央",
+      "date": "2025年2月19日",
+      "text": "ジン・ダハド、ワイルズ発売日までに完成させたい！！\n #MHWilds #MHWs #モンハンワイルズ",
+      "url": "https://twitter.com/oleo_arts/status/1892186062392565976",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1892186006297972736/img/cpbtv2amrhwxppHY.jpg",
+        "url": "https://twitter.com/oleo_arts/status/1892186062392565976/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1896057243956887983": {
+      "id": "1896057243956887983",
+      "handle": "kujyakugreen",
+      "name": "くじゃくグリーン！",
+      "date": "2025年3月2日",
+      "text": "モンハンのチーズナンでインドカレー屋さんが破壊された(爆売れしてる)のおもろすぎ\n\n風が吹いたら桶屋が儲かるの現代版じゃんww\nモンハンが売れてインドカレー屋が儲かるwwww",
+      "url": "https://twitter.com/kujyakugreen/status/1896057243956887983",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1896683522473234905": {
+      "id": "1896683522473234905",
+      "handle": "maromaromonhan",
+      "name": "マロ🐾モンハンワイルズ",
+      "date": "2025年3月4日",
+      "text": "緋の森の隠されたダイビングスポットがめちゃくちゃ綺麗だった",
+      "url": "https://twitter.com/maromaromonhan/status/1896683522473234905",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1896683491984625665/pu/img/oyWP3n7xJaC9FUFn.jpg",
+        "url": "https://twitter.com/maromaromonhan/status/1896683522473234905/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1896926121004028003": {
+      "id": "1896926121004028003",
+      "handle": "Karasu_Agent",
+      "name": "アゲント",
+      "date": "2025年3月4日",
+      "text": "いた…トゥナさんが水中泳いでる…\n迫力やばすぎ…\n#モンハンワイルズ  #MHWilds          \n#PS5share",
+      "url": "https://twitter.com/Karasu_Agent/status/1896926121004028003",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1896925975856005120/img/wak7YmbO0AXW1NZz.jpg",
+        "url": "https://twitter.com/Karasu_Agent/status/1896926121004028003/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1890626684933574779": {
+      "id": "1890626684933574779",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1897292008873714061": {
+      "id": "1897292008873714061",
+      "handle": "kotoriChaMao",
+      "name": "Kotori🕊️",
+      "date": "2025年3月5日",
+      "text": "ワイルズの太刀赤ゲージで△→R2ループえぐい強い",
+      "url": "https://twitter.com/kotoriChaMao/status/1897292008873714061",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1897288685131071488/img/h3eFH8NYv793P_fN.jpg",
+        "url": "https://twitter.com/kotoriChaMao/status/1897292008873714061/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1897577083586429022": {
+      "id": "1897577083586429022",
+      "handle": "AUTOMATONJapan",
+      "name": "AUTOMATON（オートマトン）",
+      "date": "2025年3月6日",
+      "text": "【ニュース】『モンスターハンターワイルズ』で「タコ足アイルー」が流行る。脳アイルーも\nhttps://automaton-media.com/articles/newsjp/monster-hunter-wilds-20250306-330673/",
+      "url": "https://twitter.com/AUTOMATONJapan/status/1897577083586429022",
+      "images": [
+        "https://pbs.twimg.com/media/GlWMKIXWYAAbN9t.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1898256143182622801": {
+      "id": "1898256143182622801",
+      "handle": "denfaminicogame",
+      "name": "電ファミニコゲーマー",
+      "date": "2025年3月8日",
+      "text": "『モンハンワイルズ』ドドブランゴとの\"あのシーン\"を19年ごしに再現できて感動する海外ハンターたち。「鍔迫り合い」で『モンハン2』OPを再現可能\nhttps://news.denfaminicogamer.jp/news/250308h\n\n大剣でドドブランゴと肉薄するハンターの姿に、海外では「これをやりたくて19年待った」「やってみたい」とコメントで賑わう",
+      "url": "https://twitter.com/denfaminicogame/status/1898256143182622801",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1898256114401296384/pu/img/6_jY-oxZ6aI6EyA0.jpg",
+        "url": "https://twitter.com/denfaminicogame/status/1898256143182622801/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1898651448034103393": {
+      "id": "1898651448034103393",
+      "handle": "Ruler_chaosMH",
+      "name": "Mr.合気(70)",
+      "date": "2025年3月9日",
+      "text": "歴戦ゴアをしばくのが日課になってる\nそういや第1弾アプデでタマミツネ来たら、真っ先に太刀のカカルクモナキ作りたいね\n\n#MHWilds\n#モンハンワイルズ",
+      "url": "https://twitter.com/Ruler_chaosMH/status/1898651448034103393",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1898649358419263488/pu/img/GqSrd4ZON3lbV0RF.jpg",
+        "url": "https://twitter.com/Ruler_chaosMH/status/1898651448034103393/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1898596614425751667": {
+      "id": "1898596614425751667",
+      "handle": "neora31",
+      "name": "ねおらー３１♎",
+      "date": "2025年3月9日",
+      "text": "「最近の子はオートセーブに慣れて　負けたら全部消えることに慣れてないのかな？」みたいな雑がたりしてるのが流れてきて\n\n「マインクラフトにはハードコアモードと呼ばれる　死んだら全てのセーブデータが消失して最初からになるモードがあります」で論破した",
+      "url": "https://twitter.com/neora31/status/1898596614425751667",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1898724601519337770": {
+      "id": "1898724601519337770",
+      "handle": "MHWilds_game8",
+      "name": "モンハンワイルズ攻略@Game8",
+      "date": "2025年3月9日",
+      "text": "スリンガー採取の小技。\n納刀中・セクレト騎乗中に、『L2＋十字キー』で付近のアイテムを選択！\n\nL2＋十字⇧⇩：画面左でアイテムを選択\nL2＋十字⇦⇨：アイテムにカメラが向く\n\nセクレトでの移動や、ストーリーの移動中に使ってみて下さい。\nhttps://game8.jp/mhwilds/674767#hl_2\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MHWilds_game8/status/1898724601519337770",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1898723924499922944/pu/img/cHv1FIG9_NkYoWX1.jpg",
+        "url": "https://twitter.com/MHWilds_game8/status/1898724601519337770/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1898873227759460587": {
+      "id": "1898873227759460587",
+      "handle": "sykCpa19",
+      "name": "モンハンお姉さん(Sasha)",
+      "date": "2025年3月10日",
+      "text": "ドドブランゴくん、見えない何かと戦ってる！\nちなみに最小金冠👑の子でした",
+      "url": "https://twitter.com/sykCpa19/status/1898873227759460587",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1898873133580599296/img/e8ueXDZEhGLEn1iA.jpg",
+        "url": "https://twitter.com/sykCpa19/status/1898873227759460587/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1899342840062218260": {
+      "id": "1899342840062218260",
+      "handle": "imasara0nagara",
+      "name": "今永さらら⏰ 💚カイロソフト&ゲーセンLOVEなVtuber",
+      "date": "2025年3月11日",
+      "text": "1万4千再生⁉️\n高評価700件\nコメント31件\nほんとにあにがとぉごじゃます❣️❣️❣️\n\n石やモンハンのすごさを目の当たりにするとともに\n改めてさららは色々なコンテンツの力を借りてることを実感したのだ\n\nそれらに泥を塗らないように\n出来れば何か少しお返しが出来るような活動をしていきたいのんすね✨",
+      "url": "https://twitter.com/imasara0nagara/status/1899342840062218260",
+      "images": [
+        "https://pbs.twimg.com/media/GlvSPm6XAAA32_s.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1899898204512280889": {
+      "id": "1899898204512280889",
+      "handle": "denfaminicogame",
+      "name": "電ファミニコゲーマー",
+      "date": "2025年3月13日",
+      "text": "日本人、世界で1番寝てないけど、世界で1番規則正しく寝ているらしい。『ポケモンスリープ』ユーザー調査\nhttps://news.denfaminicogamer.jp/news/2503132k\n\n不規則な睡眠による時差ぼけ「睡眠ソーシャルジェットラグ」についての調査で、日本人ユーザーは「ずれ」が最も少ない結果に。「ねむりの約束」もちゃんと守る",
+      "url": "https://twitter.com/denfaminicogame/status/1899898204512280889",
+      "images": [
+        "https://pbs.twimg.com/media/Gl3LWMsa4AEJjcL.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1899381930447286312": {
+      "id": "1899381930447286312",
+      "handle": "maromaromonhan",
+      "name": "マロ🐾モンハンワイルズ",
+      "date": "2025年3月11日",
+      "text": "スナノリュウセイと追いかけっこ(音アリでどうぞ)",
+      "url": "https://twitter.com/maromaromonhan/status/1899381930447286312",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1899381898721607680/pu/img/LDNVXZ2qOJSLYfmw.jpg",
+        "url": "https://twitter.com/maromaromonhan/status/1899381930447286312/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1900154296068604068": {
+      "id": "1900154296068604068",
+      "handle": "onjidayo_nuts",
+      "name": "オンジ(YouTube垢)",
+      "date": "2025年3月13日",
+      "text": "もしもタシンおじさんが本当に黒幕だったら\n#モンハンワイルズ",
+      "url": "https://twitter.com/onjidayo_nuts/status/1900154296068604068",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1900154028895723525/pu/img/LObPdBW1UZBNfnAP.jpg",
+        "url": "https://twitter.com/onjidayo_nuts/status/1900154296068604068/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1901608366939783592": {
+      "id": "1901608366939783592",
+      "handle": "bushkahatesyou",
+      "name": "nuna",
+      "date": "2025年3月17日",
+      "text": "jazzified Ravel is soooooo cooool \n\nIg @ deepdarkvibes",
+      "url": "https://twitter.com/bushkahatesyou/status/1901608366939783592",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1901608296710393856/img/9AD_W6AQtsuWkL_o.jpg",
+        "url": "https://twitter.com/bushkahatesyou/status/1901608366939783592/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1902315506524106760": {
+      "id": "1902315506524106760",
+      "handle": "AskewVincent1",
+      "name": "Kasimir.V",
+      "date": "2025年3月19日",
+      "text": "Charging mode⚡️\n#MHWilds",
+      "url": "https://twitter.com/AskewVincent1/status/1902315506524106760",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1902315138616848385/pu/img/H6DVj6VckXC6mrjV.jpg",
+        "url": "https://twitter.com/AskewVincent1/status/1902315506524106760/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1903648113346367510": {
+      "id": "1903648113346367510",
+      "handle": "acorn3_",
+      "name": "aco",
+      "date": "2025年3月23日",
+      "text": "歴戦アルシュベルド ヘビィボウガン ソロ 1分37秒",
+      "url": "https://twitter.com/acorn3_/status/1903648113346367510",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1903647678619369472/pu/img/k1HquS4RwTqKe0Hz.jpg",
+        "url": "https://twitter.com/acorn3_/status/1903648113346367510/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1903833096656658872": {
+      "id": "1903833096656658872",
+      "handle": "yuutyon159",
+      "name": "ゼノン",
+      "date": "2025年3月24日",
+      "text": "歴戦バーラハーラとやり合ってたら偶然スナノリュウセイ捕まえられたぜ！捕まえ方は知ってはいたけど耳良い奴がこんな至近距離で音爆弾食らったら鼓膜終わりそう",
+      "url": "https://twitter.com/yuutyon159/status/1903833096656658872",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1903832942369198080/img/EzN9Sv9YeDqaj9zK.jpg",
+        "url": "https://twitter.com/yuutyon159/status/1903833096656658872/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1904541012409926123": {
+      "id": "1904541012409926123",
+      "handle": "AUTOMATONJapan",
+      "name": "AUTOMATON（オートマトン）",
+      "date": "2025年3月25日",
+      "text": "【ニュース】『モンスターハンターワイルズ』無料タイトルアプデ第2弾で「ラギアクルス」がとうとう復活か。最新映像でちら見せ\nhttps://automaton-media.com/articles/newsjp/monster-hunter-wilds-20250325-332718/",
+      "url": "https://twitter.com/AUTOMATONJapan/status/1904541012409926123",
+      "images": [
+        "https://pbs.twimg.com/media/Gm5J6edaUAEpPHF.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1905929459812778380": {
+      "id": "1905929459812778380",
+      "handle": "PokemonOST",
+      "name": "Pokémon Music 🎵",
+      "date": "2025年3月29日",
+      "text": "National Park, from Pokémon HeartGold and SoulSilver, (2009)",
+      "url": "https://twitter.com/PokemonOST/status/1905929459812778380",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1905929391407796224/pu/img/IKRj1EOJd9BuovUP.jpg",
+        "url": "https://twitter.com/PokemonOST/status/1905929459812778380/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1906362617817657702": {
+      "id": "1906362617817657702",
+      "handle": "d13_1979",
+      "name": "Dの人",
+      "date": "2025年3月31日",
+      "text": "ジン・ダハドの必殺技、回復薬グレートで凌げるとの噂をどこかで見かけて、ガセだと思って検証してみたのだが、、、ほんまや、、、\n#モンハンワイルズ",
+      "url": "https://twitter.com/d13_1979/status/1906362617817657702",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1906362585626402816/pu/img/oE4WZEPbadvcH_Hq.jpg",
+        "url": "https://twitter.com/d13_1979/status/1906362617817657702/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1901591316016030011": {
+      "id": "1901591316016030011",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1907003154224619906": {
+      "id": "1907003154224619906",
+      "handle": "yosi980",
+      "name": "よしなま",
+      "date": "2025年4月1日",
+      "text": "投稿！\n昨日発表された『よしなま狩猟大会ベストタッグトーナメント』のメイキング！\n\n重大発表の裏側\nhttps://www.youtube.com/watch?v=cPj_c_5CJiA",
+      "url": "https://twitter.com/yosi980/status/1907003154224619906",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1907002954466701312/pu/img/Ne54-ysYD0m8qzJ-.jpg",
+        "url": "https://twitter.com/yosi980/status/1907003154224619906/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1907015567980314937": {
+      "id": "1907015567980314937",
+      "handle": "GARAKUTA_3324",
+      "name": "ガラクタ",
+      "date": "2025年4月1日",
+      "text": "シンクロイャンクック　もれなく全員キレる",
+      "url": "https://twitter.com/GARAKUTA_3324/status/1907015567980314937",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1907015441928908800/img/WCd8X2eOYLiN2mK2.jpg",
+        "url": "https://twitter.com/GARAKUTA_3324/status/1907015567980314937/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1907445380805284060": {
+      "id": "1907445380805284060",
+      "handle": "pokereo33",
+      "name": "レオ",
+      "date": "2025年4月2日",
+      "text": "ポケモンコロシアム復活でミラーボにまた会えるの楽しみすぎる",
+      "url": "https://twitter.com/pokereo33/status/1907445380805284060",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1907445319417368578/img/fV10qpWBLwzWdYNA.jpg",
+        "url": "https://twitter.com/pokereo33/status/1907445380805284060/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1907464954657083615": {
+      "id": "1907464954657083615",
+      "handle": "star_trip",
+      "name": "hotani",
+      "date": "2025年4月3日",
+      "text": "なつかしいね！",
+      "url": "https://twitter.com/star_trip/status/1907464954657083615",
+      "images": [
+        "https://pbs.twimg.com/media/GnitQXEXYAEQs_W.jpg?name=orig",
+        "https://pbs.twimg.com/media/GnitQXDWEAANwpN.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1908054747724263743": {
+      "id": "1908054747724263743",
+      "handle": "rreyiontaa",
+      "name": "まったりの間・京【モンハンワイルズ】【モンハンサンブレイク】",
+      "date": "2025年4月4日",
+      "text": "【白熾の奔流】\n追撃は攻撃力・スキル問わず一立50と思われる\n灼熱化と併用で火属性ダーメジが入るらしいが、この武器スペックでこの程度なら爆破太刀でええかなって感じ\n\n発生確率は体感5分の1くらい？\n太刀の手数ならそこそこのダーメジにはなりそうやけど、うーんって感じ\n#モンハンワイルズ",
+      "url": "https://twitter.com/rreyiontaa/status/1908054747724263743",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1908054680716161024/img/OfkHc-oiw7OT-27T.jpg",
+        "url": "https://twitter.com/rreyiontaa/status/1908054747724263743/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1908715461472288963": {
+      "id": "1908715461472288963",
+      "handle": "kkktar",
+      "name": "キター(beset)",
+      "date": "2025年4月6日",
+      "text": "タルコロなんてのはね、一投目で500点取ればいいんですよ #タルコロチャレンジ  #モンハンワイルズ",
+      "url": "https://twitter.com/kkktar/status/1908715461472288963",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1908715393809801216/img/tFOpjZ51dS-N1M7i.jpg",
+        "url": "https://twitter.com/kkktar/status/1908715461472288963/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1908791795279896888": {
+      "id": "1908791795279896888",
+      "handle": "PokeDailyPost",
+      "name": "Pokémon Daily Post💤",
+      "date": "2025年4月6日",
+      "text": "",
+      "url": "https://twitter.com/PokeDailyPost/status/1908791795279896888",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1908479809950269440/pu/img/re_V72HC0xJnbuhV.jpg",
+        "url": "https://twitter.com/PokeDailyPost/status/1908791795279896888/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1908949588033388664": {
+      "id": "1908949588033388664",
+      "handle": "SunhiLegend",
+      "name": "SunhiLegend",
+      "date": "2025年4月7日",
+      "text": "#MHWilds",
+      "url": "https://twitter.com/SunhiLegend/status/1908949588033388664",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1908949280645083136/pu/img/2Nax0Qbw6FAm5YaD.jpg",
+        "url": "https://twitter.com/SunhiLegend/status/1908949588033388664/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1910528228902789158": {
+      "id": "1910528228902789158",
+      "handle": "Capcom_goods",
+      "name": "カプっず (カプコン グッズ公式)",
+      "date": "2025年4月11日",
+      "text": "大阪・関西万博公式キャラクター「ミャクミャク」カラーの「フルフル」フィギュアが登場‼\n「ミャクミャク」と不気味だけど可愛い「フルフル」は相性バツグン⚡\n2025大阪・関西万博 会場内オフィシャルストア東ゲート店 MARUZEN JUNKUDOでぜひお買い求め下さい！\n#EXPO2025 #大阪・関西万博 #モンハン",
+      "url": "https://twitter.com/Capcom_goods/status/1910528228902789158",
+      "images": [
+        "https://pbs.twimg.com/media/GoN50Qua8AAzPdM.jpg?name=orig",
+        "https://pbs.twimg.com/media/GoN51S7a4AAbB8z.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1911021195610505225": {
+      "id": "1911021195610505225",
+      "handle": "n_h_molding",
+      "name": "五月うさぎ•×•特殊造形屋さん",
+      "date": "2025年4月12日",
+      "text": "実寸ガンランスで狩猟してきた",
+      "url": "https://twitter.com/n_h_molding/status/1911021195610505225",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1911018286541647873/img/qGuqwp4kpoNuMBxu.jpg",
+        "url": "https://twitter.com/n_h_molding/status/1911021195610505225/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1907166584872849724": {
+      "id": "1907166584872849724",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1914303523594141935": {
+      "id": "1914303523594141935",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年4月21日",
+      "text": "PlayStation®5 Proを分解──こだわりのデザインからパフォーマンスを支える設計思想まで、凝縮された最新技術と工夫の数々を開発者が解説します。\n\n詳しくはこちら⇒ http://play.st/3YD981B",
+      "url": "https://twitter.com/PlayStation_jp/status/1914303523594141935",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1914283202208022528/img/qIU1DujLDLexqetS.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1914303523594141935/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1916311339166847254": {
+      "id": "1916311339166847254",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年4月27日",
+      "text": "PS5®システムソフトウェアの最新アップデートが配信中！ \n\nオーディオフォーカス機能の追加と歴代PlayStation®をモチーフにしたホーム画面のカスタマイズ機能が復活！\n\n詳しくはこちら⇒ https://play.st/3EDvUQd",
+      "url": "https://twitter.com/PlayStation_jp/status/1916311339166847254",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1915649618693808128/img/1So1S6MkO1cJzwub.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1916311339166847254/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1918537858303901971": {
+      "id": "1918537858303901971",
+      "handle": "ura_oz_world9",
+      "name": "オズ",
+      "date": "2025年5月3日",
+      "text": "電車待ちの時間にPSPでモンハンしてたら小学生にあの人偽物のSwitchで遊んでるって言われた😂www",
+      "url": "https://twitter.com/ura_oz_world9/status/1918537858303901971",
+      "images": [
+        "https://pbs.twimg.com/media/GqAEAvcawAEU4HH.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1910548779671183563": {
+      "id": "1910548779671183563",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1926873691259908424": {
+      "id": "1926873691259908424",
+      "handle": "jiromal",
+      "name": "じろまるいずみ「餃子のおんがえし」（晶文社）発売中🥟",
+      "date": "2025年5月26日",
+      "text": "若い人、本当に絵文字の(^_^)や😁が「怒ってる、煽られてる」って感じるんだね。今「これ上司怒ってますよね。私完全に煽られてますよね」とオロオロ見せられたやつ、普通に絵文字の多い昭和の人が普通に陽気なテンションで「了解〜(^_^)」って書いてあるだけだったんだよ",
+      "url": "https://twitter.com/jiromal/status/1926873691259908424",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1924902954026344595": {
+      "id": "1924902954026344595",
+      "handle": "MidnightBoshi",
+      "name": "Tsuki 🫧",
+      "date": "2025年5月21日",
+      "text": "WAIT, THE SCARF IS TONIGHT!!!!!",
+      "url": "https://twitter.com/MidnightBoshi/status/1924902954026344595",
+      "images": [
+        "https://pbs.twimg.com/media/GraSSR6XgAA3kLG.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1925894661643596052": {
+      "id": "1925894661643596052",
+      "handle": "kurage1917",
+      "name": "大自然",
+      "date": "2025年5月23日",
+      "text": "ついにゾ・シアの目の観測に成功しました。\n\nせっかくなんで、アイスボーンのあの龍の目との比較も！\n\nこれはミ",
+      "url": "https://twitter.com/kurage1917/status/1925894661643596052",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1925894545922801664/img/tAU8uHie5m2vPOzM.jpg",
+        "url": "https://twitter.com/kurage1917/status/1925894661643596052/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1930142592739787165": {
+      "id": "1930142592739787165",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年6月4日",
+      "text": "【イベント報酬配布中】\nフリーチャレンジクエスト「吹き荒べ、閃煌の嵐」 のランキングの集計が完了し、本日よりイベント報酬の配布を開始しております。\n\n今回のイベント報酬および配布条件は以下の通りです。\n※報酬はサポート窓口の「コンテンツの受け取り」から、お受け取りいただけます。\n※報酬の受け取り後、セーブせずにゲームを終了したり、受け取り前のセーブデータに巻き戻した場合、再度お受け取りいただくことはできませんので、ご注意ください。\n\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1930142592739787165",
+      "images": [
+        "https://pbs.twimg.com/media/Gsk-dJjasAYcZuN.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1929313756451856726": {
+      "id": "1929313756451856726",
+      "handle": "FreckledLiberty",
+      "name": "Freckled Liberty 🔥",
+      "date": "2025年6月2日",
+      "text": "what would you put there?",
+      "url": "https://twitter.com/FreckledLiberty/status/1929313756451856726",
+      "images": [
+        "https://pbs.twimg.com/media/GsZMooTWkAA7JAn.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1929463842238595340": {
+      "id": "1929463842238595340",
+      "handle": "Kaoru_Inai",
+      "name": "稲井カオル🏠️「宇宙不動産ほしの」3巻は10/22発売",
+      "date": "2025年6月2日",
+      "text": "実在するマンガの存在しないひとコマ。",
+      "url": "https://twitter.com/Kaoru_Inai/status/1929463842238595340",
+      "images": [
+        "https://pbs.twimg.com/media/GsbVI5ibwAAaGqI.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1931206144388968503": {
+      "id": "1931206144388968503",
+      "handle": "PikminJakob",
+      "name": "Jakob Dawson",
+      "date": "2025年6月7日",
+      "text": "So, fun-fact about Gammoth!!\n\nShe will not be appearing in MHWilds! 🤯",
+      "url": "https://twitter.com/PikminJakob/status/1931206144388968503",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1931206085798723584/img/gKCLz2r0609PkvVY.jpg",
+        "url": "https://twitter.com/PikminJakob/status/1931206144388968503/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1918596791907336553": {
+      "id": "1918596791907336553",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1931124042440048883": {
+      "id": "1931124042440048883",
+      "handle": "BIO_OFFICIAL",
+      "name": "バイオハザード(カプコン)公式",
+      "date": "2025年6月7日",
+      "text": "シリーズ最新作『バイオハザード レクイエム』発表！\n\n2026年２月27日（金）発売予定！　\n\n#バイオレクイエム",
+      "url": "https://twitter.com/BIO_OFFICIAL/status/1931124042440048883",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1931121258848251904/img/veBOOAKBmsNrHI-n.jpg",
+        "url": "https://twitter.com/BIO_OFFICIAL/status/1931124042440048883/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1930184785453834636": {
+      "id": "1930184785453834636",
+      "handle": "minatotakeo",
+      "name": "ニ＝/''彡七＋ =͟͟͞💿🌈⃤ 📊⭒๋࣭⭑🎛️🎼🚀🪐",
+      "date": "2025年6月4日",
+      "text": "おぉ、、、レンチキュラーに透明を投入出来るのか、、、新しい。。。",
+      "url": "https://twitter.com/minatotakeo/status/1930184785453834636",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1930184727115509761/img/ajNAs19xMLD6wlfq.jpg",
+        "url": "https://twitter.com/minatotakeo/status/1930184785453834636/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1932387788584005873": {
+      "id": "1932387788584005873",
+      "handle": "kurage1917",
+      "name": "大自然",
+      "date": "2025年6月10日",
+      "text": "く、くる…！！",
+      "url": "https://twitter.com/kurage1917/status/1932387788584005873",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1932387730241323008/img/Ic_Uub0LGnAPyZbM.jpg",
+        "url": "https://twitter.com/kurage1917/status/1932387788584005873/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1881782167300350030": {
+      "id": "1881782167300350030",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "unavailable",
+      "reason": "HTTP 401"
+    },
+    "1936982892586086456": {
+      "id": "1936982892586086456",
+      "handle": "denfaminicogame",
+      "name": "電ファミニコゲーマー",
+      "date": "2025年6月23日",
+      "text": "【毎月23日・電ファミプレゼントの日】PS5 Proをプレゼントします。",
+      "url": "https://twitter.com/denfaminicogame/status/1936982892586086456",
+      "images": [
+        "https://pbs.twimg.com/media/GuGLq-gbwAEhtHU.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1933108809616277580": {
+      "id": "1933108809616277580",
+      "handle": "kuina_ch",
+      "name": "くいなちゃん",
+      "date": "2025年6月12日",
+      "text": "「ケーキいらないですか？」と言われたときに「いいえ」と答えると、いるのか いらないのかが分かりにくいですよね。 その点ドイツ語には、「はい (Ja)」と「いいえ (Nein)」のほかに、否定の疑問文に対して肯定する (「ケーキがいる」と答える) ための「Doch」があるそうです。 便利ですね…😍",
+      "url": "https://twitter.com/kuina_ch/status/1933108809616277580",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1933086898127315304": {
+      "id": "1933086898127315304",
+      "handle": "poke_times",
+      "name": "【公式】ポケモン情報局",
+      "date": "2025年6月12日",
+      "text": "1R=12P\n\nhttps://www.pokemon.jp/special/nakigoe151/column/file1.html#:~:text=%E3%81%BF%E3%82%93%E3%81%AA%E3%82%82%E3%82%88%E3%81%8F%E8%8D%89%E3%82%80%E3%82%89%E3%81%A7%E8%A6%8B%E3%81%8B%E3%81%91%E3%82%8B%E3%83%9D%E3%83%83%E3%83%9D%E3%81%8C%E3%80%81%E6%9C%80%E3%82%82%E7%9F%AD%E3%81%84%E3%81%AA%E3%81%8D%E3%81%94%E3%81%88%E3%82%92%E6%8C%81%E3%81%A4%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82",
+      "url": "https://twitter.com/poke_times/status/1933086898127315304",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1933086874865721344/img/wh8z7SZukfup1Vbv.jpg",
+        "url": "https://twitter.com/poke_times/status/1933086898127315304/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1938371524563767707": {
+      "id": "1938371524563767707",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年6月27日",
+      "text": "『モンスターハンターワイルズ』タイトルアップデート第2弾を2025年6月30日(月)に配信！\n\n2体の復活モンスターが登場！\n海竜「ラギアクルス」、そして千刃竜「セルレギオス」をはじめとしたアップデート内容を紹介する最新映像をご覧ください。\n\nhttps://www.monsterhunter.com/wilds/ja-jp/update/ver_01_2/\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1938371524563767707",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1938370992973500416/img/bshAtXuTCgd8eymm.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1938371524563767707/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1938401929249313135": {
+      "id": "1938401929249313135",
+      "handle": "monsterhunter",
+      "name": "Monster Hunter",
+      "date": "2025年6月27日",
+      "text": "Your hunt against Lagiacrus goes beyond land and takes you deep underwater for a special encounter. Battle on it's home turf during this part of the hunt, where you have to overcome the odds without full use of your weapons. Keep your eyes open to turn the tide of battle!",
+      "url": "https://twitter.com/monsterhunter/status/1938401929249313135",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1938400707045924864/pu/img/MGnWmFMS7k6jpQdM.jpg",
+        "url": "https://twitter.com/monsterhunter/status/1938401929249313135/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1938676930460721623": {
+      "id": "1938676930460721623",
+      "handle": "MHKogath",
+      "name": "Kogath",
+      "date": "2025年6月28日",
+      "text": "Arch-Tempered Uth Duna Hunter equipment and Palico equipment from Monster Hunter Wilds",
+      "url": "https://twitter.com/MHKogath/status/1938676930460721623",
+      "images": [
+        "https://pbs.twimg.com/media/GueQC8HaoAIUaBO.jpg?name=orig",
+        "https://pbs.twimg.com/media/GueQDsvbwAAEXb3.jpg?name=orig",
+        "https://pbs.twimg.com/media/GueQEXxaoAMfvwa.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1926890569185346042": {
+      "id": "1926890569185346042",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1939609860913443290": {
+      "id": "1939609860913443290",
+      "handle": "poke_times",
+      "name": "【公式】ポケモン情報局",
+      "date": "2025年6月30日",
+      "text": "どうしても受け入れたくない状況がある人へ\n\nピッタリな絵文字、あるらしい\n\nhttps://line.me/S/emoji/?id=67e4c9324ab1103f166c1a23",
+      "url": "https://twitter.com/poke_times/status/1939609860913443290",
+      "images": [
+        "https://pbs.twimg.com/media/Gurg48QWMAAV3pv.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1942115029995958673": {
+      "id": "1942115029995958673",
+      "handle": "FIFI_Egypt",
+      "name": "フィフィ",
+      "date": "2025年7月7日",
+      "text": "外国人に対する政策、これを全て実現したらいいんじゃない？",
+      "url": "https://twitter.com/FIFI_Egypt/status/1942115029995958673",
+      "images": [
+        "https://pbs.twimg.com/media/GvPHUzlagAAO77t.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1943902796774015312": {
+      "id": "1943902796774015312",
+      "handle": "ichijiku_h_s",
+      "name": "多伎いちじく温泉(公式)",
+      "date": "2025年7月12日",
+      "text": "現在のキララビーチの様子です🏝️✨\n本日はライフセーバーさんがおられますが、波が高いので遊泳注意となってます⚠️",
+      "url": "https://twitter.com/ichijiku_h_s/status/1943902796774015312",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1943902722576855042/img/fWwjNNCcrV5WLnmL.jpg",
+        "url": "https://twitter.com/ichijiku_h_s/status/1943902796774015312/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1945814727353077934": {
+      "id": "1945814727353077934",
+      "handle": "Heavy_Ninja",
+      "name": "ヘビィ・ニンジャ",
+      "date": "2025年7月17日",
+      "text": "最近みた好ましい表現は\n「初期モンハンはバカゲー要素ある」\nってやつ。\n\nQ.人間が飛竜に対抗するにはどうするか？\nA.バカでかい剣や大砲を担ぎます！\n\nうん。うん？？？？？\n\nこういうおおらかさ！確かにバカゲーのジャンルなのかもしれない。",
+      "url": "https://twitter.com/Heavy_Ninja/status/1945814727353077934",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1947129445938274685": {
+      "id": "1947129445938274685",
+      "handle": "Melody_Mariland",
+      "name": "マイメロディ【公式】",
+      "date": "2025年7月21日",
+      "text": "ながしそうめんさんの　きもち～♪",
+      "url": "https://twitter.com/Melody_Mariland/status/1947129445938274685",
+      "images": [
+        "https://pbs.twimg.com/media/GwVGYfCbMAAVR-D.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1947323101496201600": {
+      "id": "1947323101496201600",
+      "handle": "DBdojo_S",
+      "name": "双剣道場のS",
+      "date": "2025年7月22日",
+      "text": "ハンマー双剣ペア全1キタ！(誰もやってないだけ)\n最後はチャートもクソもないゴリ押しで終わりですw",
+      "url": "https://twitter.com/DBdojo_S/status/1947323101496201600",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1947321105485873153/img/SjigEbB5OBaCHpqj.jpg",
+        "url": "https://twitter.com/DBdojo_S/status/1947323101496201600/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1947425309302919436": {
+      "id": "1947425309302919436",
+      "handle": "fromdusktildawn",
+      "name": "ふろむだ",
+      "date": "2025年7月22日",
+      "text": "水が透明なのではなく、\n水が透明に見えるように、生物の目が進化した。\n実際は、水は、かなり不透明。大部分の光を通さない。\n水が通す光の波長はごく狭い帯域に限られていて、\nその帯域の光を感知するように目が進化した。",
+      "url": "https://twitter.com/fromdusktildawn/status/1947425309302919436",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1941856591575384200": {
+      "id": "1941856591575384200",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1947469141990052236": {
+      "id": "1947469141990052236",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年7月22日",
+      "text": "『モンスターハンターワイルズ』のイベント「交わりの祭事【踊火の儀】」が明日7月23日（水）より期間限定で開催！\n\n夏の暑さを吹き飛ばす踊りと火をテーマに、大集会所が新たな装いに！\n\n詳しくはこちら⇒ http://play.st/44Z6pBU\n\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/PlayStation_jp/status/1947469141990052236",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/Gwa7b7CbEAAfKkV.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1947469141990052236/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1943801024957034506": {
+      "id": "1943801024957034506",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1947491869967143354": {
+      "id": "1947491869967143354",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年7月22日",
+      "text": "【大集会所が夏の装いに変化！】\n\n大集会所の装飾が夏の装いに変化し、歌姫が捧げる唄も変化します。\nまた、ログインボーナスなどで得られる専用のお食事券を使って、大集会所の食事場にて、期間限定の特別な食事が可能になります。\n\nhttps://www.monsterhunter.com/wilds/ja-jp/topics/Festival-of-Accord-Flamefete/\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1947491869967143354",
+      "images": [
+        "https://pbs.twimg.com/media/GwbhhdLbEAQvcKH.jpg?name=orig",
+        "https://pbs.twimg.com/media/GwbhhZKbMAA9Ffk.jpg?name=orig",
+        "https://pbs.twimg.com/media/GwbhhbubEAMBdNt.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1946187089298760035": {
+      "id": "1946187089298760035",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1947874960787313138": {
+      "id": "1947874960787313138",
+      "handle": "Creator_Pelsan",
+      "name": "PeL：I&P",
+      "date": "2025年7月23日",
+      "text": "#midjourneyvideo \nHOT! HOT! HOT! Today🐢",
+      "url": "https://twitter.com/Creator_Pelsan/status/1947874960787313138",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1947874894546616320/img/pyrZtUV4k9eW9yNh.jpg",
+        "url": "https://twitter.com/Creator_Pelsan/status/1947874960787313138/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1948225793416417742": {
+      "id": "1948225793416417742",
+      "handle": "MH_Wilds_GW",
+      "name": "モンハンワイルズ攻略@ゲームウィズ",
+      "date": "2025年7月24日",
+      "text": "歴戦王ウズトゥナの総体力は約5万！\n約48500/49500/50500の3パターンの個体を確認してます\n\n・エリア17ギミックで約5.5%\n・エリア15ギミックで約8%\n・エリア13ギミックで約5%\n体力を削れるので必ず狙っていきましょう！\n\n▼歴戦王ウズトゥナの攻略\nhttps://gamewith.jp/mhwilds/505026\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MH_Wilds_GW/status/1948225793416417742",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1948224623142969344/img/3aahGqHoLfT401OM.jpg",
+        "url": "https://twitter.com/MH_Wilds_GW/status/1948225793416417742/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1948694246468583761": {
+      "id": "1948694246468583761",
+      "handle": "DeusErosMachina",
+      "name": "サボテンIQ",
+      "date": "2025年7月25日",
+      "text": "コレもはや覇気にやられただろ。ワイルズ史上一番納得いかん乙かもしれないw\n\n #モンハンワイルズ",
+      "url": "https://twitter.com/DeusErosMachina/status/1948694246468583761",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1948694179707850752/img/fj_sSvBtmjkP43GT.jpg",
+        "url": "https://twitter.com/DeusErosMachina/status/1948694246468583761/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1949917940436127774": {
+      "id": "1949917940436127774",
+      "handle": "gamenohanashi",
+      "name": "ゲームのはなし",
+      "date": "2025年7月29日",
+      "text": "🚨#ソニー が #テンセント 提訴\n\n📋経緯\n・テンセント：#Horizon 協業を提案\n・ソニー：提案を拒否\n・テンセント：酷似ゲーム『Light of Motiram』発表\n\n⚖️訴訟内容\n・「奴隷的模倣」と痛烈批判\n・最大15万ドル×作品数の損害賠償請求\n\n詳細はリプ欄👇",
+      "url": "https://twitter.com/gamenohanashi/status/1949917940436127774",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1949917760370413568/img/Qr3ER4oIed305xA_.jpg",
+        "url": "https://twitter.com/gamenohanashi/status/1949917940436127774/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1950448659038077366": {
+      "id": "1950448659038077366",
+      "handle": "jjS0ukcBbm38663",
+      "name": "モンハンワイルズ感想垢@アプデ待ち",
+      "date": "2025年7月30日",
+      "text": "カプコンの４～６月決算が発表されましたね。\nやはりワイルズはカプコンの想定を下回る売れ行きのようです。\nhttps://www.capcom.co.jp/ir/data/result.html",
+      "url": "https://twitter.com/jjS0ukcBbm38663/status/1950448659038077366",
+      "images": [
+        "https://pbs.twimg.com/media/GxFityDawAAgQUI.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1954905085420667134": {
+      "id": "1954905085420667134",
+      "handle": "joypiano_m",
+      "name": "joypiano",
+      "date": "2025年8月11日",
+      "text": "おつかれさまです！\nお盆休みはなく明日からも毎日お仕事です🙃",
+      "url": "https://twitter.com/joypiano_m/status/1954905085420667134",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1954905015354822656/img/LeMFoHcxLLcr5h8N.jpg",
+        "url": "https://twitter.com/joypiano_m/status/1954905085420667134/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1955058674445193280": {
+      "id": "1955058674445193280",
+      "handle": "DBdojo_S",
+      "name": "双剣道場のS",
+      "date": "2025年8月12日",
+      "text": "今回のフリチャレは双剣で上位が狙えそうだったので、結構本気で頑張りました。個人的には落とし穴の設置タイミングがポイント高いです。\n\n【MHWilds】 フリチャレ 歴戦王ウズ・トゥナ 双剣 ソロ 03'13\"67 Arch Tempered Uth Duna Dual Blades Solo\nhttps://youtu.be/nXJS_hbVmIw",
+      "url": "https://twitter.com/DBdojo_S/status/1955058674445193280",
+      "images": [
+        "https://pbs.twimg.com/media/GyHC3ZTaEAMFLl5.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1955831411967156485": {
+      "id": "1955831411967156485",
+      "handle": "Sham_Sakura",
+      "name": "紗霧@しゃむ：ディアブロ4万紫千紅🌙🎷",
+      "date": "2025年8月14日",
+      "text": "これが双剣の新技かぁ。\n螺旋斬みたい( ´艸｀)\n\n #モンハンワイルズ",
+      "url": "https://twitter.com/Sham_Sakura/status/1955831411967156485",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1955831338696892420/img/BNgmmH6fWVeGGvLM.jpg",
+        "url": "https://twitter.com/Sham_Sakura/status/1955831411967156485/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1956223702858911993": {
+      "id": "1956223702858911993",
+      "handle": "AUTOMATONJapan",
+      "name": "AUTOMATON（オートマトン）",
+      "date": "2025年8月15日",
+      "text": "【ニュース】『モンスターハンターワイルズ』最新アプデで「緋の森の位置」がひっそりズレる。“新マップ匂わせ”か否か、推理賑わう\nhttps://automaton-media.com/articles/newsjp/monster-hunter-wilds-20250815-353590/",
+      "url": "https://twitter.com/AUTOMATONJapan/status/1956223702858911993",
+      "images": [
+        "https://pbs.twimg.com/media/GyXnB6Da4AMjNTQ.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1950471591462355352": {
+      "id": "1950471591462355352",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1951992195915096438": {
+      "id": "1951992195915096438",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1956680706333323533": {
+      "id": "1956680706333323533",
+      "handle": "isukafu",
+      "name": "いすかふ",
+      "date": "2025年8月16日",
+      "text": "ヘビィボウガンとかいう武器、\n簡単なイメージ持たれがちなのに本人の操作精度次第で同じ動きしててもDPSにでっかい差開く凄い武器だぞ",
+      "url": "https://twitter.com/isukafu/status/1956680706333323533",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1952597433420325061": {
+      "id": "1952597433420325061",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1957816459218100729": {
+      "id": "1957816459218100729",
+      "handle": "Hashiku_nitijou",
+      "name": "ハシク",
+      "date": "2025年8月19日",
+      "text": "アップデートで太刀がやりやすくなってから\nアイスボーン全盛期の頃の自分の太刀捌きが戻った気がする",
+      "url": "https://twitter.com/Hashiku_nitijou/status/1957816459218100729",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1957816318704734208/img/7flEdlp0ypXNqlhM.jpg",
+        "url": "https://twitter.com/Hashiku_nitijou/status/1957816459218100729/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1957986252848070892": {
+      "id": "1957986252848070892",
+      "handle": "onigirioisii",
+      "name": "あざらすぃゆずこ",
+      "date": "2025年8月20日",
+      "text": "ドドブランゴのイベクエ行ったらひょっこりジン・ダハドさん居てかわいい\nこのクエ、確定ひょっこりなんや〜",
+      "url": "https://twitter.com/onigirioisii/status/1957986252848070892",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1957986195260276736/img/asEDu2oPy64qCq9o.jpg",
+        "url": "https://twitter.com/onigirioisii/status/1957986252848070892/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1958514977305776393": {
+      "id": "1958514977305776393",
+      "handle": "DeusErosMachina",
+      "name": "サボテンIQ",
+      "date": "2025年8月21日",
+      "text": "ハンター試験第1問\nこの状況の最適解を答えよ。ただし動画の動きは最悪解とする()",
+      "url": "https://twitter.com/DeusErosMachina/status/1958514977305776393",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1958514899526840320/img/xzN8JXf8b3dw9z0B.jpg",
+        "url": "https://twitter.com/DeusErosMachina/status/1958514977305776393/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1956206230353141906": {
+      "id": "1956206230353141906",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1959892291583447366": {
+      "id": "1959892291583447366",
+      "handle": "pecorino_tamano",
+      "name": "ペコリーノ•ロマノ",
+      "date": "2025年8月25日",
+      "text": "隔ての砂原ベースキャンプから大集会所まで、歩いてみた\n\n砂原→緋森→油谷→氷霧→竜都→スージャ→大集会所まで、フィールド上の道のりを辿った記録\n#MHWilds",
+      "url": "https://twitter.com/pecorino_tamano/status/1959892291583447366",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1959892147836235776/pu/img/ceVXQPdlt9PfipiV.jpg",
+        "url": "https://twitter.com/pecorino_tamano/status/1959892291583447366/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1961204682308681958": {
+      "id": "1961204682308681958",
+      "handle": "dashase",
+      "name": "dashase",
+      "date": "2025年8月29日",
+      "text": "First prototype, the chain is just a placeholder for now to check the balance",
+      "url": "https://twitter.com/dashase/status/1961204682308681958",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1961204623454175232/pu/img/7hWRc3XL-HSiL47e.jpg",
+        "url": "https://twitter.com/dashase/status/1961204682308681958/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1961823089974714669": {
+      "id": "1961823089974714669",
+      "handle": "fa_nyan4",
+      "name": "️にゃむ",
+      "date": "2025年8月31日",
+      "text": "おお、顔面に伴わない承認欲求をお持ちのみなさん😅😅",
+      "url": "https://twitter.com/fa_nyan4/status/1961823089974714669",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1957820124720734635": {
+      "id": "1957820124720734635",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1962797961345466838": {
+      "id": "1962797961345466838",
+      "handle": "iycq24",
+      "name": "ありがとう",
+      "date": "2025年9月2日",
+      "text": "キチガイ治ってなかった",
+      "url": "https://twitter.com/iycq24/status/1962797961345466838",
+      "images": [
+        "https://pbs.twimg.com/media/Gz1CUF6aoAAASO1.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1959109398149620071": {
+      "id": "1959109398149620071",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1963813958000767080": {
+      "id": "1963813958000767080",
+      "handle": "Heavy_Ninja",
+      "name": "ヘビィ・ニンジャ",
+      "date": "2025年9月5日",
+      "text": "旧モンハンの「だだっ広さ」は視覚トリック的な要素はきっとあったんですよね\n\n進入不可ポイントの先までずーーっと地形が広がってたり、カメラが遠かったり、飛竜が相対的にデカくみえる小さい岩があったり、遠景に靄がかかってたり…\n\n落ち着かない、孤独な感じがあって、あれは原始的な緊張感だよね",
+      "url": "https://twitter.com/Heavy_Ninja/status/1963813958000767080",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1960358244012167561": {
+      "id": "1960358244012167561",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1960471953183268982": {
+      "id": "1960471953183268982",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1964131804925063537": {
+      "id": "1964131804925063537",
+      "handle": "CAPCOM_MHB",
+      "name": "モンハン部公式",
+      "date": "2025年9月6日",
+      "text": "【モンハン記念日】\n本日9月6日は『モンスターハンターワールド：アイスボーン』の発売日！\n\n最強装備でブイブイ言わせていたのに、いきなり出会うブラントドスにマスターランクとは何ぞやを”わからせ”られてしまう衝撃でした。\n\n皆さんの、アイスボーンといえばコレ！を教えてください！\n\n#MHWアイスボーン #モンハン部",
+      "url": "https://twitter.com/CAPCOM_MHB/status/1964131804925063537",
+      "images": [
+        "https://pbs.twimg.com/media/G0H_c9MbUAA3M7U.jpg?name=orig",
+        "https://pbs.twimg.com/media/G0H_c8iaMAA6xEg.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1964291380261392551": {
+      "id": "1964291380261392551",
+      "handle": "monsterhunter",
+      "name": "Monster Hunter",
+      "date": "2025年9月6日",
+      "text": "On this day in 2019, you took your first steps into the Hoarfrost Reach as Monster Hunter World: Iceborne launched on PlayStation 4 and Xbox One!\n\nTo celebrate, share with us your fondest memories of your time in Iceborne!",
+      "url": "https://twitter.com/monsterhunter/status/1964291380261392551",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1964291237621489664/pu/img/aZTqDMOEjcqVyyiD.jpg",
+        "url": "https://twitter.com/monsterhunter/status/1964291380261392551/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1965375938927210818": {
+      "id": "1965375938927210818",
+      "handle": "DeusErosMachina",
+      "name": "サボテンIQ",
+      "date": "2025年9月9日",
+      "text": "双剣の回避シビアすぎんよ…これでも取れないのかよ…(´；ω；｀)\n\nアルシュの横振り、何回練習してもジャスト回避取れないのなんでなんでなんでなんでッ！",
+      "url": "https://twitter.com/DeusErosMachina/status/1965375938927210818",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1965375879078686720/img/FfPn9Du73QtUqJo7.jpg",
+        "url": "https://twitter.com/DeusErosMachina/status/1965375938927210818/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1966468847914942800": {
+      "id": "1966468847914942800",
+      "handle": "Nanasai7",
+      "name": "Nanasai",
+      "date": "2025年9月12日",
+      "text": "都内の日本橋にあるmeta mate(@METAMATE_jp)様にて、3Dスキャン→全身フィギュア作成サービスを体験させて頂きました\n35歳サラリーマンの全身フィギュアとかいう呪物が今まさに生まれようとしています\n\nみんなも行って自分のフィギュアを作ろう（自己愛）",
+      "url": "https://twitter.com/Nanasai7/status/1966468847914942800",
+      "images": [
+        "https://pbs.twimg.com/media/G0pMA5PbsAA6a9s.jpg?name=orig"
+      ],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1966468599662686208/img/Vy-KQTSkSkPosisb.jpg",
+        "url": "https://twitter.com/Nanasai7/status/1966468847914942800/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1967788510783614988": {
+      "id": "1967788510783614988",
+      "handle": "hisaju01",
+      "name": "ひさじゅ@AI時代のエンジニア育成RUNTEQの代表",
+      "date": "2025年9月16日",
+      "text": "Web系定義するよ！\n\n・WindowsよりMacが多い\n・TeamsではなくSlack\n・OfficeではなくGoogleWorkspace\n・ウォータフォールではなくアジャイル\n・BacklogではなくGitHubやJIRA\n・仕様書はNotion\n・Javaではない何か\n・社内サーバーとかなく全部クラウド\n・営業以外はスーツ着ない\n\nこれがWeb系だ！！",
+      "url": "https://twitter.com/hisaju01/status/1967788510783614988",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1967804637807014386": {
+      "id": "1967804637807014386",
+      "handle": "livedoornews",
+      "name": "ライブドアニュース",
+      "date": "2025年9月16日",
+      "text": "【弁護士解説】SNSで流行の「フィギュア風」加工、権利侵害のリスクも\nhttps://news.livedoor.com/article/detail/29581734/\n\n弁護士は、著作物をAIで加工する行為は著作権法上の「翻案」にあたるとし、無断の場合原則として著作権侵害になるという。なお、自分だけ楽しむため発信せず加工すること自体は原則として合法だという。",
+      "url": "https://twitter.com/livedoornews/status/1967804637807014386",
+      "images": [
+        "https://pbs.twimg.com/media/G08L1GyaEAU1n24.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1968223400306020580": {
+      "id": "1968223400306020580",
+      "handle": "MHO_Japan",
+      "name": "【公式】モンスターハンターアウトランダーズ",
+      "date": "2025年9月17日",
+      "text": "#MHO マップ紹介\n🌊瑰麗岩礁（かいれいがんしょう）\n◌𓈒𖥧𖤣.𖡼𓂂𓂃 \nアイソレシア島東南に位置する岩の大地に、\n色鮮やかな菌類や藻類が広がり🍄\n独自の生態が息づくエリアです。\n\n🎮 東京ゲームショウ試遊版では、\n瑰麗岩礁の一部のフィールドで\n狩猟と自由探索を体験可能！\n\n是非会場で体験してくださいね✨\n\n#モンハンアウトランダーズ #MHOutlanders  #東京ゲームショウ #MHOTGS2025",
+      "url": "https://twitter.com/MHO_Japan/status/1968223400306020580",
+      "images": [
+        "https://pbs.twimg.com/media/G1B8djpaEAAWHh7.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1963479594222125085": {
+      "id": "1963479594222125085",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1971636023533646273": {
+      "id": "1971636023533646273",
+      "handle": "monsterhunter",
+      "name": "Monster Hunter",
+      "date": "2025年9月27日",
+      "text": "Oh my Gog…",
+      "url": "https://twitter.com/monsterhunter/status/1971636023533646273",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1971634766400159744/pu/img/9NPiPXPhJNxEwZuT.jpg",
+        "url": "https://twitter.com/monsterhunter/status/1971636023533646273/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1972497506492981271": {
+      "id": "1972497506492981271",
+      "handle": "MHWilds_game8",
+      "name": "モンハンワイルズ攻略@Game8",
+      "date": "2025年9月29日",
+      "text": "環境生物になった モルボル\n\n毒＋麻痺＋悪臭の三種の状態異常…!!\n\n#モンハンワイルズ #FF14",
+      "url": "https://twitter.com/MHWilds_game8/status/1972497506492981271",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1972496380318126080/img/0bsSecRGxznfEIEq.jpg",
+        "url": "https://twitter.com/MHWilds_game8/status/1972497506492981271/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1973618460073595252": {
+      "id": "1973618460073595252",
+      "handle": "mikarai93",
+      "name": "Mikarai",
+      "date": "2025年10月2日",
+      "text": "The Blackest Night in Monster Hunter\n\n#MHWilds #GreatSword #Bale",
+      "url": "https://twitter.com/mikarai93/status/1973618460073595252",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1973618305370886144/img/idAZ_77Whg8As7FJ.jpg",
+        "url": "https://twitter.com/mikarai93/status/1973618460073595252/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1973553902109990970": {
+      "id": "1973553902109990970",
+      "handle": "MidnightBoshi",
+      "name": "Tsuki 🫧",
+      "date": "2025年10月2日",
+      "text": "Monster Hunter Wilds is an AMAZING game because you really can have Akuma use Pictomancer on Zoh Shia",
+      "url": "https://twitter.com/MidnightBoshi/status/1973553902109990970",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1973553735625220097/img/DsMh6y_h53LJjqN0.jpg",
+        "url": "https://twitter.com/MidnightBoshi/status/1973553902109990970/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1975488847967580259": {
+      "id": "1975488847967580259",
+      "handle": "hunting_wizard",
+      "name": "もうける (ﾓﾝﾊﾝ休止中)",
+      "date": "2025年10月7日",
+      "text": "死んでるんだぜ、これで",
+      "url": "https://twitter.com/hunting_wizard/status/1975488847967580259",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1975488421046235136/img/7w90XIKgFPX_tQqP.jpg",
+        "url": "https://twitter.com/hunting_wizard/status/1975488847967580259/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1976224411863876006": {
+      "id": "1976224411863876006",
+      "handle": "isukafu",
+      "name": "いすかふ",
+      "date": "2025年10月9日",
+      "text": "双剣4層楽しすぎ⚔️",
+      "url": "https://twitter.com/isukafu/status/1976224411863876006",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1976224311645175811/img/BJsNztZUY2ZRd8DW.jpg",
+        "url": "https://twitter.com/isukafu/status/1976224411863876006/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1975893944417517909": {
+      "id": "1975893944417517909",
+      "handle": "SF4prime",
+      "name": "ぷらいむ@モダン中心のスト6チャンネルやってます",
+      "date": "2025年10月8日",
+      "text": "【スト６】PS5コントローラーに激激熱アップデートがきている件【Ver.2.0001.000】\n【YouTube】https://youtu.be/Wsycj5H2YlU\n【ニコニコ】投稿次第引用ポストにて↓\n\n【ぷらいむの格ゲー挑戦状】https://www.youtube.com/user/primebig",
+      "url": "https://twitter.com/SF4prime/status/1975893944417517909",
+      "images": [
+        "https://pbs.twimg.com/media/G2sCbLubcAAExAY.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1974806624155181508": {
+      "id": "1974806624155181508",
+      "handle": "onigirioisii",
+      "name": "あざらすぃゆずこ",
+      "date": "2025年10月5日",
+      "text": "この時のオメガ君ちょっとかわいい",
+      "url": "https://twitter.com/onigirioisii/status/1974806624155181508",
+      "images": [
+        "https://pbs.twimg.com/media/G2fsKDTbgAAK2cJ.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1975169176198345052": {
+      "id": "1975169176198345052",
+      "handle": "monsterhunter",
+      "name": "Monster Hunter",
+      "date": "2025年10月6日",
+      "text": "Monster Hunter Wilds France Championship and #MHFesta2025 are just around the corner! To celebrate, producer Ryozo Tsujimoto and director Yuya Tokuda have a message for you.\n \nThey'll be taking part in the festivities with a masterclass, FAQs, signing sessions, and more! 🎉",
+      "url": "https://twitter.com/monsterhunter/status/1975169176198345052",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/G2kq0ZTWMAA9IYJ.jpg",
+        "url": "https://twitter.com/monsterhunter/status/1975169176198345052/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1977344068159254718": {
+      "id": "1977344068159254718",
+      "handle": "miigo_Nazuti_MH",
+      "name": "みぃーご",
+      "date": "2025年10月12日",
+      "text": "ドシャグマ8頭がレ・ダウをボコボコにする光景が撮れた\n軽い衝撃映像だろこれ",
+      "url": "https://twitter.com/miigo_Nazuti_MH/status/1977344068159254718",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1977343702994751489/img/9-fpQnGe5643FEgC.jpg",
+        "url": "https://twitter.com/miigo_Nazuti_MH/status/1977344068159254718/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1977585566599537135": {
+      "id": "1977585566599537135",
+      "handle": "eureka2268",
+      "name": "EUREKAさん",
+      "date": "2025年10月13日",
+      "text": "零式オメガにジャストガードして足に散弾打つだけの簡単なお仕事してる😽💕",
+      "url": "https://twitter.com/eureka2268/status/1977585566599537135",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1977585532218826752/pu/img/CA9olKK5zJ81yOHL.jpg",
+        "url": "https://twitter.com/eureka2268/status/1977585566599537135/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1977616194728509460": {
+      "id": "1977616194728509460",
+      "handle": "mhrise_e",
+      "name": "Emi",
+      "date": "2025年10月13日",
+      "text": "白チョコボ🤍",
+      "url": "https://twitter.com/mhrise_e/status/1977616194728509460",
+      "images": [
+        "https://pbs.twimg.com/media/G3HncTWbMAAt12g.jpg?name=orig",
+        "https://pbs.twimg.com/media/G3HncTjaUAEJFml.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1977828078798909821": {
+      "id": "1977828078798909821",
+      "handle": "takera3",
+      "name": "Makoto Takera👾",
+      "date": "2025年10月14日",
+      "text": "ワイルズのオメガ、ガンスで多弾頭。\n前半3発は通常ガード→リロード（スタミナが早く回復するから）→ガード。\n後半3発はジャスガ。\n\nジャスガの恩恵全然ない。\nヘビィはジャスガならノーダメっすよ。",
+      "url": "https://twitter.com/takera3/status/1977828078798909821",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1977828040001667072/pu/img/SW1HySJBTjlO-yJg.jpg",
+        "url": "https://twitter.com/takera3/status/1977828078798909821/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1977841249756586244": {
+      "id": "1977841249756586244",
+      "handle": "takera3",
+      "name": "Makoto Takera👾",
+      "date": "2025年10月14日",
+      "text": "念の為コマンド表記ありで、オメガの多弾頭をヘビィのジャスガで録画。\nうん。多弾頭と通常ミサイルはノーダメ＆スタミナ微減少。この性能を大盾持ちにあげてやってくれよ。",
+      "url": "https://twitter.com/takera3/status/1977841249756586244",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1977841128385949696/pu/img/Pb_6yE0-4yy2qMct.jpg",
+        "url": "https://twitter.com/takera3/status/1977841249756586244/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1978748265219907917": {
+      "id": "1978748265219907917",
+      "handle": "tsuburayaprod",
+      "name": "円谷プロダクション",
+      "date": "2025年10月16日",
+      "text": "",
+      "url": "https://twitter.com/tsuburayaprod/status/1978748265219907917",
+      "images": [
+        "https://pbs.twimg.com/media/G3XtDpPakAA2s8P.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1979050480278925371": {
+      "id": "1979050480278925371",
+      "handle": "iycq24",
+      "name": "ありがとう",
+      "date": "2025年10月17日",
+      "text": "@ringoame_Pino38 住んでる地域によって違うかもしれないけど、「自立支援医療」って調べて申請した方がいい希ガス！最初診断書書いてもらうのにお金かかるけどそれ以降はめっちゃ安くなるよ！\n私もキチガイ全然治らないけどなんとか踏ん張ってるからお互いちょっとだけ踏ん張って生きてこうね😭",
+      "url": "https://twitter.com/iycq24/status/1979050480278925371",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1979151928060756199": {
+      "id": "1979151928060756199",
+      "handle": "NETNODAIDANCHOU",
+      "name": "モンハンネタbot",
+      "date": "2025年10月17日",
+      "text": "モ  ン  ス  タ  ー  ハ   ン  タ  ー",
+      "url": "https://twitter.com/NETNODAIDANCHOU/status/1979151928060756199",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1979151153196675072/img/t-PYlMUjoihYPyeM.jpg",
+        "url": "https://twitter.com/NETNODAIDANCHOU/status/1979151928060756199/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1980443300768424243": {
+      "id": "1980443300768424243",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年10月21日",
+      "text": "『モンスターハンターワイルズ』のイベント「交わりの祭事【夢灯の儀】」が明日10月22日（水）より期間限定で開催！\n\n妖しげな雰囲気が漂う新たな装いの大集会所でさまざまな無料コンテンツを楽しもう！\n\n詳しくはこちら⇒ https://play.st/3LkkjII\n\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/PlayStation_jp/status/1980443300768424243",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/media/G3vydRzbYAAvOuF.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1980443300768424243/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1979035498883461214": {
+      "id": "1979035498883461214",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1980604986686915028": {
+      "id": "1980604986686915028",
+      "handle": "SF4prime",
+      "name": "ぷらいむ@モダン中心のスト6チャンネルやってます",
+      "date": "2025年10月21日",
+      "text": "PS5コントローラーに神アプデがきた件",
+      "url": "https://twitter.com/SF4prime/status/1980604986686915028",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1979689379988672512/img/oxMuFRq8y0RhjeYS.jpg",
+        "url": "https://twitter.com/SF4prime/status/1980604986686915028/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1980804107821805677": {
+      "id": "1980804107821805677",
+      "handle": "aydbddabuchi",
+      "name": "ワイルズにマイハウスが欲しいダブチ",
+      "date": "2025年10月22日",
+      "text": "飛べるぞー！！最高ww",
+      "url": "https://twitter.com/aydbddabuchi/status/1980804107821805677",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1980804032235970561/img/-lnvjkONsrdnoOb1.jpg",
+        "url": "https://twitter.com/aydbddabuchi/status/1980804107821805677/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1981203331902271624": {
+      "id": "1981203331902271624",
+      "handle": "toredaka0",
+      "name": "ヴェルニアにんぎょう",
+      "date": "2025年10月23日",
+      "text": "ヘヴィボウガン問題は日本人が「ヴ」大好きで「ビ」や「ブ」を舐め腐ってることに起因すると俺は考えている",
+      "url": "https://twitter.com/toredaka0/status/1981203331902271624",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1980276989513908377": {
+      "id": "1980276989513908377",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1983462988574236712": {
+      "id": "1983462988574236712",
+      "handle": "doeun_o_o",
+      "name": "Doeun / ドウン",
+      "date": "2025年10月29日",
+      "text": "#chainsawman          \n#チェンソーマン",
+      "url": "https://twitter.com/doeun_o_o/status/1983462988574236712",
+      "images": [
+        "https://pbs.twimg.com/media/G4atD_JWwAAqbdf.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1983700409849111030": {
+      "id": "1983700409849111030",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年10月30日",
+      "text": "【お知らせ】\n下記日時よりSteam®版専用パッチ「Ver.1.030.02.01」の配信を予定しております。\n\nSteam®版のみ\n2025/10/30(木) 11:00\n\n本パッチでは、ゲームの強制終了が発生した場合、\nより細やかに問題が発生した際の状況を確認・分析できるよう\nクラッシュレポートで取得する情報の拡張を行うとともに\nレポートデータを株式会社カプコンに即時送信する機能を追加いたします。\n \nなお、本パッチの配信時には\nプレイ途中にオンラインから切断されることはございません。\n \n開発チームは現在、12月のタイトルアップデート第4弾に向けて、\nゲームの安定度向上に関する取り組みを行なっております。\n \n今後の安定度向上に関する取り組みのため、\nぜひ情報提供にご協力をお願いいたします。\n\n#モンハンワイルズ #MHWilds",
+      "url": "https://twitter.com/MH_Wilds/status/1983700409849111030",
+      "images": [
+        "https://pbs.twimg.com/media/G4eElZ8bwAAN-lk.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1983673870378004512": {
+      "id": "1983673870378004512",
+      "handle": "dizsonyasuna",
+      "name": "DiZ",
+      "date": "2025年10月30日",
+      "text": "ラスボス戦でスタッフがキチゲ解放してきた",
+      "url": "https://twitter.com/dizsonyasuna/status/1983673870378004512",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1983673814673453061/pu/img/f-sNFhumI3-31LtN.jpg",
+        "url": "https://twitter.com/dizsonyasuna/status/1983673870378004512/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1983787370634985570": {
+      "id": "1983787370634985570",
+      "handle": "76_ktu",
+      "name": "76",
+      "date": "2025年10月30日",
+      "text": "今見ても怖えよ",
+      "url": "https://twitter.com/76_ktu/status/1983787370634985570",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1983787328129929216/pu/img/nYBDesQUu8ChFTXc.jpg",
+        "url": "https://twitter.com/76_ktu/status/1983787370634985570/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1983830772743372964": {
+      "id": "1983830772743372964",
+      "handle": "ToviWorks",
+      "name": "ToviWorks スマホ研究者",
+      "date": "2025年10月30日",
+      "text": "水冷内蔵、見た目も性能も想像以上にやばいです。",
+      "url": "https://twitter.com/ToviWorks/status/1983830772743372964",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1983830075574513666/img/j-8y8T8rX4-kg12e.jpg",
+        "url": "https://twitter.com/ToviWorks/status/1983830772743372964/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1983180129720496565": {
+      "id": "1983180129720496565",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1983860012704538948": {
+      "id": "1983860012704538948",
+      "handle": "natsumelody8",
+      "name": "中村夏美",
+      "date": "2025年10月30日",
+      "text": "Final Fantasy Ⅹ「ザナルカンドにて」\nhttps://youtu.be/Vx_zrb7Krws\n\n今月はハロウィンなので、久々にユウナの衣装を着て弾いてみました🎃",
+      "url": "https://twitter.com/natsumelody8/status/1983860012704538948",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1983859844982697984/img/jwlunYjq3p_M76eL.jpg",
+        "url": "https://twitter.com/natsumelody8/status/1983860012704538948/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1984189952071176670": {
+      "id": "1984189952071176670",
+      "handle": "catwithaura",
+      "name": "Cats with Aura 😺",
+      "date": "2025年10月31日",
+      "text": "his greed sickens me",
+      "url": "https://twitter.com/catwithaura/status/1984189952071176670",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1984189920026718209/pu/img/M9XrUK2DZdYPPbl9.jpg",
+        "url": "https://twitter.com/catwithaura/status/1984189952071176670/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1983732051590443247": {
+      "id": "1983732051590443247",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1984241713435881937": {
+      "id": "1984241713435881937",
+      "handle": "ta_shiba",
+      "name": "しばた とばりDrum",
+      "date": "2025年10月31日",
+      "text": "ハッピィハロウィーン！！",
+      "url": "https://twitter.com/ta_shiba/status/1984241713435881937",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1984241628639612928/img/goSHQtklNGMr-b_f.jpg",
+        "url": "https://twitter.com/ta_shiba/status/1984241713435881937/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1984745131036328023": {
+      "id": "1984745131036328023",
+      "handle": "isaac_gaming_jp",
+      "name": "イサーク:大日本ランサー協同組合代表理事",
+      "date": "2025年11月2日",
+      "text": "#MHWilds \n片手剣慣れた\nジャスラもガード斬りジャスガも覚えた\nバクステ回避もオメガさんで会得した\n…相変わらず滑り込み斬りはわからん\n\nてかこんなにお手軽に高火力出せていいの？\n\nランスが溜めカウンター命懸けで積み重ねて出す火力をサクサク簡単に超えてくの絶望すぎる\n\n#モンハンワイルズ",
+      "url": "https://twitter.com/isaac_gaming_jp/status/1984745131036328023",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1984745078074851328/pu/img/xzSM7E9KSETixxdB.jpg",
+        "url": "https://twitter.com/isaac_gaming_jp/status/1984745131036328023/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1984877674490483030": {
+      "id": "1984877674490483030",
+      "handle": "zone_ika",
+      "name": "いかぞん",
+      "date": "2025年11月2日",
+      "text": "一生このネタで遊べる気がしてきた",
+      "url": "https://twitter.com/zone_ika/status/1984877674490483030",
+      "images": [
+        "https://pbs.twimg.com/media/G4uzsgSbQAAOmXf.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1985104739215024467": {
+      "id": "1985104739215024467",
+      "handle": "zone_ika",
+      "name": "いかぞん",
+      "date": "2025年11月3日",
+      "text": "なんかゴグマジオス相手には鎧玉が必要らしいのでサボってた精錬をやりにアズズに来た\n…この量の搬入、大型トラックとか必要じゃないか？🤔",
+      "url": "https://twitter.com/zone_ika/status/1985104739215024467",
+      "images": [
+        "https://pbs.twimg.com/media/G4yBxwJaoAAHOh0.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1985297667774447808": {
+      "id": "1985297667774447808",
+      "handle": "rukai14a",
+      "name": "❁菊座衛門(きくざえもん)🎴",
+      "date": "2025年11月3日",
+      "text": "【悪いけど】\n復帰したい人がアーティアや鎧玉などの差がある事を不満がってるのちらほら聞こえるけど、サボってた言い訳にしか聞こえない。\nずっと遊んでた人と、流行ったときにしか遊ばない人に差が出るのは当然です。\n開発陣がずっと遊んでくれる人を優遇するのは普通だと思うが",
+      "url": "https://twitter.com/rukai14a/status/1985297667774447808",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1985285212075647313": {
+      "id": "1985285212075647313",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1986348317908119902": {
+      "id": "1986348317908119902",
+      "handle": "maccha_pie",
+      "name": "(まっちゃ .̫ .`)🍵",
+      "date": "2025年11月6日",
+      "text": "あー有料でしか使えないAPIを無料アカウントから叩いてたら凍結されてもしゃーないな",
+      "url": "https://twitter.com/maccha_pie/status/1986348317908119902",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1985689715383959989": {
+      "id": "1985689715383959989",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1986678954527527184": {
+      "id": "1986678954527527184",
+      "handle": "MULBERRY_STABLE",
+      "name": "(有)桑田牧場　公式従業員",
+      "date": "2025年11月7日",
+      "text": "11/6、19:30頃に、\n桑田牧場本場に繋がる、\n浦河野深橋で、夜飼いに向かうスタッフが熊に遭遇しました⚠️\nスタッフはこの動画以上のことはなく無事で済みましたが、近くに住んでる方、近辺を通る方もご注意ください。⚠️‼️",
+      "url": "https://twitter.com/MULBERRY_STABLE/status/1986678954527527184",
+      "images": [
+        "https://pbs.twimg.com/media/G5IZeR_aEAAWC9q.jpg?name=orig"
+      ],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1986678391760953345/pu/img/GyKdfbCYTdN9FQlr.jpg",
+        "url": "https://twitter.com/MULBERRY_STABLE/status/1986678954527527184/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1987007170890650023": {
+      "id": "1987007170890650023",
+      "handle": "poke_times",
+      "name": "【公式】ポケモン情報局",
+      "date": "2025年11月8日",
+      "text": "歩きスマホには注意⚠️\n絶対に注意ですよ⚠️\n\n#GOワイルドエリア長崎",
+      "url": "https://twitter.com/poke_times/status/1987007170890650023",
+      "images": [
+        "https://pbs.twimg.com/media/G5M9JURW8AEd4uW.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1987015142274703391": {
+      "id": "1987015142274703391",
+      "handle": "momokan_imouto",
+      "name": "桃缶(妹)",
+      "date": "2025年11月8日",
+      "text": "オメガの片手剣\n強いのかどうかはわからないけど\nシャキーンが爽快すぎて\nこればっかり使ってる",
+      "url": "https://twitter.com/momokan_imouto/status/1987015142274703391",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1987015039224795136/img/8gkY9Wc2UNE1lSVY.jpg",
+        "url": "https://twitter.com/momokan_imouto/status/1987015142274703391/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1986407710636847388": {
+      "id": "1986407710636847388",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1986726207250125044": {
+      "id": "1986726207250125044",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1987057531261526297": {
+      "id": "1987057531261526297",
+      "handle": "taranahussain2",
+      "name": "Tarana Hussain",
+      "date": "2025年11月8日",
+      "text": "Hedgehog in autumn 🍁🍂🍃🦔. \n#GoodMorning #nature #wildlife #animals #hedgehog #autumn #fall #AnimalLovers #forest #wildlifephotography",
+      "url": "https://twitter.com/taranahussain2/status/1987057531261526297",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1987057042276950016/img/sMKiCO1kY6LBJR3z.jpg",
+        "url": "https://twitter.com/taranahussain2/status/1987057531261526297/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1987305636024209805": {
+      "id": "1987305636024209805",
+      "handle": "algae_seeMH",
+      "name": "しーも",
+      "date": "2025年11月9日",
+      "text": "とある海外プレイヤーのモンハンに求められている難易度に対する意見が結構面白かった",
+      "url": "https://twitter.com/algae_seeMH/status/1987305636024209805",
+      "images": [
+        "https://pbs.twimg.com/media/G5RS-fFaoAA7HR7.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1988371241443746088": {
+      "id": "1988371241443746088",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年11月12日",
+      "text": "【タイトルアップデート第4弾】\n配信日が12月16日(火)に決定！\n\n巨戟龍 ゴグマジオスの登場に加え、エンドコンテンツの拡充や季節イベント「交わりの祭事」も！\n\nさらに、武器バランスの調整やゲームの安定性向上など、各種改善も予定しています。\n\n詳細は今後の情報をお待ちください！\n#MHWilds #モンハンワイルズ",
+      "url": "https://twitter.com/MH_Wilds/status/1988371241443746088",
+      "images": [
+        "https://pbs.twimg.com/media/G5gaYcNbcAEe9EQ.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1988401354235408420": {
+      "id": "1988401354235408420",
+      "handle": "PlayStation_jp",
+      "name": "プレイステーション公式",
+      "date": "2025年11月12日",
+      "text": "【State of Play 日本】\nPS5®『モンスターハンターワイルズ』無料タイトルアップデート第4弾が12月16日（火）配信決定！\n\n“巨戟龍 ゴグマジオス”がついに登場。\nさらに、エンドコンテンツの拡充や、季節イベント「交わりの祭事」も開催予定！\n\n詳しくはこちら⇒ https://play.st/47HdV5O\n\n#StateofPlay",
+      "url": "https://twitter.com/PlayStation_jp/status/1988401354235408420",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1988396653083324422/img/tPu-cAAVMbwIuERk.jpg",
+        "url": "https://twitter.com/PlayStation_jp/status/1988401354235408420/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1988411424830624255": {
+      "id": "1988411424830624255",
+      "handle": "catsareblessing",
+      "name": "We don't deserve cats 😺",
+      "date": "2025年11月12日",
+      "text": "\"whooooooo are youuuu?!?\"",
+      "url": "https://twitter.com/catsareblessing/status/1988411424830624255",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1988252078821830659/img/xMV-l8UAN15MW-8E.jpg",
+        "url": "https://twitter.com/catsareblessing/status/1988411424830624255/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1988451522095747353": {
+      "id": "1988451522095747353",
+      "handle": "kitwell_tanaca",
+      "name": "🐴田中です",
+      "date": "2025年11月12日",
+      "text": "息子が小4になってから「学校の勉強が楽しい！」とよく言うので理由を聞いたら…\n\n「好きな場所で授業を受けていいんだよ。\n床にシートを広げて聞いてる子もいれば、\n机を隅に動かしてる子、先生の近くでノートを取ってる子もいるよ」\n\nだってウマ🐴😳！\n\nさらに聞いたら…\n\n「黒板の内容はノートに書いてもいいし、\nタブレットで写真を撮ってもいいし、\n覚えられる子は何もしなくてもいいんだよ」\n\nだって🐎✨\n\n学び方を自分で選べるって、\nそれだけで“主体性”が育つきっかけになるウマ💭🖊️\n\n自由の中で、責任や集中のコツを少しずつ学んでいくのかもウマね🐴\n\nきっと、こういう先生の授業って内容も面白いんだろうな〜ヒヒン🐴💓💓",
+      "url": "https://twitter.com/kitwell_tanaca/status/1988451522095747353",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1988884606502772797": {
+      "id": "1988884606502772797",
+      "handle": "simabossneko",
+      "name": "simabossneko 写真集「島にゃんこ」発売中",
+      "date": "2025年11月13日",
+      "text": "大漁ですにゃ🐟💕\nBig Fish ✨✨\n\n#漁師さんありがとにゃ #猫 #cat",
+      "url": "https://twitter.com/simabossneko/status/1988884606502772797",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1988884488563392512/img/sFOcEQNFUR11JUf3.jpg",
+        "url": "https://twitter.com/simabossneko/status/1988884606502772797/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989107601947390379": {
+      "id": "1989107601947390379",
+      "handle": "KPxxlotus",
+      "name": "KP",
+      "date": "2025年11月14日",
+      "text": "ホイルーで自分の過去作での経歴(〇〇討伐✕✕秒とか〇〇1728素村とか〇〇フリチャレ✕✕位とか)載せてる人ほぼ居ないの何故なんでしょうね、人にゲームの楽しさや遊び方を説けるくらいには遊んでいるはずなのに🤔\n僕の周りでちゃんとモンハンやってた層はみんなモンハン辞めましたよ、なんでかな？",
+      "url": "https://twitter.com/KPxxlotus/status/1989107601947390379",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1984261220577226754": {
+      "id": "1984261220577226754",
+      "handle": "ShouldHaveCat",
+      "name": "Why you should have a cat",
+      "date": "2025年10月31日",
+      "text": "little paw prints 🐾",
+      "url": "https://twitter.com/ShouldHaveCat/status/1984261220577226754",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1984261197194051584/pu/img/-zBS-MrtZWkIS0o2.jpg",
+        "url": "https://twitter.com/ShouldHaveCat/status/1984261220577226754/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989198243025260995": {
+      "id": "1989198243025260995",
+      "handle": "xx_ChoCoBi",
+      "name": "ちょこび★",
+      "date": "2025年11月14日",
+      "text": "思わず声でた 笑\nえ\"って 笑",
+      "url": "https://twitter.com/xx_ChoCoBi/status/1989198243025260995",
+      "images": [
+        "https://pbs.twimg.com/media/G5sNQcmakAA71dO.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1989304016161951908": {
+      "id": "1989304016161951908",
+      "handle": "gypceros_at",
+      "name": "歴戦王ゲリョス反町/闇堕ち弓勢",
+      "date": "2025年11月14日",
+      "text": "",
+      "url": "https://twitter.com/gypceros_at/status/1989304016161951908",
+      "images": [
+        "https://pbs.twimg.com/media/G5ttcK1b0AAqr9F.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1989341776604541299": {
+      "id": "1989341776604541299",
+      "handle": "edf_wingdiver",
+      "name": "ウイングダイバー",
+      "date": "2025年11月14日",
+      "text": "最近のインターネットの匿名性を使った攻撃性の高いモンスター達\nマジで関係無いのに外から急に攻撃しに来るし\n外から割り込んで来たはずなのに思い通りにならないと荒らすし\n丁寧っぽい言葉遣ってれば何言っても大人、みたいなバケモンも居るし\n治安やべぇな\n\nマジでこんな感じ",
+      "url": "https://twitter.com/edf_wingdiver/status/1989341776604541299",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1989341712830119936/pu/img/KDeOoEtj5lmOYM2y.jpg",
+        "url": "https://twitter.com/edf_wingdiver/status/1989341776604541299/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989468627989656034": {
+      "id": "1989468627989656034",
+      "handle": "famitsu",
+      "name": "ファミ通.com",
+      "date": "2025年11月15日",
+      "text": "【タルコフ】『Escape from Tarkov』約8年のβ期間を経てついに本日正式リリース。待望のSteam版も発売\nhttps://www.famitsu.com/article/202511/57856\n\n架空都市“タルコフ”が舞台のPvPvE脱出シューター。高額アイテムに巡り合う喜びは本作ならでは。\n\n14日20時からの24時間アプデを経て正式版(1.0)がリリースされる模様。",
+      "url": "https://twitter.com/famitsu/status/1989468627989656034",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1989468509173420034/pu/img/JO0wexp9JK82r4HM.jpg",
+        "url": "https://twitter.com/famitsu/status/1989468627989656034/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989386141502771290": {
+      "id": "1989386141502771290",
+      "handle": "hunting_wizard",
+      "name": "もうける (ﾓﾝﾊﾝ休止中)",
+      "date": "2025年11月15日",
+      "text": "ここモンハンワイルズ",
+      "url": "https://twitter.com/hunting_wizard/status/1989386141502771290",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1989386103129051136/pu/img/T94LxRUk9w2rgoxH.jpg",
+        "url": "https://twitter.com/hunting_wizard/status/1989386141502771290/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989485366035030523": {
+      "id": "1989485366035030523",
+      "handle": "simabossneko",
+      "name": "simabossneko 写真集「島にゃんこ」発売中",
+      "date": "2025年11月15日",
+      "text": "もふもふマスクキャットがやって来た✨\nFluffy Masked Cat💓\n\n#猫 #cat",
+      "url": "https://twitter.com/simabossneko/status/1989485366035030523",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1989485274594975744/img/HXSM8otqXeFNcthH.jpg",
+        "url": "https://twitter.com/simabossneko/status/1989485366035030523/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989498772179882389": {
+      "id": "1989498772179882389",
+      "handle": "Fire_2025_",
+      "name": "ねこマン 窓際☆FIRE 億猫万太",
+      "date": "2025年11月15日",
+      "text": "5000万円貯めて、田舎いけば上がり",
+      "url": "https://twitter.com/Fire_2025_/status/1989498772179882389",
+      "images": [
+        "https://pbs.twimg.com/media/G5weiaAaEAAsbW6.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1989574761937342893": {
+      "id": "1989574761937342893",
+      "handle": "XLM666_444SSLX",
+      "name": "わんパチ 🪐🍜ステヘデラーメン🍜Ħ",
+      "date": "2025年11月15日",
+      "text": "こんなトイレになる可能性があるから嫌だ",
+      "url": "https://twitter.com/XLM666_444SSLX/status/1989574761937342893",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1989574709810532353/img/a_TRm9ql6HKIarM5.jpg",
+        "url": "https://twitter.com/XLM666_444SSLX/status/1989574761937342893/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1990283805060731249": {
+      "id": "1990283805060731249",
+      "handle": "KFC_jp",
+      "name": "ケンタッキーフライドチキン🍗",
+      "date": "2025年11月17日",
+      "text": "／\n#モンハンコラボ パックの\n発売開始まであと・・・2日❗️\n＼\nカーネルの白を蝕まんとする、黒き厄災ゴアマガラ😱\n軽快な演奏とステップで狂竜症を克服せよ❗️\n\n#KFC\n#モンハンワイルズ\n#KFCMHWilds",
+      "url": "https://twitter.com/KFC_jp/status/1990283805060731249",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1990193890910257152/img/a-zkABfD5iTT7dqu.jpg",
+        "url": "https://twitter.com/KFC_jp/status/1990283805060731249/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1990033279333097629": {
+      "id": "1990033279333097629",
+      "handle": "minami___chann",
+      "name": "minami C",
+      "date": "2025年11月16日",
+      "text": "オメガ…わたしにはﾑﾘです❕😇\nオメガの装備まだ作ってないから倒したいのに…🥺😢\n#オメガ助けて",
+      "url": "https://twitter.com/minami___chann/status/1990033279333097629",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1990033188950102016/img/qONgQZRAiuZE0BK4.jpg",
+        "url": "https://twitter.com/minami___chann/status/1990033279333097629/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1990439481422619124": {
+      "id": "1990439481422619124",
+      "handle": "bocha_723",
+      "name": "ぼちゃ",
+      "date": "2025年11月18日",
+      "text": "スージャのここ好きでよく来るんですけど、流星群見れるのは知らなかった！",
+      "url": "https://twitter.com/bocha_723/status/1990439481422619124",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1990439262677090304/img/xzl1QzeuU2uefP55.jpg",
+        "url": "https://twitter.com/bocha_723/status/1990439481422619124/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1990622506420744396": {
+      "id": "1990622506420744396",
+      "handle": "suna_manuru",
+      "name": "ゆゆ",
+      "date": "2025年11月18日",
+      "text": "ジャミールママ💕\nおはようございまスナ🐱🐾\n📷:2025.11.16\n\n#スナネコ #ジャミール\n#那須どうぶつ王国\n#保全の森 #sandcat \n#nasuanimalkingdom",
+      "url": "https://twitter.com/suna_manuru/status/1990622506420744396",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1990622492973756417/pu/img/vMqbypLZXgGHMFhz.jpg",
+        "url": "https://twitter.com/suna_manuru/status/1990622506420744396/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1990930524869980671": {
+      "id": "1990930524869980671",
+      "handle": "_1naruhata",
+      "name": "まりも",
+      "date": "2025年11月19日",
+      "text": "アズズ飯最強すぎて涙が止まらない",
+      "url": "https://twitter.com/_1naruhata/status/1990930524869980671",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1990930407312031744/img/Xko0AXW_7IZ6zLQy.jpg",
+        "url": "https://twitter.com/_1naruhata/status/1990930524869980671/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1989617255848853512": {
+      "id": "1989617255848853512",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1991008465469518007": {
+      "id": "1991008465469518007",
+      "handle": "Heavy_Ninja",
+      "name": "ヘビィ・ニンジャ",
+      "date": "2025年11月19日",
+      "text": "3→水中戦\n4→乗り\nMHX→狩技、スタイル\nMHW→装衣、クラッチクロー\nRISE→入れ替え技、鉄蟲糸技\n\nWILDS→？\n\nアクションゲーム的な目玉要素(≠新要素)って無いですねそういえば",
+      "url": "https://twitter.com/Heavy_Ninja/status/1991008465469518007",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1977027421645029480": {
+      "id": "1977027421645029480",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "unavailable",
+      "reason": "HTTP 401"
+    },
+    "1981923627907092682": {
+      "id": "1981923627907092682",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "unavailable",
+      "reason": "HTTP 401"
+    },
+    "1991380060025286682": {
+      "id": "1991380060025286682",
+      "handle": "serizawa0525",
+      "name": "まさたろう",
+      "date": "2025年11月20日",
+      "text": "ジャスラのタイミングわからない人むけ\n😄が出たときが押すタイミング",
+      "url": "https://twitter.com/serizawa0525/status/1991380060025286682",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1991380026445729792/pu/img/lBZl1ufGXek4_6XP.jpg",
+        "url": "https://twitter.com/serizawa0525/status/1991380060025286682/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1991117052837507376": {
+      "id": "1991117052837507376",
+      "handle": "CHI47681985",
+      "name": "ちいぬま🎀モンハン",
+      "date": "2025年11月19日",
+      "text": "新しいクエストクリア演出かな？？？？\n\n #モンハンワイルズ",
+      "url": "https://twitter.com/CHI47681985/status/1991117052837507376",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1991116989008580608/img/t1OWQ4JMpIJoFUZG.jpg",
+        "url": "https://twitter.com/CHI47681985/status/1991117052837507376/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1991472188881547629": {
+      "id": "1991472188881547629",
+      "handle": "BAEL_001",
+      "name": "B (ｹﾞｰﾑアカ)",
+      "date": "2025年11月20日",
+      "text": "集中モード絶賛はマジで理解出来ない。\nアレやるならモンハンを昔のアーマード・コアとかロボゲーみたいな操作ボタン配置にしろや！って思う。",
+      "url": "https://twitter.com/BAEL_001/status/1991472188881547629",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1991703111359164560": {
+      "id": "1991703111359164560",
+      "handle": "MHO_Japan",
+      "name": "【公式】モンスターハンターアウトランダーズ",
+      "date": "2025年11月21日",
+      "text": "【大切なお知らせ】\nモンスターハンターアウトランダーズ\nクローズドβテスト参加者の皆さまへ\n\nまもなく開催されるクローズドβテストに向けて、スムーズにご参加いただくための事前のご確認事項をお伝えいたします。\n\n【スマートフォンのスペック要件に関するご確認のお願い】\n📱iOS端末\n・iOS 17.0以降、iPhone12以降の端末\n\n📱Android端末\n・メモリ8GB以上、Android 12.0以降、64bit対応(Snapdragon 888以上)の端末\n\n📦ストレージ\n・空き容量40GB以上\n\n【❌非対応の端末について】\n・iPad / 各種タブレット\n・折りたたみ式スマートフォン\n・エミュレーター環境\n特にエミュレーターは動作保証外であり、不具合が発生する可能性が高いため、使用をお控えください。\n\n📬すでに当選済みで端末要件に疑問のある方は、公式Discordにてご連絡ください。\n\n👇詳細は公式Discordの「お知らせ」チャンネルをご確認ください。\nhttps://discord.com/invite/mho\n\n#モンハンアウトランダーズ #MHO #MHOutlanders",
+      "url": "https://twitter.com/MHO_Japan/status/1991703111359164560",
+      "images": [
+        "https://pbs.twimg.com/media/G6L1-WpbYAAlQsL.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1991918596273111348": {
+      "id": "1991918596273111348",
+      "handle": "Yd9qyW",
+      "name": "独り言は私の本音",
+      "date": "2025年11月22日",
+      "text": "クリア後に通りかかったバーラハーラに猛者たちが襲いかかった結果、クリア画面で（無関係な）私に苦情申し立てて去っていった。。\n酷いじゃないかって？知らんがなꉂ🤣𐤔\n\n貴重なご意見として承ります(*ᴗ͈ˬᴗ͈)⁾⁾⁾\n現場からは以上です。",
+      "url": "https://twitter.com/Yd9qyW/status/1991918596273111348",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1991918529134940160/img/WjjmheBIIgZ2jstm.jpg",
+        "url": "https://twitter.com/Yd9qyW/status/1991918596273111348/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1992146630867566704": {
+      "id": "1992146630867566704",
+      "handle": "Chester320SR",
+      "name": "𝙆𝙤𝙩𝙖𝙧𝙤🍉🏳️‍🌈",
+      "date": "2025年11月22日",
+      "text": "うるせえなあって思うかもだけど何かを表現する時に「爆死」「脳死」「地雷」「被弾」あたりの言葉は極力使わない方向でいこうな",
+      "url": "https://twitter.com/Chester320SR/status/1992146630867566704",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1992516985499127986": {
+      "id": "1992516985499127986",
+      "handle": "yellow13166",
+      "name": "yellow＠ﾎﾟｹﾓﾝﾌﾞﾛｯｸの人🥪🥪🥪🧂",
+      "date": "2025年11月23日",
+      "text": "#オレマシン\nコオリッポに乗れるの楽しすぎる",
+      "url": "https://twitter.com/yellow13166/status/1992516985499127986",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1992516919380086784/pu/img/3BIq0xuo_cAOP1BB.jpg",
+        "url": "https://twitter.com/yellow13166/status/1992516985499127986/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1992871321290551519": {
+      "id": "1992871321290551519",
+      "handle": "ttt_zegu952",
+      "name": "狐仙人乃弟子 トコノ オルカ",
+      "date": "2025年11月24日",
+      "text": "ここハモってるのめちゃかわでした…",
+      "url": "https://twitter.com/ttt_zegu952/status/1992871321290551519",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1992871300193566720/pu/img/NhVG-hCavEK8hvF8.jpg",
+        "url": "https://twitter.com/ttt_zegu952/status/1992871321290551519/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1992878081749782687": {
+      "id": "1992878081749782687",
+      "handle": "mrv87891",
+      "name": "ディゼッタ",
+      "date": "2025年11月24日",
+      "text": "クリエイターズモデルのイビルジョーを見ると皮膚に繋ぎ目がある。幼体の頃は皮膚が繋がってて怒りと共に皮膚が裂けて筋肉が露出するって感じかな。\n\n痛そう",
+      "url": "https://twitter.com/mrv87891/status/1992878081749782687",
+      "images": [
+        "https://pbs.twimg.com/media/G6ggDU7a8AE5Vib.jpg?name=orig",
+        "https://pbs.twimg.com/media/G6ggCzFbgAAUfBH.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1992960352984973738": {
+      "id": "1992960352984973738",
+      "handle": "E_WO_1111",
+      "name": "美的感覚零",
+      "date": "2025年11月24日",
+      "text": "別になにが悪いってわけでもないんだけどいまだにXのことTwitterって呼んでる人はアプデしてないの？",
+      "url": "https://twitter.com/E_WO_1111/status/1992960352984973738",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1993138014567252107": {
+      "id": "1993138014567252107",
+      "handle": "BR31_Icecream",
+      "name": "サーティワン アイスクリーム",
+      "date": "2025年11月25日",
+      "text": "11/28 (Fri) スタート！\n#ゴディバ × #サーティワン \n🍫Chocolate Xmas✨\nきらめく季節を、心ほどけるチョコレートで。\n\nゴディバ監修のこだわりの新作フレーバーをはじめとした、華やかで贅沢な商品ラインナップで、プレミアムな時間をお楽しみください！\n\n詳細はこちら👉https://www.31ice.co.jp/contents/topics/251128_02.html",
+      "url": "https://twitter.com/BR31_Icecream/status/1993138014567252107",
+      "images": [
+        "https://pbs.twimg.com/media/G6kMdJDbkAAvnxJ.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1993304685512671578": {
+      "id": "1993304685512671578",
+      "handle": "TsukasaTawada",
+      "name": "Tsukasa Tawada 多和田吏",
+      "date": "2025年11月25日",
+      "text": "Myst系のゲームが好きなので、貸し切り温泉建屋へのアプローチもそれっぽい雰囲気で撮ってみました🤣\nこの動画にゲーム仕立ての音楽や環境音・効果音を付け加えてみたくなりますねー🎵",
+      "url": "https://twitter.com/TsukasaTawada/status/1993304685512671578",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1993304215809409026/pu/img/CQNBuzcZxtNpQ3JX.jpg",
+        "url": "https://twitter.com/TsukasaTawada/status/1993304685512671578/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1993531069061378224": {
+      "id": "1993531069061378224",
+      "handle": "MHO_Japan",
+      "name": "【公式】モンスターハンターアウトランダーズ",
+      "date": "2025年11月26日",
+      "text": "【ストレージの空き容量について】\n\nアプリのインストール時には、約40GBの空き容量が必要となります。\nこちらはインストールのために一時的に必要な空き容量となっており、\nインストール完了後の本アプリに必要な空き容量は約18GBとなります。\n\nご不便をおかけし誠に申し訳ございません。\n何卒よろしくお願いいたします。\n\n#モンハンアウトランダーズ #MHO #MHOutlanders",
+      "url": "https://twitter.com/MHO_Japan/status/1993531069061378224",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1993337841280336170": {
+      "id": "1993337841280336170",
+      "handle": "AmericaReal3",
+      "name": "AmericaReal",
+      "date": "2025年11月26日",
+      "text": "Being a watch fanatic... \n\nI thought this was pretty amazing... 🤯",
+      "url": "https://twitter.com/AmericaReal3/status/1993337841280336170",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1993337604243140608/img/ISRQ41lRals6mbYA.jpg",
+        "url": "https://twitter.com/AmericaReal3/status/1993337841280336170/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1992798890677190881": {
+      "id": "1992798890677190881",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1993775082473443387": {
+      "id": "1993775082473443387",
+      "handle": "MsAgbag",
+      "name": "ばぐたろー@テイルズオブベルセリアがち泣き勢",
+      "date": "2025年11月27日",
+      "text": "プレイヤースキルから操作テクニックの割合が減ったおかげでアクションゲームが苦手でもとっつきやすいのがワイルズのいいところだと思う　次回作でもこうしてほしい",
+      "url": "https://twitter.com/MsAgbag/status/1993775082473443387",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1994004551821873265": {
+      "id": "1994004551821873265",
+      "handle": "awanoumi2",
+      "name": "泡の海",
+      "date": "2025年11月27日",
+      "text": "#一般ウケはしないけど自分は好きだなと思って欲しい\n本業技術で本物カーボン使って\nSF刀作るロマン",
+      "url": "https://twitter.com/awanoumi2/status/1994004551821873265",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1994004478694178816/pu/img/wtf0hFMxa5s8v8Gm.jpg",
+        "url": "https://twitter.com/awanoumi2/status/1994004551821873265/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1994031197840961682": {
+      "id": "1994031197840961682",
+      "handle": "himazinyar",
+      "name": "ﾛｾ",
+      "date": "2025年11月27日",
+      "text": "モンハンは世界観が良いから売れたって宣うやついまだにいるけど4までなんて言われてたか知ってるか\n「モンハンにはストーリーが無い」\nだぞ、モンハンオタク以外には世界観どころかストーリーが薄いどころか無いって言われてたんだぞ？\nモンハンは世界観がいいから売れたは確実に嘘だぞ",
+      "url": "https://twitter.com/himazinyar/status/1994031197840961682",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1994058891534192933": {
+      "id": "1994058891534192933",
+      "handle": "famitsu",
+      "name": "ファミ通.com",
+      "date": "2025年11月28日",
+      "text": "【今日は何の日？】\n『モンスターハンタークロス』10周年（2015年11月28日発売）\nhttps://www.famitsu.com/article/202511/58789\n\n人気のタマミツネが初登場。狩猟スタイルや4大メインモンスターといった要素でハンティングアクションのさらなる可能性を追求。\n\n#MHX　※画面はSwitch版『MHXX』のもの。",
+      "url": "https://twitter.com/famitsu/status/1994058891534192933",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1994058746486743040/pu/img/Y7YFxDmkv9_g68kq.jpg",
+        "url": "https://twitter.com/famitsu/status/1994058891534192933/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1993183746980483427": {
+      "id": "1993183746980483427",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1994293592601587752": {
+      "id": "1994293592601587752",
+      "handle": "nintendo_cs",
+      "name": "任天堂サポート",
+      "date": "2025年11月28日",
+      "text": "オンラインプレイで遊ぶときは、一緒に遊ぶ相手への思いやりの気持ちを忘れないようご協力をお願いいたします。\n\nこちらのページで、オンラインプレイをより楽しくご利用いただくためのお願いをまとめております。ぜひご一読ください。 https://support.nintendo.com/jp/switch/online_play_manners/index.html?utm_source=twitter&utm_medium=social&utm_content=20251128&utm_campaign=support",
+      "url": "https://twitter.com/nintendo_cs/status/1994293592601587752",
+      "images": [
+        "https://pbs.twimg.com/media/G60nc6_agAATNr7.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1994379365258498514": {
+      "id": "1994379365258498514",
+      "handle": "Irohanipotato01",
+      "name": "いろはにぽてと",
+      "date": "2025年11月28日",
+      "text": "MHがウケた理由は色々あるけど私としてはPシリーズ辺りの「お友達と軽いノリで遊べる感覚」がいちばん大きいと思うね。\n4人のうち半分ぐらいヒヨッコハンターがいても人さえ呼べばなんだかんだ飛竜を狩れる、ぐらいマルチプレイのメリットが大きかった時代は確かにあった。",
+      "url": "https://twitter.com/Irohanipotato01/status/1994379365258498514",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1994699251780391119": {
+      "id": "1994699251780391119",
+      "handle": "kotoriChaMao",
+      "name": "Kotori🕊️",
+      "date": "2025年11月29日",
+      "text": "どんな撃ち方よw",
+      "url": "https://twitter.com/kotoriChaMao/status/1994699251780391119",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1994699189381718016/img/qBpG_xIYYnPpI4Z3.jpg",
+        "url": "https://twitter.com/kotoriChaMao/status/1994699251780391119/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1995095433480397228": {
+      "id": "1995095433480397228",
+      "handle": "Chromienas",
+      "name": "Primal Chromato Mine | PvZ 2 AlterZ!",
+      "date": "2025年11月30日",
+      "text": "Really love how I can hit Plesioth occasionally whenever he swims in this area. This shit feels good",
+      "url": "https://twitter.com/Chromienas/status/1995095433480397228",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1995095169012744192/img/3ag1WDIlwLAXy7Tr.jpg",
+        "url": "https://twitter.com/Chromienas/status/1995095433480397228/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1995263511338066290": {
+      "id": "1995263511338066290",
+      "handle": "tani_takuma",
+      "name": "谷琢磨 Takuma Tani",
+      "date": "2025年12月1日",
+      "text": "【悲報】\n猫さんにかまって欲しくて近づくも、コタツとして認識されてしまう。",
+      "url": "https://twitter.com/tani_takuma/status/1995263511338066290",
+      "images": [
+        "https://pbs.twimg.com/media/G7CZlj_bgAAA5oW.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1995167031281463329": {
+      "id": "1995167031281463329",
+      "handle": "Enamiku_ch",
+      "name": "もふもふわんこ日和",
+      "date": "2025年12月1日",
+      "text": "二度と入らないわ\nこれ買ったせいで前垢凍結したんだぞ？",
+      "url": "https://twitter.com/Enamiku_ch/status/1995167031281463329",
+      "images": [
+        "https://pbs.twimg.com/media/G7BB1weasAA3tip.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1995495131605332384": {
+      "id": "1995495131605332384",
+      "handle": "_GaRaNa",
+      "name": "がらにゅー糖",
+      "date": "2025年12月1日",
+      "text": "緋ノ森大漁丸✌",
+      "url": "https://twitter.com/_GaRaNa/status/1995495131605332384",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1995494522101571584/img/hmWQcfyW8bntcfpI.jpg",
+        "url": "https://twitter.com/_GaRaNa/status/1995495131605332384/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1995646994078200113": {
+      "id": "1995646994078200113",
+      "handle": "mayu98k2m",
+      "name": "mayu",
+      "date": "2025年12月2日",
+      "text": "回線の調子悪くてオメガの挙動が面白過ぎて一人で笑ってたやつ。これは乙っても仕方ないんよ",
+      "url": "https://twitter.com/mayu98k2m/status/1995646994078200113",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1995646926851899393/img/GNAtD5oqXkL2aVyo.jpg",
+        "url": "https://twitter.com/mayu98k2m/status/1995646994078200113/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1995570397430128695": {
+      "id": "1995570397430128695",
+      "handle": "deallium",
+      "name": "❀",
+      "date": "2025年12月2日",
+      "text": "i’ll leave a window open for you",
+      "url": "https://twitter.com/deallium/status/1995570397430128695",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1995570339292622848/img/PMZao6hpfwlPXbia.jpg",
+        "url": "https://twitter.com/deallium/status/1995570397430128695/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1994879396768092603": {
+      "id": "1994879396768092603",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1996279183375511740": {
+      "id": "1996279183375511740",
+      "handle": "tonaKainosub",
+      "name": "tonaKai",
+      "date": "2025年12月4日",
+      "text": "ライズに関わってない徳田氏の発言なんだから何ら不自然な部分は無いのに、こうやって騒ぎ立てる人とその情報にろくな精査もせず乗っかる人がいるから意味のわからない言説が広まることになるんだよ\n\nマジでもうちょっと、余計なワイルズ憎さ開発憎さを捨てて物を言った方がいい",
+      "url": "https://twitter.com/tonaKainosub/status/1996279183375511740",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1994211055229132858": {
+      "id": "1994211055229132858",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1996442704943993203": {
+      "id": "1996442704943993203",
+      "handle": "biz_fx50",
+      "name": "五十嵐",
+      "date": "2025年12月4日",
+      "text": "AI界隈に存在する謎の風習、ウィルスミス・ベンチーマークの最新版。2年でこれは信じられない。",
+      "url": "https://twitter.com/biz_fx50/status/1996442704943993203",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1996442648354430977/img/iseXAk87NJrCov9u.jpg",
+        "url": "https://twitter.com/biz_fx50/status/1996442704943993203/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1996602946881270158": {
+      "id": "1996602946881270158",
+      "handle": "hunting_wizard",
+      "name": "もうける (ﾓﾝﾊﾝ休止中)",
+      "date": "2025年12月5日",
+      "text": "操虫棍の相殺もなかなかチグハグで、連続攻撃の初段で相殺するからダウンされると溜めだけ消費して残り全部空振りが確定するし、専用追撃モーションも特に無い",
+      "url": "https://twitter.com/hunting_wizard/status/1996602946881270158",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1996601770425057280/img/IZDy54T7WBeoqjfV.jpg",
+        "url": "https://twitter.com/hunting_wizard/status/1996602946881270158/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1996609241524662671": {
+      "id": "1996609241524662671",
+      "handle": "AriyoshiMd",
+      "name": "有好信博｜新刊『習慣の処方箋』発売中",
+      "date": "2025年12月5日",
+      "text": "不眠で一番やりたくないけど効くやつ＝「寝床で粘らない」\n\nすごく古い研究（1972年）ですが、寝付けない時に毎回ベッドを出るルールで、開始直後は夜4–5回出てた人が、2週間もすると、半分の夜は0回に。睡眠も2–4時間増。\n\nこれは現在のガイドラインでも推奨されています",
+      "url": "https://twitter.com/AriyoshiMd/status/1996609241524662671",
+      "images": [
+        "https://pbs.twimg.com/media/G7VhVZkbUAEF3rF.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1997355535025553882": {
+      "id": "1997355535025553882",
+      "handle": "wassie_sizune",
+      "name": "風鳴静音＆アウス・31（サーティワン）＠シンフォギア×ゆゆゆss戦姫と勇者の二重奏よろしく",
+      "date": "2025年12月7日",
+      "text": "正直、もうモンハンワイルズは開発側が何をしようが、なにを言おうがどうしたって叩かれる状態になってると言っていいのよコレ。\n叩いてる側に全くの問題がないとは言わないけど、そうなってしまったそもそもの原因は開発側の不誠実と思われる対応、態度だというのも頭の片隅にいれておいた方が良い",
+      "url": "https://twitter.com/wassie_sizune/status/1997355535025553882",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1997966387256660322": {
+      "id": "1997966387256660322",
+      "handle": "aydbddabuchi",
+      "name": "ワイルズにマイハウスが欲しいダブチ",
+      "date": "2025年12月8日",
+      "text": "勝てませんでしたwwww",
+      "url": "https://twitter.com/aydbddabuchi/status/1997966387256660322",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1997966296890404864/img/xBgJsUkRKKftCD_j.jpg",
+        "url": "https://twitter.com/aydbddabuchi/status/1997966387256660322/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1996372585328889887": {
+      "id": "1996372585328889887",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1998325691230621738": {
+      "id": "1998325691230621738",
+      "handle": "mrv87891",
+      "name": "ディゼッタ",
+      "date": "2025年12月9日",
+      "text": "ラギアクルスの滝登り\n\n体をくねらせ力強く登っていく",
+      "url": "https://twitter.com/mrv87891/status/1998325691230621738",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1998325354185007104/pu/img/nJN35aFVbliZz7th.jpg",
+        "url": "https://twitter.com/mrv87891/status/1998325691230621738/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1998543818103337432": {
+      "id": "1998543818103337432",
+      "handle": "shootingstarr30",
+      "name": "Ara🦌🎄🎅",
+      "date": "2025年12月10日",
+      "text": "since 2025 is ending, whats your popular tweet of 2025 heres mine",
+      "url": "https://twitter.com/shootingstarr30/status/1998543818103337432",
+      "images": [
+        "https://pbs.twimg.com/media/G7xBAaOaMAAPTPF.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1999031398372372756": {
+      "id": "1999031398372372756",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年12月11日",
+      "text": "『モンスターハンターワイルズ』タイトルアップデート第4弾 紹介映像\n\nタイトルアップデート第4弾、12月16日（火）配信予定！\n\nhttps://www.monsterhunter.com/wilds/ja-jp/\n#MHWilds #モンハンワイルズ",
+      "url": "https://twitter.com/MH_Wilds/status/1999031398372372756",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1999025648942329859/img/xhBKgPvMxpJRmtmh.jpg",
+        "url": "https://twitter.com/MH_Wilds/status/1999031398372372756/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1996874317825814756": {
+      "id": "1996874317825814756",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1999072718843785500": {
+      "id": "1999072718843785500",
+      "handle": "MH_Wilds",
+      "name": "【公式】モンスターハンターワイルズ：アセンダンス",
+      "date": "2025年12月11日",
+      "text": "【巨戟復元強化】\n巨戟アーティア武器は、復元強化によってより強いボーナスが発動する。\n既に発動している復元ボーナスのカテゴリを引き継ぎ、同じボーナスの構成で再復元するか、リセットして完全にランダムで復元ボーナスを付け直す形で再復元するかを選ぶことができる。",
+      "url": "https://twitter.com/MH_Wilds/status/1999072718843785500",
+      "images": [
+        "https://pbs.twimg.com/media/G74iBM7awAAr2Sb.jpg?name=orig",
+        "https://pbs.twimg.com/media/G74iBNEbMAAIhak.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1999125887074312301": {
+      "id": "1999125887074312301",
+      "handle": "miigo_Nazuti_MH",
+      "name": "みぃーご",
+      "date": "2025年12月11日",
+      "text": "かっこいい\nクエスト名の由来気になる",
+      "url": "https://twitter.com/miigo_Nazuti_MH/status/1999125887074312301",
+      "images": [
+        "https://pbs.twimg.com/media/G75SZYxaQAAb4Yn.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1999321083632320982": {
+      "id": "1999321083632320982",
+      "handle": "4GamerNews",
+      "name": "4Gamer",
+      "date": "2025年12月12日",
+      "text": "Epic Games Store，「ホグワーツ・レガシー」の期間限定無料配布を開始。さまざまなタイトルが最大75％オフになるホリデーセールもスタート\nhttps://www.4gamer.net/s/G052960.251212040\n\n1800年代のホグワーツ魔法魔術学校を舞台としたオープンワールド型のアクションRPG",
+      "url": "https://twitter.com/4GamerNews/status/1999321083632320982",
+      "images": [
+        "https://pbs.twimg.com/media/G78D7YGagAM_8Pq.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "1999400641379336249": {
+      "id": "1999400641379336249",
+      "handle": "keitaamemiya01",
+      "name": "雨宮慶太",
+      "date": "2025年12月12日",
+      "text": "ホグワーツレガシー本当に面白いので未プレイの方は是非！一時期毎日ホウキで飛んでたなあ。久しぶりに飛ぼうかな。#ハリーポッター",
+      "url": "https://twitter.com/keitaamemiya01/status/1999400641379336249",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1999400513121714183/img/03Aa16Us5U3wDaZE.jpg",
+        "url": "https://twitter.com/keitaamemiya01/status/1999400641379336249/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1999500728507990350": {
+      "id": "1999500728507990350",
+      "handle": "kunta_",
+      "name": "くんた",
+      "date": "2025年12月13日",
+      "text": "2002年12月13日発売\nニンテンドーゲームキューブ\n『ゼルダの伝説 風のタクト』任天堂",
+      "url": "https://twitter.com/kunta_/status/1999500728507990350",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1999500471791419395/img/SbhVNd5Im02mY8T3.jpg",
+        "url": "https://twitter.com/kunta_/status/1999500728507990350/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "1999580448922517712": {
+      "id": "1999580448922517712",
+      "handle": "PikminJakob",
+      "name": "Jakob Dawson",
+      "date": "2025年12月13日",
+      "text": "In the video, you can see Gogmazios can stand on all 6 limbs or stand upright!\n\nIt’s been a nightmare to design and I expect once I finish the neck and the back he’ll have even more problems.\n\nHe will not be finished by Tuesday, apologies!!",
+      "url": "https://twitter.com/PikminJakob/status/1999580448922517712",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1999580354156380168/img/caIAsV18RbjObAZB.jpg",
+        "url": "https://twitter.com/PikminJakob/status/1999580448922517712/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2000158218027499963": {
+      "id": "2000158218027499963",
+      "handle": "MHWs_Lux",
+      "name": "ルクス🐈🐾",
+      "date": "2025年12月14日",
+      "text": "カナリィとムクの会話がもうお互い好き同士じゃん！って思う位カナムク( ̳-  ̫ - ̳)ﾃｴﾃｴ\nカナリィにファンよりもっと大事って言われた時のムクの嬉しそうな反応がかわいい💕\n\n#ポケモン #ポケモンレジェンズZA #M次元ラッシュ #メガ次元ラッシュ #PokemonLegendsZA",
+      "url": "https://twitter.com/MHWs_Lux/status/2000158218027499963",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2000158151157682176/img/pmrEJWLmGixtmc4H.jpg",
+        "url": "https://twitter.com/MHWs_Lux/status/2000158218027499963/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2000168071542284331": {
+      "id": "2000168071542284331",
+      "handle": "_GaRaNa",
+      "name": "がらにゅー糖",
+      "date": "2025年12月14日",
+      "text": "「暖房でも起動するかぁ～ｗ」",
+      "url": "https://twitter.com/_GaRaNa/status/2000168071542284331",
+      "images": [
+        "https://pbs.twimg.com/media/G8IGBcYaAAAY6od.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "2000423259947606511": {
+      "id": "2000423259947606511",
+      "handle": "Skull_Os",
+      "name": "がしゃどくろ/Gasha",
+      "date": "2025年12月15日",
+      "text": "大剣を担ぐキャラは創作にとても多いですが、実際は抜刀や納刀が困難らしく大抵のゲームでは透けたりして上手く誤魔化しているんですが..ヨウテイは殺陣師の方がモーキャプしている故にリアリティに忠実なのも魅力。モーションの途中で停めて眺めると新たな発見があったり。#GhostofYotei #PlayStation",
+      "url": "https://twitter.com/Skull_Os/status/2000423259947606511",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2000423182453600256/img/OX0QNHZvVucAHZbp.jpg",
+        "url": "https://twitter.com/Skull_Os/status/2000423259947606511/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2000872049066303597": {
+      "id": "2000872049066303597",
+      "handle": "0IB4KdRCu5kv9kw",
+      "name": "ジーン",
+      "date": "2025年12月16日",
+      "text": "片手剣でもガード出来るので大丈夫です( ´∀`)\n#モンハンワイルズ\n#ゴグマジオス",
+      "url": "https://twitter.com/0IB4KdRCu5kv9kw/status/2000872049066303597",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2000872019660038148/pu/img/p8Xjd4uNjcUvlKGL.jpg",
+        "url": "https://twitter.com/0IB4KdRCu5kv9kw/status/2000872049066303597/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2001854037352943949": {
+      "id": "2001854037352943949",
+      "handle": "taiken_chunen",
+      "name": "ひでぽふ",
+      "date": "2025年12月19日",
+      "text": "下手だから思い通りにいかないだけなのかもしれないですよ？\n\n私は下手だから、そんな経験を何度もしてきました。慣れると様々な攻略法が使えるようになって楽しめる。攻略のバリエーションがないのではなく、研究が不足してるのでは？",
+      "url": "https://twitter.com/taiken_chunen/status/2001854037352943949",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "2001934076815773787": {
+      "id": "2001934076815773787",
+      "handle": "_1naruhata",
+      "name": "まりも",
+      "date": "2025年12月19日",
+      "text": "盾持ちはここ安定かもしれん\n隕石ほぼ落ちてこない",
+      "url": "https://twitter.com/_1naruhata/status/2001934076815773787",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2001933913040785409/img/jBgvt_wJ1fXs4J-K.jpg",
+        "url": "https://twitter.com/_1naruhata/status/2001934076815773787/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2001954818408218821": {
+      "id": "2001954818408218821",
+      "handle": "SizmaRei",
+      "name": "静馬レイ＠イオンモール系VTuber",
+      "date": "2025年12月19日",
+      "text": "「イオンレイクタウンにはスタバが7つある」と紹介した動画についたコメント、ちょいちょい思い出してはフフッとなってる",
+      "url": "https://twitter.com/SizmaRei/status/2001954818408218821",
+      "images": [
+        "https://pbs.twimg.com/media/G8hfS9EagAAKEyI.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "2002324064564813990": {
+      "id": "2002324064564813990",
+      "handle": "waku_nyan",
+      "name": "ちゃんやり",
+      "date": "2025年12月20日",
+      "text": "ネタだと思ってたけど\nガチでワイルズの釣りWキーくるくるで大草原\n\n#モンハンワイルズ",
+      "url": "https://twitter.com/waku_nyan/status/2002324064564813990",
+      "images": [
+        "https://pbs.twimg.com/media/G8mu11YboAAc6y2.jpg?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "2000279257277489357": {
+      "id": "2000279257277489357",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "2001224642548133976": {
+      "id": "2001224642548133976",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "2002327009289175209": {
+      "id": "2002327009289175209",
+      "handle": "mikageNoa_ma",
+      "name": "美影　【新人VTuber/ワイルズ配信者】",
+      "date": "2025年12月20日",
+      "text": "切断撃墜\nムフェトで沢山訓練されたよ\n＃モンハンワイルズ\n＃ゴグマジオス\n＃太刀",
+      "url": "https://twitter.com/mikageNoa_ma/status/2002327009289175209",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2002326955501498374/pu/img/0ojodjkywWnV3RBj.jpg",
+        "url": "https://twitter.com/mikageNoa_ma/status/2002327009289175209/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2002391500047724563": {
+      "id": "2002391500047724563",
+      "handle": "bakuraisinn",
+      "name": "\\爆雷針/",
+      "date": "2025年12月20日",
+      "text": "グラビモス30秒クッキング\n\n滅龍弾パワー\n\n#MHWilds",
+      "url": "https://twitter.com/bakuraisinn/status/2002391500047724563",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2002391275379867648/img/5b97xb2MrykEgR8D.jpg",
+        "url": "https://twitter.com/bakuraisinn/status/2002391500047724563/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2002655177338466450": {
+      "id": "2002655177338466450",
+      "handle": "TAWASHI_CB",
+      "name": "いわたわし",
+      "date": "2025年12月21日",
+      "text": "斧変形斬りのガード判定が早くなったことで、なんも考えずに大タル爆弾でジャスガ斧強化できるの熱すぎだろ！マルチの時は小タルより周りに気をつけないとだけど(笑)\nこれ考えた人天才や～",
+      "url": "https://twitter.com/TAWASHI_CB/status/2002655177338466450",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2002654576974180354/img/jR4rSvJjOpeFGbOU.jpg",
+        "url": "https://twitter.com/TAWASHI_CB/status/2002655177338466450/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2002588240419889519": {
+      "id": "2002588240419889519",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "2003866809813041167": {
+      "id": "2003866809813041167",
+      "handle": "ha2ka_20th",
+      "name": "はつか",
+      "date": "2025年12月25日",
+      "text": "王ダハド戦にて、ここで集中弱点攻撃したらどうなるんやろうと思って尻尾狙いに行ったらまさかの裏世界に飛ばされてうろたえる図",
+      "url": "https://twitter.com/ha2ka_20th/status/2003866809813041167",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2003863782595100672/img/z2o3DmsxeFVtQpMQ.jpg",
+        "url": "https://twitter.com/ha2ka_20th/status/2003866809813041167/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2004360543742906841": {
+      "id": "2004360543742906841",
+      "handle": "hunting_wizard",
+      "name": "もうける (ﾓﾝﾊﾝ休止中)",
+      "date": "2025年12月26日",
+      "text": "でもそもそも敵に合わせて出発前に属性を変えさせるだけの作業をプレイヤーに強いること自体が要らないと思ってる。アクション性になんら寄与しない、ただただ手間なだけ。極論、相手の弱点に合わせて自動的に属性だけ切り替わる武器にして欲しい\n\nだから無属性一強のWとか爆破一強の3Gとかは案外好き",
+      "url": "https://twitter.com/hunting_wizard/status/2004360543742906841",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    },
+    "2004507132956442650": {
+      "id": "2004507132956442650",
+      "handle": "inusimahiro11",
+      "name": "犬縞",
+      "date": "2025年12月26日",
+      "text": "今の千歳の路面状況\n⚠️停止する時はブレーキを踏まないでください",
+      "url": "https://twitter.com/inusimahiro11/status/2004507132956442650",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2004506952895021056/img/Cu7dO6A2oCFL5vos.jpg",
+        "url": "https://twitter.com/inusimahiro11/status/2004507132956442650/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2004518630420258946": {
+      "id": "2004518630420258946",
+      "handle": "Lc2BESpn5JG0MTk",
+      "name": "りく",
+      "date": "2025年12月26日",
+      "text": "関越で事故に巻き込まれ\n明日のスノボが😭",
+      "url": "https://twitter.com/Lc2BESpn5JG0MTk/status/2004518630420258946",
+      "images": [
+        "https://pbs.twimg.com/media/G9F69ChbQAAURMI.jpg?name=orig"
+      ],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2004518507413929984/pu/img/eRjZtq_vjXUYpue4.jpg",
+        "url": "https://twitter.com/Lc2BESpn5JG0MTk/status/2004518630420258946/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2004529769128280065": {
+      "id": "2004529769128280065",
+      "handle": "Real__Ada_Wong",
+      "name": "▪︎ Ada Wong",
+      "date": "2025年12月26日",
+      "text": "⠀\n⠀Well well ── Look what we have here.\n⠀\n⠀© mancave_pc #AdaWong #Umbrella",
+      "url": "https://twitter.com/Real__Ada_Wong/status/2004529769128280065",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2004529701818150912/pu/img/pRFWXpIGKj4v6-LP.jpg",
+        "url": "https://twitter.com/Real__Ada_Wong/status/2004529769128280065/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2004568267864875234": {
+      "id": "2004568267864875234",
+      "handle": "TheYisusOne",
+      "name": "Yisuno ⚝ | SKARM BELIEVER",
+      "date": "2025年12月27日",
+      "text": "Definitely this Tinkaton Pokemon animation I made",
+      "url": "https://twitter.com/TheYisusOne/status/2004568267864875234",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2004561358944096256/img/oLu_Zz3dJIi1Xq2S.jpg",
+        "url": "https://twitter.com/TheYisusOne/status/2004568267864875234/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "2004495053923004841": {
+      "id": "2004495053923004841",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "2004685491111903397": {
+      "id": "2004685491111903397",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "not_found",
+      "reason": "NOT_FOUND"
+    },
+    "1996917715836326255": {
+      "id": "1996917715836326255",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "unavailable",
+      "reason": "HTTP 401"
+    },
+    "1996946710443282768": {
+      "id": "1996946710443282768",
+      "handle": "",
+      "name": "",
+      "date": "",
+      "text": "",
+      "url": "",
+      "images": [],
+      "video": null,
+      "status": "unavailable",
+      "reason": "HTTP 401"
+    },
+    "915539188732141568": {
+      "id": "915539188732141568",
+      "handle": "bakuraisinn",
+      "name": "\\爆雷針/",
+      "date": "2017年10月4日",
+      "text": "これが１０年も続く大人気ゲームモンスターハンターだ #PS4share\n\nhttps://store.playstation.com/#!/ja-jp/tid=CUSA05926_00",
+      "url": "https://twitter.com/bakuraisinn/status/915539188732141568",
+      "images": [],
+      "video": {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/915538433535238144/pu/img/4AzF8mpp0Gx6S2KC.jpg",
+        "url": "https://twitter.com/bakuraisinn/status/915539188732141568/video/1"
+      },
+      "status": "ok",
+      "reason": ""
+    },
+    "980036163615440896": {
+      "id": "980036163615440896",
+      "handle": "sentakubasami1",
+      "name": "退屈健",
+      "date": "2018年3月31日",
+      "text": "彼らができるまで",
+      "url": "https://twitter.com/sentakubasami1/status/980036163615440896",
+      "images": [
+        "https://pbs.twimg.com/media/DZnJkPrU0AApsJQ.png?name=orig",
+        "https://pbs.twimg.com/media/DZnJlh0UMAAnEvg.png?name=orig",
+        "https://pbs.twimg.com/media/DZnJm33VwAAEo5Z.png?name=orig"
+      ],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    }
+  }
+}
