@@ -1,15 +1,18 @@
 {%- comment -%}
   Get the post's description or body content.
 
-  Twilog card pages keep a plain-text copy of the original Markdown so the
-  homepage excerpt, RSS summary, and search index do not pick up card markup.
+  Twilog pages use a one-line archive summary for cards, Further Reading,
+  RSS, and other short excerpts. Site search still indexes the timeline
+  text, without the preamble block, when full_text is true.
 
   Arguments:
     full_text: If true, return the full content. Default is false.
     max_length: The maximum length of the returned content. Default is 200.
 {%- endcomment -%}
 
-{%- if post.twilog_index_text -%}
+{%- if post.twilog_excerpt and include.full_text != true -%}
+  {{- post.twilog_excerpt -}}
+{%- elsif post.twilog_index_text -%}
   {%- if include.full_text -%}
     {{- post.twilog_index_text -}}
   {%- else -%}
