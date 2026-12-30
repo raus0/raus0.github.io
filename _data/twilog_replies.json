@@ -1,6 +1,7 @@
 {
-  "version": 1,
-  "source": "fxtwitter replying_to_status",
+  "version": 2,
+  "source": "fxtwitter replying_to_status / id redirect",
+  "fetched_at": "2026-12-30T22:50:00+09:00",
   "posts": {
     "2127481682358128745": {
       "time": "2026-12-01T04:15:34",
@@ -518,8 +519,8 @@
       "self": false,
       "status": "ok",
       "reason": "",
-      "reply_to": "tesuta001",
-      "reply_to_status": "1476209383285886981",
+      "reply_to": "",
+      "reply_to_status": "",
       "reply_to_date": ""
     },
     "2128804765144608907": {
@@ -570,7 +571,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2128807685202305081",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月4日"
     },
     "2128808528395812972": {
       "time": "2026-12-04T20:07:59",
@@ -600,7 +601,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2128809150213947500",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月4日"
     },
     "2128810076916072944": {
       "time": "2026-12-04T20:14:08",
@@ -710,7 +711,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2128814610195308854",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月4日"
     },
     "2128862227872846011": {
       "time": "2026-12-04T23:41:22",
@@ -740,7 +741,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2128862724679672201",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月4日"
     },
     "2128869145206997141": {
       "time": "2026-12-05T00:08:51",
@@ -770,7 +771,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2128869849028018318",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月5日"
     },
     "2128984347156107366": {
       "time": "2026-12-05T07:46:37",
@@ -1000,7 +1001,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2129050679817941076",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月5日"
     },
     "2129122393453121799": {
       "time": "2026-12-05T16:55:10",
@@ -1018,8 +1019,8 @@
       "self": false,
       "status": "ok",
       "reason": "",
-      "reply_to": "moukerusub",
-      "reply_to_status": "2128820465275904425",
+      "reply_to": "",
+      "reply_to_status": "",
       "reply_to_date": ""
     },
     "2129132748699054152": {
@@ -1330,7 +1331,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2129483333512147355",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月6日"
     },
     "2129483743685706149": {
       "time": "2026-12-06T16:51:03",
@@ -1510,7 +1511,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2129505562278945170",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月6日"
     },
     "2129511392772554826": {
       "time": "2026-12-06T18:40:55",
@@ -1956,7 +1957,7 @@
       "time": "2026-12-07T20:29:59",
       "author": "tibesunasabu",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -2006,7 +2007,7 @@
       "time": "2026-12-08T08:06:07",
       "author": "rauszero",
       "self": true,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -2448,8 +2449,8 @@
       "self": false,
       "status": "ok",
       "reason": "",
-      "reply_to": "k_kobalt",
-      "reply_to_status": "2130347806305239469",
+      "reply_to": "",
+      "reply_to_status": "",
       "reply_to_date": ""
     },
     "2130608623130919097": {
@@ -2686,7 +2687,7 @@
       "time": "2026-12-11T03:12:16",
       "author": "pourlesjolies",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -2840,7 +2841,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2130648995467010282",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月9日"
     },
     "2131114331320590450": {
       "time": "2026-12-11T04:50:25",
@@ -2856,7 +2857,7 @@
       "time": "2026-12-11T07:50:11",
       "author": "neguse",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -3266,7 +3267,7 @@
       "time": "2026-12-13T01:47:39",
       "author": "omarfx_com",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -3480,7 +3481,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2132150840786038822",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月14日"
     },
     "2132247794039865399": {
       "time": "2026-12-14T07:54:24",
@@ -3966,8 +3967,8 @@
       "time": "2026-12-15T21:48:03",
       "author": "rauszero",
       "self": true,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4136,18 +4137,18 @@
       "time": "2026-12-16T19:09:36",
       "author": "rauszero",
       "self": true,
-      "status": "ok",
-      "reason": "",
-      "reply_to": "rauszero",
-      "reply_to_status": "2133141690152304809",
+      "status": "not_found",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
       "reply_to_date": ""
     },
     "2133142891996569960": {
       "time": "2026-12-16T19:11:11",
       "author": "rauszero",
       "self": true,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4176,8 +4177,8 @@
       "time": "2026-12-16T19:38:51",
       "author": "rauszero",
       "self": true,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4186,8 +4187,8 @@
       "time": "2026-12-16T19:53:44",
       "author": "rauszero",
       "self": true,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4426,7 +4427,7 @@
       "time": "2026-12-18T19:41:05",
       "author": "usui_sachiyo_",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -4880,7 +4881,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2134440152370233483",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月20日"
     },
     "2134442016977420704": {
       "time": "2026-12-20T09:13:27",
@@ -4926,8 +4927,8 @@
       "time": "2026-12-20T12:58:18",
       "author": "CHAINSAWMAN_PR",
       "self": false,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -5310,7 +5311,12 @@
       "reason": "",
       "reply_to": "",
       "reply_to_status": "",
-      "reply_to_date": ""
+      "reply_to_date": "",
+      "repost": {
+        "original_id": "2122174426410287573",
+        "handle": "rauszero",
+        "date": "2026年11月16日"
+      }
     },
     "2134610927643472221": {
       "time": "2026-12-20T20:24:38",
@@ -5560,7 +5566,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2135876581293994455",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月24日"
     },
     "2136053706177278017": {
       "time": "2026-12-24T19:57:44",
@@ -5790,7 +5796,7 @@
       "reason": "",
       "reply_to": "rauszero",
       "reply_to_status": "2136407035248054708",
-      "reply_to_date": ""
+      "reply_to_date": "2026年12月25日"
     },
     "2136409916206407875": {
       "time": "2026-12-25T19:33:11",
@@ -6026,7 +6032,7 @@
       "time": "2026-12-26T19:02:12",
       "author": "Shawn6340819",
       "self": false,
-      "status": "unavailable",
+      "status": "not_found",
       "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
@@ -6196,8 +6202,8 @@
       "time": "2026-12-27T15:51:12",
       "author": "yakitori_yun",
       "self": false,
-      "status": "ok",
-      "reason": "",
+      "status": "not_found",
+      "reason": "not_found",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -6430,7 +6436,12 @@
       "reason": "",
       "reply_to": "",
       "reply_to_status": "",
-      "reply_to_date": ""
+      "reply_to_date": "",
+      "repost": {
+        "original_id": "2096197691227427122",
+        "handle": "rauszero",
+        "date": "2026年9月5日"
+      }
     },
     "2137465553908576572": {
       "time": "2026-12-28T17:27:54",

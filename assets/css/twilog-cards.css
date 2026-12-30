@@ -51,7 +51,8 @@
 .twilog-quote-date,
 .twilog-dot,
 .twilog-clock,
-.twilog-rt-label {
+.twilog-rt-label,
+.twilog-self-label {
   color: color-mix(in srgb, currentColor 48%, transparent);
   font-weight: 400;
 }
@@ -65,7 +66,8 @@
   font-size: 13px;
   line-height: 1.3;
 }
-.twilog-rt-label {
+.twilog-rt-label,
+.twilog-self-label {
   margin: 0 0 0.15rem;
   font-size: 13px;
   line-height: 1.3;
@@ -89,6 +91,39 @@
   margin: 0 0 0.15rem;
   color: color-mix(in srgb, currentColor 55%, transparent);
   font-size: 13px;
+}
+.twilog-metrics-note {
+  margin: 0 0 0.7rem;
+  color: color-mix(in srgb, currentColor 48%, transparent);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.twilog-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 0.95rem;
+  margin: 0.15rem 0 0.1rem;
+  color: color-mix(in srgb, currentColor 48%, transparent);
+  font-size: 13px;
+  line-height: 1;
+}
+.twilog-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+}
+.twilog-count svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.twilog-quote .twilog-counts {
+  margin-top: 0.45rem;
 }
 .twilog-timeline a.anchor {
   display: none;

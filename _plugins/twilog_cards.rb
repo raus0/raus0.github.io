@@ -75,6 +75,8 @@ module TwilogCards
     html = +""
     html << %(<link rel="stylesheet" href="#{escape_attr(options[:css])}">\n) if options[:css]
     html << %(<div class="twilog-timeline">\n)
+    note = options[:metrics_note].to_s
+    html << %(<p class="twilog-metrics-note">#{escape(note)}</p>\n) unless note.empty?
     html << render_preamble(preamble)
     blocks.each do |block|
       case block[0]
@@ -192,34 +194,52 @@ module TwilogCards
 
   def article(kind, options, date, time, lines, name:, handle:, avatar: nil, label: false, source_date: nil)
     info = reply_record(date, time, options)
+    repost = kind == "post" ? repost_of(info) : nil
     classes = +"twilog-post"
     reply = nil
     note = ""
-    if reply_in_page?(info, options)
+    mention = ""
+    parent = reply_parent(info)
+    if !parent.empty? && parent == options[:previous_id].to_s
       reply = "true"
-    elsif reply_outside?(info, options)
-      note = reply_note(info, options[:stats])
+    elsif !parent.empty?
+      note = reply_note(info)
+      mention = info["reply_to"].to_s
     end
     html = +%(<article class="#{classes}" data-kind="#{kind}")
     html << %( data-reply="true") if reply
+    html << %( data-repost="true") if repost
     html << ">\n"
     html << %(<div class="twilog-main">\n)
     html << %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n) if label
+    if repost
+      html << %(<p class="twilog-self-label">#{escape(RT_DISPLAY)}</p>\n)
+      html << render_identity("", repost["handle"], repost["date"])
+    end
     html << render_identity(name, handle, source_date) if kind == "rt"
     html << clock_markup(date, time)
     html << note
+    options[:current_id] = info && info["id"].to_s
     html << %(<div class="twilog-body">\n)
-    html << render_blocks(group_blocks(lines), quote_context(lines, options))
-    html << "</div>\n</div>\n</article>\n"
+    html << render_blocks(group_blocks(lines), quote_context(lines, options, mention: mention))
+    html << "</div>\n"
+    html << metrics_markup(info && info["id"], options)
+    html << "</div>\n</article>\n"
+    options[:previous_id] = info && info["id"].to_s
     html
   end
 
   def article_raw(lines, date, time, options)
+    info = reply_record(date, time, options)
     html = +%(<article class="twilog-post" data-kind="raw">\n<div class="twilog-main">\n)
     html << clock_markup(date, time)
+    options[:current_id] = info && info["id"].to_s
     html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines), quote_context(lines, options))
-    html << "</div>\n</div>\n</article>\n"
+    html << "</div>\n"
+    html << metrics_markup(info && info["id"], options)
+    html << "</div>\n</article>\n"
+    options[:previous_id] = info && info["id"].to_s
     html
   end
 
@@ -229,29 +249,23 @@ module TwilogCards
     (options[:replies_by_time] || {})["#{date["iso"]}T#{time}"]
   end
 
-  def reply_in_page?(info, options)
-    parent = reply_parent(info)
-    !parent.empty? && (options[:reply_ids] || {}).key?(parent)
-  end
-
-  def reply_outside?(info, options)
-    parent = reply_parent(info)
-    !parent.empty? && !(options[:reply_ids] || {}).key?(parent)
-  end
-
   def reply_parent(info)
-    return "" unless info.is_a?(Hash) && info["self"] && info["status"] == "ok"
+    return "" unless info.is_a?(Hash) && info["self"] && info["status"] == "ok" && !info["repost"]
 
     info["reply_to_status"].to_s
   end
 
-  def reply_note(info, stats)
+  def repost_of(info)
+    return nil unless info.is_a?(Hash) && info["repost"].is_a?(Hash)
+
+    info["repost"]
+  end
+
+  def reply_note(info)
     handle = info["reply_to"].to_s
-    parent = info["reply_to_status"].to_s
     date = info["reply_to_date"].to_s
-    url = handle.empty? ? "https://twitter.com/i/status/#{parent}" : "https://twitter.com/#{handle}/status/#{parent}"
-    stats[:added_links] += 1 if stats
-    html = +%(<p class="twilog-reply-to">返信先 <a href="#{escape_attr(url)}">@#{escape(handle)}</a>)
+    date = snowflake_date(info["reply_to_status"]) if date.empty?
+    html = +%(<p class="twilog-reply-to">返信先 @#{escape(handle)})
     html << %( · #{escape(date)}) unless date.empty?
     html << "</p>\n"
     html
@@ -406,7 +420,11 @@ module TwilogCards
       kept << text unless text.empty?
     end
     fresh = cards.uniq.reject { |id| ctx[:emitted][id] || ctx[:covered][id] }
-    kept = [] if duplicate_body?(kept, fresh, ctx)
+    if !ctx[:in_quote] && ctx[:mention_pending]
+      ctx[:mention_pending] = false
+      kept = strip_reply_mention(kept, ctx[:reply_mention])
+    end
+    kept = [] if !ctx[:in_quote] && (ctx[:suppress_body] || duplicate_body?(kept, fresh, ctx))
     html = +""
     html << %(<p>#{kept.map { |line| inline(line) }.join("<br>\n")}</p>\n) unless kept.empty?
     cards.uniq.each do |id|
@@ -525,6 +543,7 @@ module TwilogCards
       ctx[:emitted][key] = true
       html << render_youtube(embed, ctx)
     end
+    html << metrics_markup(record["id"], { metrics: ctx[:metrics], metrics_note: ctx[:metrics_note] }) unless same_metrics_tweet?(record["id"], ctx)
     html << "</blockquote>\n"
     html
   end
@@ -726,8 +745,37 @@ module TwilogCards
     end
   end
 
+  def body_matches_card?(lines, catalog)
+    body = []
+    ids = []
+    lines.each do |line|
+      stripped = line.strip
+      quoted = stripped.start_with?(">")
+      stripped = stripped.sub(/\A>\s?/, "") if quoted
+      stripped.scan(STATUS_RE) { ids << Regexp.last_match(2) }
+      next if quoted || stripped.empty? || IMAGE_RE.match?(stripped) || stripped == RT_MARK || STAR_RE.match?(stripped)
+
+      body << stripped
+    end
+    text = comparable_text(body.join("\n"))
+    return false if text.empty?
+
+    ids.uniq.any? do |id|
+      record = catalog[id]
+      record && record["status"] == "ok" && comparable_text(record["text"]) == text
+    end
+  end
+
+  def strip_reply_mention(lines, handle)
+    return lines if handle.to_s.empty? || lines.empty?
+
+    lines = lines.dup
+    lines[0] = lines[0].sub(/\A@#{Regexp.escape(handle)}[[:space:]]*/, "")
+    lines[0].empty? ? lines.drop(1) : lines
+  end
+
   def comparable_text(text)
-    without_status_urls(text.to_s).gsub(URL_RE, "").gsub(/\s+/, "")
+    without_status_urls(text.to_s).gsub(URL_RE, "").gsub(/[[:space:]]+/, "")
   end
 
   def image_key(url)
@@ -736,10 +784,48 @@ module TwilogCards
 
   def youtube_thumb_hidden?(record, ctx)
     dupes = Array((ctx[:embeds]["youtube_dupes"] || {})[record["id"]])
-    dupes.any? { |url| ctx[:post_images][image_key(url)] }
+    dupes.any? { |url| ctx[:post_images][image_key(url)] || ctx[:card_images][image_key(url)] }
   end
 
-  def quote_context(lines, options)
+  def same_metrics_tweet?(quote_id, ctx)
+    post_id = ctx[:post_id].to_s
+    quote_id = quote_id.to_s
+    return false if quote_id.empty? || post_id.empty?
+    return true if quote_id == post_id
+
+    resolved = (ctx[:metrics] || {}).dig(post_id, "resolved_id").to_s
+    !resolved.empty? && resolved == quote_id
+  end
+
+  def metrics_markup(id, options)
+    data = (options[:metrics] || {})[id.to_s]
+    return "" unless data.is_a?(Hash) && data["status"] == "ok"
+    return "" if [data["replies"], data["retweets"], data["likes"], data["bookmarks"]].any?(&:nil?)
+
+    title = options[:metrics_note].to_s
+    rows = [
+      ["リプライ", data["replies"], icon("M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z")],
+      ["リツイート", data["retweets"], icon("M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3")],
+      ["いいね", data["likes"], icon("M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z")],
+      ["ブックマーク", data["bookmarks"], icon("M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z")]
+    ]
+    html = +%(<p class="twilog-counts")
+    html << %( title="#{escape_attr(title)}") unless title.empty?
+    html << ">"
+    rows.each do |label, count, mark|
+      caption = escape_attr("#{label} #{count}")
+      html << %(<span class="twilog-count" aria-label="#{caption}">#{mark}<span>#{count.to_i}</span></span>)
+    end
+    html << "</p>\n"
+    html
+  end
+
+  def icon(path)
+    parts = path.split("M").reject(&:empty?).map { |item| "<path d=\"M#{item}\"/>" }.join
+    %(<svg viewBox="0 0 24 24" aria-hidden="true">#{parts}</svg>)
+  end
+
+  def quote_context(lines, options, mention: "")
     has_quote = lines.any? { |line| line.strip.start_with?(">") }
     covered = {}
     if has_quote
@@ -793,7 +879,13 @@ module TwilogCards
       has_image: has_image,
       post_images: post_images,
       card_images: card_images,
-      shown_images: {}
+      shown_images: {},
+      suppress_body: body_matches_card?(lines, catalog),
+      reply_mention: mention.to_s,
+      mention_pending: !mention.to_s.empty?,
+      metrics: options[:metrics] || {},
+      metrics_note: options[:metrics_note].to_s,
+      post_id: options[:current_id].to_s
     }
   end
 
@@ -923,9 +1015,11 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   reply_posts.each do |id, item|
     next unless item.is_a?(Hash)
 
+    record = item.merge("id" => id)
     reply_ids[id] = true
-    replies_by_time[item["time"]] = item if item["time"]
+    replies_by_time[record["time"]] = record if record["time"]
   end
+  metrics_data = post.site.data["twilog_metrics"] || {}
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
@@ -936,6 +1030,8 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     embeds: embeds,
     replies_by_time: replies_by_time,
     reply_ids: reply_ids,
+    metrics: metrics_data["tweets"] || {},
+    metrics_note: metrics_data["note"].to_s,
     stats: stats
   })
   counts = TwilogCards.verify!(raw, html, stats, post.data["slug"])
