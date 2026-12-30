@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "source": "fxtwitter public tweet lookup",
+  "fetched_at": "2026-12-31T00:01:00+09:00",
+  "tweets": {
+    "1309827747724709888": {
+      "id": "1309827747724709888",
+      "handle": "U_2042",
+      "name": "あすたーいずむ",
+      "date": "2020年9月26日",
+      "text": "くいなちゃん、かつては 2 文字 ID (@.b2) だったと古代の文献で読んだことが >RT",
+      "url": "https://twitter.com/U_2042/status/1309827747724709888",
+      "images": [],
+      "video": null,
+      "status": "ok",
+      "reason": ""
+    }
+  }
+}

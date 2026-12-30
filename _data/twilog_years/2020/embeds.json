@@ -1,0 +1,765 @@
+{
+  "version": 1,
+  "source": "youtube oembed and open graph",
+  "youtube": {
+    "1ksh8x9bIPI": {
+      "id": "1ksh8x9bIPI",
+      "title": "宇多田ヒカル『Time』",
+      "author": "Hikaru Utada",
+      "thumbnail": "https://i.ytimg.com/vi/1ksh8x9bIPI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1ksh8x9bIPI",
+      "status": "ok",
+      "reason": ""
+    },
+    "2iiBxuWkfR8": {
+      "id": "2iiBxuWkfR8",
+      "title": "Zenitsu vs Kaigaku | Fan-animation (Spoilers alert!)",
+      "author": "Mazumaro",
+      "thumbnail": "https://i.ytimg.com/vi/2iiBxuWkfR8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2iiBxuWkfR8",
+      "status": "ok",
+      "reason": ""
+    },
+    "2nKAvZrT_P0": {
+      "id": "2nKAvZrT_P0",
+      "title": "【Intel Mac / macOS Catalina 初期化】⌥⌘R キーでインターネットリカバリで Mac を初期化する。内蔵ディスク全体を消去する手順を紹介【初期化マニュアル】＜2020.08＞",
+      "author": "OYG CHANNEL",
+      "thumbnail": "https://i.ytimg.com/vi/2nKAvZrT_P0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2nKAvZrT_P0",
+      "status": "ok",
+      "reason": ""
+    },
+    "3nH5k2Xdwb8": {
+      "id": "3nH5k2Xdwb8",
+      "title": "トワイライトプリンセス　奥義習得　まとめ　骸の騎士　時の勇者から黄昏の勇者へ",
+      "author": "ジョウ",
+      "thumbnail": "https://i.ytimg.com/vi/3nH5k2Xdwb8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3nH5k2Xdwb8",
+      "status": "ok",
+      "reason": ""
+    },
+    "7dRkto3Yqpc": {
+      "id": "7dRkto3Yqpc",
+      "title": "大塚 愛 ai otsuka / プラネタリウム (LOVE IS BORN ～16th Anniversary 2019～)",
+      "author": "avex",
+      "thumbnail": "https://i.ytimg.com/vi/7dRkto3Yqpc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7dRkto3Yqpc",
+      "status": "ok",
+      "reason": ""
+    },
+    "A50ZPIOctKQ": {
+      "id": "A50ZPIOctKQ",
+      "title": "LightsailでWordPressを構築する",
+      "author": "†辣緒†(らっを)",
+      "thumbnail": "https://i.ytimg.com/vi/A50ZPIOctKQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=A50ZPIOctKQ",
+      "status": "ok",
+      "reason": ""
+    },
+    "AO5dZE9K4DU": {
+      "id": "AO5dZE9K4DU",
+      "title": "",
+      "author": "",
+      "thumbnail": "https://i.ytimg.com/vi/AO5dZE9K4DU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AO5dZE9K4DU",
+      "status": "unavailable",
+      "reason": "HTTP 404"
+    },
+    "B9wjPK1VSg8": {
+      "id": "B9wjPK1VSg8",
+      "title": "Sinjoh Ruins '16 12/4",
+      "author": "†辣緒†(らっを)",
+      "thumbnail": "https://i.ytimg.com/vi/B9wjPK1VSg8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B9wjPK1VSg8",
+      "status": "ok",
+      "reason": ""
+    },
+    "CDcVxhsAyis": {
+      "id": "CDcVxhsAyis",
+      "title": "テレワークが一般化したら無理してフリーランスになる必要なくない？",
+      "author": "ねこほうパパ",
+      "thumbnail": "https://i.ytimg.com/vi/CDcVxhsAyis/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CDcVxhsAyis",
+      "status": "ok",
+      "reason": ""
+    },
+    "CatcF947e2s": {
+      "id": "CatcF947e2s",
+      "title": "杏沙子‐こっちがいい【Official Music Video】",
+      "author": "杏沙子",
+      "thumbnail": "https://i.ytimg.com/vi/CatcF947e2s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CatcF947e2s",
+      "status": "ok",
+      "reason": ""
+    },
+    "DIYSL87SV5E": {
+      "id": "DIYSL87SV5E",
+      "title": "IT’S IN THE STARS（MUSIC VIDEO Full ver.） / w-inds.",
+      "author": "windstvofficial",
+      "thumbnail": "https://i.ytimg.com/vi/DIYSL87SV5E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DIYSL87SV5E",
+      "status": "ok",
+      "reason": ""
+    },
+    "DuMqFknYHBs": {
+      "id": "DuMqFknYHBs",
+      "title": "Official髭男dism - イエスタデイ［Official Video］",
+      "author": "Official髭男dism",
+      "thumbnail": "https://i.ytimg.com/vi/DuMqFknYHBs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DuMqFknYHBs",
+      "status": "ok",
+      "reason": ""
+    },
+    "GbbTS40TjNc": {
+      "id": "GbbTS40TjNc",
+      "title": "大塚 愛 ai otsuka / さくらんぼ（LOVE IS BORN ～15th Anniversary 2018～）",
+      "author": "avex",
+      "thumbnail": "https://i.ytimg.com/vi/GbbTS40TjNc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GbbTS40TjNc",
+      "status": "ok",
+      "reason": ""
+    },
+    "H9azi-VVhvw": {
+      "id": "H9azi-VVhvw",
+      "title": "老高與小茉 BGM   (\"Mr & Mrs Gao\" BGM - Hey So Jungle)",
+      "author": "E T",
+      "thumbnail": "https://i.ytimg.com/vi/H9azi-VVhvw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=H9azi-VVhvw",
+      "status": "ok",
+      "reason": ""
+    },
+    "I-hw1AkqFro": {
+      "id": "I-hw1AkqFro",
+      "title": "Zion.T - ‘5월의 밤(May)' M/V",
+      "author": "THEBLACKLABEL",
+      "thumbnail": "https://i.ytimg.com/vi/I-hw1AkqFro/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I-hw1AkqFro",
+      "status": "ok",
+      "reason": ""
+    },
+    "JfulqIBiVfQ": {
+      "id": "JfulqIBiVfQ",
+      "title": "【総額10億円】100万円が1000名に当たるTwitterお年玉キャンペーン！ [ENG SUBS]",
+      "author": "Yusaku Maezawa【MZ】",
+      "thumbnail": "https://i.ytimg.com/vi/JfulqIBiVfQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JfulqIBiVfQ",
+      "status": "ok",
+      "reason": ""
+    },
+    "L_ba1e4umMA": {
+      "id": "L_ba1e4umMA",
+      "title": "【 Gopro HERO7】二子玉川・蔦谷家電【雑談散歩】",
+      "author": "【映画・ドラマ】ミステリ作家の七尾与史",
+      "thumbnail": "https://i.ytimg.com/vi/L_ba1e4umMA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=L_ba1e4umMA",
+      "status": "ok",
+      "reason": ""
+    },
+    "QVEp781Welg": {
+      "id": "QVEp781Welg",
+      "title": "Work From Home Office – Workspace + Desk Setup Tour 2020",
+      "author": "Matthew Encina",
+      "thumbnail": "https://i.ytimg.com/vi/QVEp781Welg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QVEp781Welg",
+      "status": "ok",
+      "reason": ""
+    },
+    "Ug934zKwfbQ": {
+      "id": "Ug934zKwfbQ",
+      "title": "",
+      "author": "",
+      "thumbnail": "https://i.ytimg.com/vi/Ug934zKwfbQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Ug934zKwfbQ",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    "WDUR4hiX1Hc": {
+      "id": "WDUR4hiX1Hc",
+      "title": "白騎士物語OP～旅人たち～Fullver ＜歌詞付き＞",
+      "author": "JOKER00775",
+      "thumbnail": "https://i.ytimg.com/vi/WDUR4hiX1Hc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WDUR4hiX1Hc",
+      "status": "ok",
+      "reason": ""
+    },
+    "_IScD0BvxwA": {
+      "id": "_IScD0BvxwA",
+      "title": "自己紹介と皆さんの質問に少しだけお答えします。",
+      "author": "沙耶香sayaka",
+      "thumbnail": "https://i.ytimg.com/vi/_IScD0BvxwA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_IScD0BvxwA",
+      "status": "ok",
+      "reason": ""
+    },
+    "cIopLnNazGc": {
+      "id": "cIopLnNazGc",
+      "title": "",
+      "author": "",
+      "thumbnail": "https://i.ytimg.com/vi/cIopLnNazGc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cIopLnNazGc",
+      "status": "unavailable",
+      "reason": "HTTP 404"
+    },
+    "d4oFo5JU7Ew": {
+      "id": "d4oFo5JU7Ew",
+      "title": "FFCCRE 字幕実況",
+      "author": "†辣緒†(らっを)",
+      "thumbnail": "https://i.ytimg.com/vi/d4oFo5JU7Ew/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=d4oFo5JU7Ew",
+      "status": "ok",
+      "reason": ""
+    },
+    "d5fz1RdHECc": {
+      "id": "d5fz1RdHECc",
+      "title": "アゲ♂アゲ♂EVERY☆騎士の元となった、｢Run to you｣ DJ JOC",
+      "author": "salsichan",
+      "thumbnail": "https://i.ytimg.com/vi/d5fz1RdHECc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=d5fz1RdHECc",
+      "status": "ok",
+      "reason": ""
+    },
+    "ftlmG7_SRts": {
+      "id": "ftlmG7_SRts",
+      "title": "SER 0.55",
+      "author": "†辣緒†(らっを)",
+      "thumbnail": "https://i.ytimg.com/vi/ftlmG7_SRts/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ftlmG7_SRts",
+      "status": "ok",
+      "reason": ""
+    },
+    "gIqaLZfz68g": {
+      "id": "gIqaLZfz68g",
+      "title": "Time [Yuta Bandoh Rework]",
+      "author": "Yuta Bandoh - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/gIqaLZfz68g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gIqaLZfz68g",
+      "status": "ok",
+      "reason": ""
+    },
+    "iZkjVUT0VN4": {
+      "id": "iZkjVUT0VN4",
+      "title": "水瀬いのり「しんどいなり～」",
+      "author": "声優かわいい倉庫",
+      "thumbnail": "https://i.ytimg.com/vi/iZkjVUT0VN4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iZkjVUT0VN4",
+      "status": "ok",
+      "reason": ""
+    },
+    "jlM8zQ2PwbM": {
+      "id": "jlM8zQ2PwbM",
+      "title": "DEAN - Put My Hands On You ft. Anderson .Paak",
+      "author": "DeantrblVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/jlM8zQ2PwbM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jlM8zQ2PwbM",
+      "status": "ok",
+      "reason": ""
+    },
+    "lEeRHrOJTj8": {
+      "id": "lEeRHrOJTj8",
+      "title": "『ファイナルファンタジー・クリスタルクロニクル リマスター』ファイナルトレーラー",
+      "author": "スクウェア・エニックス",
+      "thumbnail": "https://i.ytimg.com/vi/lEeRHrOJTj8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lEeRHrOJTj8",
+      "status": "ok",
+      "reason": ""
+    },
+    "regl6J6MDM4": {
+      "id": "regl6J6MDM4",
+      "title": "ラスボス「左慈」を演じた坂口拓が \"キングダムの裏側\" を全部話します！！",
+      "author": "狂武蔵たくちゃんねる",
+      "thumbnail": "https://i.ytimg.com/vi/regl6J6MDM4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=regl6J6MDM4",
+      "status": "ok",
+      "reason": ""
+    },
+    "tcYodQoapMg": {
+      "id": "tcYodQoapMg",
+      "title": "Ariana Grande - positions (official video)",
+      "author": "ArianaGrandeVevo",
+      "thumbnail": "https://i.ytimg.com/vi/tcYodQoapMg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tcYodQoapMg",
+      "status": "ok",
+      "reason": ""
+    },
+    "u9b6nGbroH4": {
+      "id": "u9b6nGbroH4",
+      "title": "【炎刀】Indoor Fire Arts 2　和室+炎舞",
+      "author": "KiwamuFire",
+      "thumbnail": "https://i.ytimg.com/vi/u9b6nGbroH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=u9b6nGbroH4",
+      "status": "ok",
+      "reason": ""
+    },
+    "vG4aY5ocnlg": {
+      "id": "vG4aY5ocnlg",
+      "title": "UVERworld 『ROB THE FRONTIER』",
+      "author": "UVERworld Official YouTube Channel",
+      "thumbnail": "https://i.ytimg.com/vi/vG4aY5ocnlg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vG4aY5ocnlg",
+      "status": "ok",
+      "reason": ""
+    },
+    "xwD9gqgfsX8": {
+      "id": "xwD9gqgfsX8",
+      "title": "Corona Mountain Walkthrough/コロナマウンテン 攻略",
+      "author": "EmptyGarbageCan",
+      "thumbnail": "https://i.ytimg.com/vi/xwD9gqgfsX8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xwD9gqgfsX8",
+      "status": "ok",
+      "reason": ""
+    },
+    "yHt_S4GGTbE": {
+      "id": "yHt_S4GGTbE",
+      "title": "",
+      "author": "",
+      "thumbnail": "https://i.ytimg.com/vi/yHt_S4GGTbE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yHt_S4GGTbE",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    }
+  },
+  "links": {
+    "http://ift.tt/2GPewFk": {
+      "url": "http://ift.tt/2GPewFk",
+      "title": "ランサーズが「マルチ商法チェッカー」を無償で公開、検知率は99％",
+      "thumbnail": "https://xtech.nikkei.com/it/atcl/news/17/020503100/topm.jpg?20220512",
+      "status": "ok",
+      "reason": ""
+    },
+    "http://playstation.eng.mg/09392": {
+      "url": "http://playstation.eng.mg/09392",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "http://sealeaves.blog.fc2.com/blog-entry-202.html": {
+      "url": "http://sealeaves.blog.fc2.com/blog-entry-202.html",
+      "title": "Day and Night Free",
+      "thumbnail": "https://blog-imgs-147.fc2.com/s/e/a/sealeaves/raus0.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "http://sealeaves.blog.fc2.com/blog-entry-214.html": {
+      "url": "http://sealeaves.blog.fc2.com/blog-entry-214.html",
+      "title": "Script Editor Reverse 0.58(試作品)",
+      "thumbnail": "https://blog-imgs-147.fc2.com/s/e/a/sealeaves/raus0.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://bit.ly/31jfxk6": {
+      "url": "https://bit.ly/31jfxk6",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://cloud-textbook.com/125/": {
+      "url": "https://cloud-textbook.com/125/",
+      "title": "AWS基礎入門チュートリアル – Apache インストール編",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://communities.vmware.com/thread/616897": {
+      "url": "https://communities.vmware.com/thread/616897",
+      "title": "Broadcom Community - VMTN, Mainframe, Symantec, Carbon Black",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://corporate.murata.com/ja-jp/about/newsroom/news/company/general/2020/0414": {
+      "url": "https://corporate.murata.com/ja-jp/about/newsroom/news/company/general/2020/0414",
+      "title": "当社グループ会社（出雲村田製作所）における新型コロナウイルス感染者の発生について | 村田製作所",
+      "thumbnail": "https://www.murata.com/-/media/siterenewal/business/commons/image/ogp.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://docs.emmet.io/cheat-sheet/": {
+      "url": "https://docs.emmet.io/cheat-sheet/",
+      "title": "Cheat Sheet",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://doruby.jp/users/whale/entries/git%E3%81%AE%E5%A4%A7%E6%96%87%E5%AD%97%E5%B0%8F%E6%96%87%E5%AD%97%E3%81%A7%E3%83%8F%E3%83%9E%E3%81%A3%E3%81%9F%E8%A9%B1": {
+      "url": "https://doruby.jp/users/whale/entries/git%E3%81%AE%E5%A4%A7%E6%96%87%E5%AD%97%E5%B0%8F%E6%96%87%E5%AD%97%E3%81%A7%E3%83%8F%E3%83%9E%E3%81%A3%E3%81%9F%E8%A9%B1",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://gigaz.in/3ekebLP": {
+      "url": "https://gigaz.in/3ekebLP",
+      "title": "品切れ続出のNintendo Switchを交換用パーツから1台まるごと組み上げた猛者が登場",
+      "thumbnail": "https://i.gzn.jp/img/2020/04/16/man-build-nintendo-switch/00.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://gihyo.jp/magazine/SD/archive/2020/202004": {
+      "url": "https://gihyo.jp/magazine/SD/archive/2020/202004",
+      "title": "Software Design 2020年4月号 | 技術評論社",
+      "thumbnail": "https://gihyo.jp/assets/images/ogp/2020/642004.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/1500c220b00e0a73ad0735baec55e136c5b540ec": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/1500c220b00e0a73ad0735baec55e136c5b540ec",
+      "title": "ツール側の操作でアセンブル実行 + ROMの指定アドレスに書き込み · raus0/Script_Editor_Reverse@1500c22",
+      "thumbnail": "https://opengraph.githubassets.com/dafd397e94229e63fe6570e55de7797d76b5524dc550d0b95a1798a29773a3b4/raus0/Script_Editor_Reverse/commit/1500c220b00e0a73ad0735baec55e136c5b540ec",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/218a78632c05e48b605634ca73c0dc925827000b": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/218a78632c05e48b605634ca73c0dc925827000b",
+      "title": "文字コード対応(テキスト変数 ボタン画像 記号) · raus0/Script_Editor_Reverse@218a786",
+      "thumbnail": "https://opengraph.githubassets.com/bb66e460aa2a5c95f4db074583b7c548a7726c7220987965105e1bde0a1e8fd4/raus0/Script_Editor_Reverse/commit/218a78632c05e48b605634ca73c0dc925827000b",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/31cd6a3ab2673027753bbf7971e2092e3859bdbb": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/31cd6a3ab2673027753bbf7971e2092e3859bdbb",
+      "title": "ToolTip(実行&解析) · raus0/Script_Editor_Reverse@31cd6a3",
+      "thumbnail": "https://opengraph.githubassets.com/1a5eb2bf08341b595072d137b144b78bdf7b48fdfcc6bf5dce6d50942ff7c7d4/raus0/Script_Editor_Reverse/commit/31cd6a3ab2673027753bbf7971e2092e3859bdbb",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/513c73a54c9a64986faca8e73728a3239b2d75b9": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/513c73a54c9a64986faca8e73728a3239b2d75b9",
+      "title": "仕様変更 各改行文字(xmlから変更可) ファイル無しの時にクリック無効 · raus0/Script_Editor_Reverse@513c73a",
+      "thumbnail": "https://opengraph.githubassets.com/94a9d34b29aaf0f676f3ab63af4509c0d424b7a2c6006f4ab262319e6751fd73/raus0/Script_Editor_Reverse/commit/513c73a54c9a64986faca8e73728a3239b2d75b9",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/54f5bf78e1a433cf14fcca7c40007bf5667ce931": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/54f5bf78e1a433cf14fcca7c40007bf5667ce931",
+      "title": "保存 終了 ショートカットキー割り当て · raus0/Script_Editor_Reverse@54f5bf7",
+      "thumbnail": "https://opengraph.githubassets.com/b483a7becdca6e6d60c79362c7b15fec4d4eb3230e5acb30759050906994ddcb/raus0/Script_Editor_Reverse/commit/54f5bf78e1a433cf14fcca7c40007bf5667ce931",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/94d48d81c9e876b2b48621d9376ea0b69f81284e": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/94d48d81c9e876b2b48621d9376ea0b69f81284e",
+      "title": "マクロ形式で抽出 トレーナースクリプト対応 · raus0/Script_Editor_Reverse@94d48d8",
+      "thumbnail": "https://opengraph.githubassets.com/75c35748cc55ff6158095fc97ee525ad54d5c33275d66836ca61c51cb3a0cabf/raus0/Script_Editor_Reverse/commit/94d48d81c9e876b2b48621d9376ea0b69f81284e",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/9706621cbe078bce07aa1f8024b7bdadfe0b3589": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/9706621cbe078bce07aa1f8024b7bdadfe0b3589",
+      "title": "マクロ形式で抽出 トレーナースクリプト変更漏れ · raus0/Script_Editor_Reverse@9706621",
+      "thumbnail": "https://opengraph.githubassets.com/3c9a7e8a1e0a2f14a33fecbc1be8b852ede387ab0c38cc6eff1c793a3838a135/raus0/Script_Editor_Reverse/commit/9706621cbe078bce07aa1f8024b7bdadfe0b3589",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/a63d39478bf4873e114cf81fe9af9b17f37fc994": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/a63d39478bf4873e114cf81fe9af9b17f37fc994",
+      "title": "マクロ形式で抽出 アドレス未変更時はメッセージボックス表示 · raus0/Script_Editor_Reverse@a63d394",
+      "thumbnail": "https://opengraph.githubassets.com/70750144e61eac35660adb02d3efbcc9fb316639ed0970e4755e9c3e6ea25e29/raus0/Script_Editor_Reverse/commit/a63d39478bf4873e114cf81fe9af9b17f37fc994",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/a7599dbdea0853cabf7f21cae84cf36abe7ca3cf": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/a7599dbdea0853cabf7f21cae84cf36abe7ca3cf",
+      "title": "終了判定のミスを修正 テキスト変数変更(1/2/3→0/1/2) · raus0/Script_Editor_Reverse@a7599db",
+      "thumbnail": "https://opengraph.githubassets.com/a061770646a484cd15341d0706e159b5354a41e76d21c91dadb03997f679de8d/raus0/Script_Editor_Reverse/commit/a7599dbdea0853cabf7f21cae84cf36abe7ca3cf",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/b14f14d0ff82567b6f55a33784c9ed36d72065fc": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/b14f14d0ff82567b6f55a33784c9ed36d72065fc",
+      "title": "マクロ形式の逆コンパイル · raus0/Script_Editor_Reverse@b14f14d",
+      "thumbnail": "https://opengraph.githubassets.com/0472d0ed69cbc940ab7f01f472c7dcd390fda6b79494dbb21cc8c703f1ad6889/raus0/Script_Editor_Reverse/commit/b14f14d0ff82567b6f55a33784c9ed36d72065fc",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/bff48c13979c0cc85a1101aa321d8b6633b36c66": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/bff48c13979c0cc85a1101aa321d8b6633b36c66",
+      "title": "実行 逆コンパイル 画像設定 · raus0/Script_Editor_Reverse@bff48c1",
+      "thumbnail": "https://opengraph.githubassets.com/bea993cfafea10a21edc9472da05a83b17cae8650eaf655cac6cbb98530fe9f4/raus0/Script_Editor_Reverse/commit/bff48c13979c0cc85a1101aa321d8b6633b36c66",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/c0bf54574adfefa28ceeb56337a9936c8b611a72": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/c0bf54574adfefa28ceeb56337a9936c8b611a72",
+      "title": "微修正(f8 xx 大文字ではなく小文字) · raus0/Script_Editor_Reverse@c0bf545",
+      "thumbnail": "https://opengraph.githubassets.com/9f4c3d0b34f8ca942190994b7c1e34f206e83ae440d8caa3d12e4541f35875ee/raus0/Script_Editor_Reverse/commit/c0bf54574adfefa28ceeb56337a9936c8b611a72",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/cc2813a4ce70dcfba13def7e65c5e7bb86ea6731": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/cc2813a4ce70dcfba13def7e65c5e7bb86ea6731",
+      "title": "機能追加(右クリックメニュー テキストとして保存 etc...) · raus0/Script_Editor_Reverse@cc2813a",
+      "thumbnail": "https://opengraph.githubassets.com/073646b7b0401641e07af844ab822febca9330bdce42671e49cf7ebfc50ba175/raus0/Script_Editor_Reverse/commit/cc2813a4ce70dcfba13def7e65c5e7bb86ea6731",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/ccdecf395715078086a0c6695bad23b20fdbeac8": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/ccdecf395715078086a0c6695bad23b20fdbeac8",
+      "title": "decompileMode · raus0/Script_Editor_Reverse@ccdecf3",
+      "thumbnail": "https://opengraph.githubassets.com/08351cfb2a796c08bc8a389d426085e08dddf3a1a78935ec58caf7a7b5f219f4/raus0/Script_Editor_Reverse/commit/ccdecf395715078086a0c6695bad23b20fdbeac8",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commit/ffeb4a3e2f7ca3609c0cb816881923ed1e5f9ba2": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commit/ffeb4a3e2f7ca3609c0cb816881923ed1e5f9ba2",
+      "title": "テキストスクリプト追加対応(BGM 効果音 待機 etc...) · raus0/Script_Editor_Reverse@ffeb4a3",
+      "thumbnail": "https://opengraph.githubassets.com/50d50318a67893f5523dbc32bf05d14edff7959ca5f7866cd7b17bd394565531/raus0/Script_Editor_Reverse/commit/ffeb4a3e2f7ca3609c0cb816881923ed1e5f9ba2",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.com/raus0/Script_Editor_Reverse/commits/master": {
+      "url": "https://github.com/raus0/Script_Editor_Reverse/commits/master",
+      "title": "Commits · raus0/Script_Editor_Reverse",
+      "thumbnail": "https://opengraph.githubassets.com/7ee2fd3641923126299895dd0469582ba52315753055f0f73124c9466ab1968b/raus0/Script_Editor_Reverse",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://hatarakitakunai-blog.com/aws-lightsail-wordpress-tutorial-01/": {
+      "url": "https://hatarakitakunai-blog.com/aws-lightsail-wordpress-tutorial-01/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://ipsjk.nori2tae.com/205": {
+      "url": "https://ipsjk.nori2tae.com/205",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://kukka.me/vsc-live-server/": {
+      "url": "https://kukka.me/vsc-live-server/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "no title"
+    },
+    "https://manemichi.com/wp-permalink-setting": {
+      "url": "https://manemichi.com/wp-permalink-setting",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://markov.cordx.net/rauszero": {
+      "url": "https://markov.cordx.net/rauszero",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://news.fate-go.jp/2020/newyear2020_pu/": {
+      "url": "https://news.fate-go.jp/2020/newyear2020_pu/",
+      "title": "【追記・更新】【期間限定】「ニューイヤー2020ピックアップ召喚(日替り)」！  |  Fate/Grand Order 公式サイト",
+      "thumbnail": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://note.com/aliz/n/n99144d4556b9": {
+      "url": "https://note.com/aliz/n/n99144d4556b9",
+      "title": "【Nuxt.js】props基礎編：コンポーネントに自由にデータを渡そう｜aLiz",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/16789383/rectangle_large_type_2_a67b71a16521171c2371d86750c40c90.png?fit=bounds&quality=85&width=1280",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/JpnLavender/items/fabcc79b4ab0d52e1f6d": {
+      "url": "https://qiita.com/JpnLavender/items/fabcc79b4ab0d52e1f6d",
+      "title": "知識0から始めるVim講座 - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTA1MjU1JTJGcHJvZmlsZS1pbWFnZXMlMkYxNTE4MTUyODUwP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hYzI3Yzg4ZjgzOTdjNGNmMWY4MTNmYjRmMjA3ZWFlYg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd42d9a12301749ceed8a2f6290733a35?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JTlGJUE1JUU4JUFEJTk4MCVFMyU4MSU4QiVFMyU4MiU4OSVFNSVBNyU4QiVFMyU4MiU4MSVFMyU4MiU4QlZpbSVFOCVBQyU5QiVFNSVCQSVBNyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWVmMTA3MzFlMDM5N2UyYmUxNmEwYTNhMzY2OTg3NGJm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBKcG5MYXZlbmRlciZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTI3N2I0OGRjOGM0M2E5YmE2ZjUzMGVmNTZhMDQzZDZi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=058f2d746165e6729b8598993e7f7a8c",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/binaryneutronstar/items/cca0e7029067ab039902": {
+      "url": "https://qiita.com/binaryneutronstar/items/cca0e7029067ab039902",
+      "title": "macOS Catalina(10.15.3)にSublime Textを入れてターミナルから起動できるようにする - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjAyNDIlMkY2ODBhYTNmZmFkMGU3ZGI4NzNmZTBjOWZkNGRmMGE3MGFhZjM1NWVhJTJGeF9sYXJnZS5wbmclM0YxNTc0NzM3MzM4P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz02MGU5YzA0YjJkZjdkMTY5MjI4NGIwZDYwNGNiMzViOA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3cff933824fe9fb717cf62ca6f01baed?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9bWFjT1MlMjBDYXRhbGluYSUyODEwLjE1LjMlMjklRTMlODElQUJTdWJsaW1lJTIwVGV4dCVFMyU4MiU5MiVFNSU4NSVBNSVFMyU4MiU4QyVFMyU4MSVBNiVFMyU4MiVCRiVFMyU4MyVCQyVFMyU4MyU5RiVFMyU4MyU4QSVFMyU4MyVBQiVFMyU4MSU4QiVFMyU4MiU4OSVFOCVCNSVCNyVFNSU4QiU5NSVFMyU4MSVBNyVFMyU4MSU4RCVFMyU4MiU4QiVFMyU4MiU4OCVFMyU4MSU4NiVFMyU4MSVBQiVFMyU4MSU5OSVFMyU4MiU4QiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTNjMzE2YzViZGM4NDVjYmZiY2FmNjQwNjBiMDYwMzEx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBiaW5hcnluZXV0cm9uc3RhciZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWEwNjBiODNhZWI1OWIxZTA1YmJlMTQ1YWVjOTAwN2E3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=e097c0819e29dec5b6fe3522e83d5021",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/shibukawa/items/19ab5c381bbb2e09d0d9?utm_content=buffer5de00&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer": {
+      "url": "https://qiita.com/shibukawa/items/19ab5c381bbb2e09d0d9?utm_content=buffer5de00&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer",
+      "title": "イマドキのJavaScriptの書き方2018 - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNjEwNSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTQ3MzY4MjU3Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjE3NzYyZDE4ZGJiOTczZDAyMDgzMGFmNjc5NWU2ZWE%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZjOWM1OGEyNzVkYWE5YTU2N2IzNjk3YjRlMzFlNWM1YmQ0MmFlODdmJTJGb3JpZ2luYWwuanBnJTNGMTYyODY5NTM1Nj9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz03NDU2MTNiODAzM2E1ODkwMDNiMjBjMDhiNDY3N2I3MQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dcc70d0e0c2e84b12f7c3f4099db4186c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUE0JUUzJTgzJTlFJUUzJTgzJTg5JUUzJTgyJUFEJUUzJTgxJUFFSmF2YVNjcmlwdCVFMyU4MSVBRSVFNiU5QiVCOCVFMyU4MSU4RCVFNiU5NiVCOTIwMTgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xZjZkZmI3MDM1MTAwZGRhYzJlMzQ2NWFkNjE2NTI5ZA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlidWthd2EmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02ODg2MTI4ZjM4NTUzZWIyMGFmNWUzMTQ1NmZlYzc0OA&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=44OV44Ol44O844OB44Oj44O85qCq5byP5Lya56S-&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=348a76ca4dd8774c5c9bba317863cffc",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/sugar/items/5cdc38784ac1557deba3": {
+      "url": "https://qiita.com/sugar/items/5cdc38784ac1557deba3",
+      "title": "Sublime Text 3のカラースキームの変更と作成 - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZjODQ3YTg1NzJjODBlNzcwMjFkMTQ0ODE0YjU4MGJmZT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZWRmZTYyYzk0YTIwN2QxYzg2ZmQ0ZjMwZTU1ZmNlOTE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5be0e84efe7e4af619e590ef40d3324f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U3VibGltZSUyMFRleHQlMjAzJUUzJTgxJUFFJUUzJTgyJUFCJUUzJTgzJUE5JUUzJTgzJUJDJUUzJTgyJUI5JUUzJTgyJUFEJUUzJTgzJUJDJUUzJTgzJUEwJUUzJTgxJUFFJUU1JUE0JTg5JUU2JTlCJUI0JUUzJTgxJUE4JUU0JUJEJTlDJUU2JTg4JTkwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9M2JlYWFmMDJkYzJkYjNlYjVmZDljNjRhZDgxYmUyZTI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzdWdhciZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTI5Njk2MDc5NmNkMmU2MGRlNzM2MTIxYzM3YWMyMmU0&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6b2729edb6c33d8fbbfc32ace6da0e35",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qiita.com/unsoluble_sugar/items/c8faff2c24b50d841612": {
+      "url": "https://qiita.com/unsoluble_sugar/items/c8faff2c24b50d841612",
+      "title": "Sublime Text 3のインデント設定を変更する - Qiita",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjM4MCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTcxOTM2MjU4OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OGU5NGY0ODgyZGMzYjA0YWE4ODlmN2YxODA1ZGFhNDI%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY5NDg5OWViNWM3NWEwOGFlNTQ4ZjQ1OTJjM2E3NDUwMTRiY2E5MGY5JTJGb3JpZ2luYWwuanBnJTNGMTU5MTc1NTExMz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1jY2M1NDI5NDQwYzQ5YmM3ZWE1ZmNiNjgxOGFiMGY0NA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D04fa613eb4e87af56c28de70988a1e3e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U3VibGltZSUyMFRleHQlMjAzJUUzJTgxJUFFJUUzJTgyJUE0JUUzJTgzJUIzJUUzJTgzJTg3JUUzJTgzJUIzJUUzJTgzJTg4JUU4JUE4JUFEJUU1JUFFJTlBJUUzJTgyJTkyJUU1JUE0JTg5JUU2JTlCJUI0JUUzJTgxJTk5JUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjA0MzhkMzBmOWVhYjUyYzYwZjFhYmY1ZGEwZGU0NDc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB1bnNvbHVibGVfc3VnYXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1iZGQ4NjYzOWFkMWNkYWZkY2I1YjgyMDcyNWY0ZTJhNQ&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=VGVjaCBIdW50ZXI&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=984ac5be2b377eec97a1b00c1e12d26a",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://qrunch.net/@kagemeka/entries/b04Y60ApY6e0yut8": {
+      "url": "https://qrunch.net/@kagemeka/entries/b04Y60ApY6e0yut8",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "no title"
+    },
+    "https://raus0.github.io/": {
+      "url": "https://raus0.github.io/",
+      "title": "£ibra",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://rfs.jp/sb/atom-github/atom03_emmet_howto.html": {
+      "url": "https://rfs.jp/sb/atom-github/atom03_emmet_howto.html",
+      "title": "Emmetの使い方 | Atom講座 [Smart]",
+      "thumbnail": "https://rfs.jp/ogp.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://soma-engineering.com/wordpress/start-wordpress-lightsail-1/2018/10/07/": {
+      "url": "https://soma-engineering.com/wordpress/start-wordpress-lightsail-1/2018/10/07/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://srad.jp/~hylom/journal/382408/": {
+      "url": "https://srad.jp/~hylom/journal/382408/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://stackoverflow.com/questions/24329211/where-does-sublime-store-themes": {
+      "url": "https://stackoverflow.com/questions/24329211/where-does-sublime-store-themes",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    "https://sy-base.com/myrobotics/others/git-push_403error/": {
+      "url": "https://sy-base.com/myrobotics/others/git-push_403error/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 0"
+    },
+    "https://tableplus.com/blog/2018/10/phpmyadmin-vs-mysql-workbench-vs-tableplus.html": {
+      "url": "https://tableplus.com/blog/2018/10/phpmyadmin-vs-mysql-workbench-vs-tableplus.html",
+      "title": "phpMyAdmin vs MySQL Workbench vs TablePlus",
+      "thumbnail": "https://tableplus.com/resources/images/macbook-iphone.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://teratail.com/questions/267756": {
+      "url": "https://teratail.com/questions/267756",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 503"
+    },
+    "https://tomurazeirishi.com/oversea_affiliate_income/": {
+      "url": "https://tomurazeirishi.com/oversea_affiliate_income/",
+      "title": "海外で日本のアフィリエイト収入を得たら税金はどうなる？ | 戸村涼子税理士事務所",
+      "thumbnail": "https://tomurazeirishi.com/wp-content/uploads/2017/03/4994604_m.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://topics.nintendo.co.jp/article/761717e0-815c-4777-af08-7356c9905882?utm_source=twitter&utm_medium=social&utm_content=20200720&utm_campaign=topics": {
+      "url": "https://topics.nintendo.co.jp/article/761717e0-815c-4777-af08-7356c9905882?utm_source=twitter&utm_medium=social&utm_content=20200720&utm_campaign=topics",
+      "title": "ニンテンドーeショップで『桃太郎電鉄 ～昭和 平成 令和も定番！～』（ダウンロード版）の予約がスタート。 | トピックス | Nintendo",
+      "thumbnail": "https://assets.topics.apps-jp.nintendo.com/image/2020/07/15094913980923/820/0000_820_461.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://wp-p.info/tpl_rep.php?cat=js-intermediate&fl=r1": {
+      "url": "https://wp-p.info/tpl_rep.php?cat=js-intermediate&fl=r1",
+      "title": "オブジェクトを使ってみよう | JavaScript中級編(旧2015年版) - ウェブプログラミングプレイス",
+      "thumbnail": "https://wp-p.info/img/favicon.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.afpbb.com/articles/-/3279139": {
+      "url": "https://www.afpbb.com/articles/-/3279139",
+      "title": "【解説】新型コロナの流出源？ 武漢研究所を取り巻く疑惑",
+      "thumbnail": "https://afpbb.ismcdn.jp/mwimgs/0/d/1620wm/img_0da2d161a718057dc46724d760fdffb6265581.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.famitsu.com/news/202008/27204560.html": {
+      "url": "https://www.famitsu.com/news/202008/27204560.html",
+      "title": "『FFCC リマスター』攻略／初めての人も久しぶりにプレイする人にも役立つプレイのコツを解説！ | ゲーム・エンタメ最新情報のファミ通.com",
+      "thumbnail": "https://www.famitsu.com/images/000/204/560/z_5f4485cc9ac59.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.famitsu.com/news/202008/27204699.html": {
+      "url": "https://www.famitsu.com/news/202008/27204699.html",
+      "title": "PS5予約購入の事前登録がアメリカ在住者向けにスタート。PSN ID必須で登録者の中からの招待制に | ゲーム・エンタメ最新情報のファミ通.com",
+      "thumbnail": "https://www.famitsu.com/images/000/204/699/z_5f472009104de.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.google.com/amp/s/www.positronx.io/best-sublime-text-3-themes/amp/": {
+      "url": "https://www.google.com/amp/s/www.positronx.io/best-sublime-text-3-themes/amp/",
+      "title": "Redirect Notice",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.kansou-blog.jp/entry/2017/07/09/221603": {
+      "url": "https://www.kansou-blog.jp/entry/2017/07/09/221603",
+      "title": "ピカチュウピカピピカピカチュウ - kansou",
+      "thumbnail": "https://cdn.image.st-hatena.com/image/scale/a8e966f6f7056e7689afe6ba4965c6b100eb8406/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fikdhkr%2F20170709%2F20170709223524.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.nintendo.co.jp/nintendo_direct/20200109/index.html": {
+      "url": "https://www.nintendo.co.jp/nintendo_direct/20200109/index.html",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 404"
+    },
+    "https://www.pokemon.co.jp/ex/sword_shield_expansion/pokemon/?utm_source=TWITTER2&utm_medium=social": {
+      "url": "https://www.pokemon.co.jp/ex/sword_shield_expansion/pokemon/?utm_source=TWITTER2&utm_medium=social",
+      "title": "ポケモン｜『ポケットモンスター ソード・シールド エキスパンションパス』公式サイト",
+      "thumbnail": "https://www.pokemon.co.jp/ex/sword_shield_expansion/assets/og/fb.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.slideshare.net/mobile/livesense/ss-46078743": {
+      "url": "https://www.slideshare.net/mobile/livesense/ss-46078743",
+      "title": "Client Challenge",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.unrealengine.com/ja/": {
+      "url": "https://www.unrealengine.com/ja/",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    "https://www.vectorstock.com/royalty-free-vector/whale-vector-16271369": {
+      "url": "https://www.vectorstock.com/royalty-free-vector/whale-vector-16271369",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 202"
+    },
+    "https://yahoo.jp/bF3wNq": {
+      "url": "https://yahoo.jp/bF3wNq",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTP 404"
+    }
+  },
+  "youtube_dupes": {}
+}
