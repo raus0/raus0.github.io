@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source": "youtube oembed",
+  "source": "youtube oembed and open graph",
   "youtube": {
     "4igR2ZoEVfw": {
       "id": "4igR2ZoEVfw",
@@ -237,5 +237,218 @@
       "reason": ""
     }
   },
-  "tiktok": {}
+  "tiktok": {},
+  "links": {
+    "https://www.instagram.com/reel/DeMGF08KH20/?fqnt=MWpwanpjZGo4anExcA==": {
+      "url": "https://www.instagram.com/reel/DeMGF08KH20/?fqnt=MWpwanpjZGo4anExcA==",
+      "title": "クラシック音楽｜CLASSICAL MUSIC JP on Instagram: \"🎸✨ ホアキン・ロドリーゴの《アランフエス協奏曲》より、第2楽章。\n\nスペイン・クラシックを代表するこの作品の中でも、特に有名なのがこの美しいアダージョです。\n\n🎼 ギターの旋律は決して複雑ではありません。むしろ、そのシンプルさがこの音楽の魅力。静かな音の中に、どこか懐かしさ",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/838363345_18099872393302131_3613080577244724602_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JVB3buyRktIQ7kNvwEObA2o&_nc_oc=AdqKH764WKv2z4aPvAqSymtPZQYU9e7u9QHJWyL9TsN81i3bDHtjjf7Ax2quzwJoRK4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=nNMljceFzocIjMaCOk-edQ&_nc_ss=7870f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQY2awXzU-cwnzQPeiuIv02kI62C9rPMOHfJjssMbtFNIQ&oe=6B3ACCE6",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://github.io": {
+      "url": "https://github.io",
+      "title": "GitHub Pages",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.famitsu.com/article/202612/95243": {
+      "url": "https://www.famitsu.com/article/202612/95243",
+      "title": "『ゼルダの伝説 トワイライトプリンセス』20周年。ウルフリンクが心に残る。“120％の『ゼルダ』”をキーワードに作られた渾身の一作【今日は何の日？】 | ゲーム・エンタメ最新情報のファミ通.com",
+      "thumbnail": "https://cimg.kgl-systems.io/camion/files/95243/thumbnail_aonx.jpg?x=1280",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://news.yahoo.co.jp/pickup/6604972": {
+      "url": "https://news.yahoo.co.jp/pickup/6604972",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "https://www.furusato-tax.jp/product/detail/22130/5080798?utm_source=google&utm_medium=cpc&utm_campaign=pmax_google_new&utm_content=pmax_google_new_businessman&utm_term=_&placement=&cq_src=google_ads&cq_cmp=21893348811&cq_con=&cq_term=&cq_med=pla&cq_plac=&cq_net=x&cq_plt=&saf_src=google_x&saf_pt=&saf_kw=&saf_dv=&saf_cam=21893348811&saf_grp=&saf_ad=&saf_acc=8010171331&saf_cam_tp=performance_max&gad_source=1&gad_campaignid=21893350725&gbraid=0AAAAA906eWrbUCOQAREr5HJExsjLRKBpn&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlf-1sc3hvtBTMXLrFn9iUGPzs1KDJQ0YaFVTyCZz-XirAizROoATVUaAtjmEALw_wcB": {
+      "url": "https://www.furusato-tax.jp/product/detail/22130/5080798?utm_source=google&utm_medium=cpc&utm_campaign=pmax_google_new&utm_content=pmax_google_new_businessman&utm_term=_&placement=&cq_src=google_ads&cq_cmp=21893348811&cq_con=&cq_term=&cq_med=pla&cq_plac=&cq_net=x&cq_plt=&saf_src=google_x&saf_pt=&saf_kw=&saf_dv=&saf_cam=21893348811&saf_grp=&saf_ad=&saf_acc=8010171331&saf_cam_tp=performance_max&gad_source=1&gad_campaignid=21893350725&gbraid=0AAAAA906eWrbUCOQAREr5HJExsjLRKBpn&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlf-1sc3hvtBTMXLrFn9iUGPzs1KDJQ0YaFVTyCZz-XirAizROoATVUaAtjmEALw_wcB",
+      "title": "KAWAI高級家具調ミニグランドピアノ飛騨 雑貨 楽器  - 静岡県浜松市｜ふるさとチョイス - ふるさと納税サイト",
+      "thumbnail": "https://img.furusato-tax.jp/cdn-cgi/image/width=520,height=323/img/x/product/details/20260827/sd1_334a02f7400061419a171aaa738ca8ef741df314.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://daytolife.ownly.jp/lot/39588": {
+      "url": "https://daytolife.ownly.jp/lot/39588",
+      "title": "フォロー＆リポストで「シュークリーム引換券」がその場で当たる！",
+      "thumbnail": "https://img-upload.ssapp.jp/uploaded/2026/11/event/39588/source/_ogp_51dd9031b48e3409fa9bb6e24f48f9f4.jpeg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9?lang=ja": {
+      "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9?lang=ja",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "https://news.denfaminicogamer.jp/news/261206j": {
+      "url": "https://news.denfaminicogamer.jp/news/261206j",
+      "title": "『UNDERTALE』トビー・フォックス氏が結婚を発表、妻帯者と判明しSNS騒然。「家族全員、幸せで健康です」とコメントし、自身が“普通の成人男性”と明かす。「犬じゃなかったの？」とジョークを交えつつ",
+      "thumbnail": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_13.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://note.com/harp_note1214/n/nce046ac53da4?sub_rt=share_pw": {
+      "url": "https://note.com/harp_note1214/n/nce046ac53da4?sub_rt=share_pw",
+      "title": "”クソ漫画”にもなり切れなかった漫画。『チェンソーマン』｜琴　乃音",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/262885443/rectangle_large_type_2_7539e683ed681d682499394c871be52b.jpeg?fit=bounds&quality=85&width=1280",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.bengo4.com/c_23/n_16876/": {
+      "url": "https://www.bengo4.com/c_23/n_16876/",
+      "title": "障害者を侮辱「殺処分でいいやん」ネット投稿者に96万円賠償命令　前橋地裁「短文でも1回でも違法」 - 弁護士ドットコムニュース",
+      "thumbnail": "https://storage.bengo4.com/news/images/18724.png?1702032708",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://momomonga-audio.booth.pm/items/9305686": {
+      "url": "https://momomonga-audio.booth.pm/items/9305686",
+      "title": "FinalEncore - 物理モデルのピアノ（単体版 / VST3 / AU / Windows / Mac） - もももんが - BOOTH",
+      "thumbnail": "https://booth.pximg.net/c/620x620/23d40587-ff51-4f75-b557-07aad43a4c97/i/9305686/a52d95d9-243d-43ba-82fa-5cc10f58e822_base_resized.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://foxinvictus.github.io/mh-time-attack/": {
+      "url": "https://foxinvictus.github.io/mh-time-attack/",
+      "title": "MH Speedrun Leaderboards – Time Attack Rankings & Weapon Tier Lists",
+      "thumbnail": "https://foxinvictus.github.io/mh-time-attack/icons/UI/link-preview.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://note.com/gypceros_at/n/n22f5b0399b64?sub_rt=share_pb": {
+      "url": "https://note.com/gypceros_at/n/n22f5b0399b64?sub_rt=share_pb",
+      "title": "毒シミュができるまで #1 サーバーで処理をしない理由｜歴戦王ゲリョス反町",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346929482/rectangle_large_type_2_0ce7259fd75f6740a4633583a50b2b57.png?fit=bounds&quality=85&width=1280",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.isc.meiji.ac.jp/~katotoru/acco-concertina04dodereri.html": {
+      "url": "https://www.isc.meiji.ac.jp/~katotoru/acco-concertina04dodereri.html",
+      "title": "コンサーティーナ 入門,For Beginners of the Anglo Concertina,KATO Toru",
+      "thumbnail": "",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://chainsawman.dog/": {
+      "url": "https://chainsawman.dog/",
+      "title": "アニメ『チェンソーマン』公式ポータルサイト",
+      "thumbnail": "https://chainsawman.dog/assets/portal/og/ogp.jpg?251221",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.reddit.com/r/ipadmusic/comments/m97z67/atom_piano_roll_2_vs_xequence_2/?solution=9740173cffea4f539740173cffea4f53&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331a5278a591323c31ded0ffd016ea11abb&jsc_orig_r=&tl=ja": {
+      "url": "https://www.reddit.com/r/ipadmusic/comments/m97z67/atom_piano_roll_2_vs_xequence_2/?solution=9740173cffea4f539740173cffea4f53&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331a5278a591323c31ded0ffd016ea11abb&jsc_orig_r=&tl=ja",
+      "title": "",
+      "thumbnail": "",
+      "status": "unavailable",
+      "reason": "HTTPError: HTTP Error 403: Blocked"
+    },
+    "https://github.com/akemin-dayo/pokemon-gen3-hq-sound-mixer": {
+      "url": "https://github.com/akemin-dayo/pokemon-gen3-hq-sound-mixer",
+      "title": "GitHub - akemin-dayo/pokemon-gen3-hq-sound-mixer: ipatix's high quality sound mixer for the Generation III Pokemon games.",
+      "thumbnail": "https://opengraph.githubassets.com/4ac3e2db0cd1da6ac66e81b4be023923982c96a34714603e4d4aff1c4456b8f6/akemin-dayo/pokemon-gen3-hq-sound-mixer",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://news.livedoor.com/article/detail/33144027/": {
+      "url": "https://news.livedoor.com/article/detail/33144027/",
+      "title": "カプコン、創作は人間主体　AIは効率化に活用 - ライブドアニュース",
+      "thumbnail": "https://image.news.livedoor.com/newsimage/stf/4/a/4accd_1675_51c771de2acc81ede0adb0105d7ff3eb.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.twitch.tv/rtainjapan": {
+      "url": "https://www.twitch.tv/rtainjapan",
+      "title": "RTAinJapan - Live on Twitch",
+      "thumbnail": "https://static-cdn.jtvnw.net/jtv_user_pictures/rtainjapan-profile_image-056f5f8ac3ad9fae-300x300.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10304353660": {
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10304353660",
+      "title": "冷静に考えるとガード性能とガード強化って、スキル分ける意味なくないですか？言葉の意味的にも重複してますしそろそろ統合して... - Yahoo!知恵袋",
+      "thumbnail": "https://s.yimg.jp/images/ks/clap/image/ogp/ogp.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://yakumoin.net": {
+      "url": "https://yakumoin.net",
+      "title": "宿曜占星術 八雲院",
+      "thumbnail": "https://yakumoin.net/images/social/fb_og.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://news.yahoo.co.jp/expert/articles/928974203f14ece80d5c0a1e80c45f9947dc3387": {
+      "url": "https://news.yahoo.co.jp/expert/articles/928974203f14ece80d5c0a1e80c45f9947dc3387",
+      "title": "K-POP界隈で流行した新語「delulu」、ケンブリッジ辞典に登録｜意味や使い方を解説します（西嶋広美） - エキスパート - Yahoo!ニュース",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nishijimahiromi/02334636/title-1773111962639.jpeg?exp=10800",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.jp.square-enix.com/ff_pixelremaster/ff1/?utm_source=x&utm_medium=social&utm_campaign=da…": {
+      "url": "https://www.jp.square-enix.com/ff_pixelremaster/ff1/?utm_source=x&utm_medium=social&utm_campaign=da…",
+      "title": "ファイナルファンタジー | SQUARE ENIX",
+      "thumbnail": "https://www.jp.square-enix.com/ff_pixelremaster/assets/img/ogp_tm/ff1.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.oricon.co.jp/news/2499149/full/?utm_source=Twitter&utm_medium=social&ref_cd=jstw003": {
+      "url": "https://www.oricon.co.jp/news/2499149/full/?utm_source=Twitter&utm_medium=social&ref_cd=jstw003",
+      "title": "久石譲、新レーベル「MUSIC FUTURE」発足　日本のクラシック音楽界に一石「過去のものだけやっていたら、それは古典芸能」「作曲なめるなよ」",
+      "thumbnail": "https://contents.oricon.co.jp/upimg/news/2500000/2499149/20261214_145739_p_o_23419719.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://hinekurebou.crap.jp/?p=42824": {
+      "url": "https://hinekurebou.crap.jp/?p=42824",
+      "title": "「ふわふわトリぬいぐるみ」発売中！",
+      "thumbnail": "https://hinekurebou.crap.jp/wp/wp-content/uploads/2023/04/imgrc0097584967.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://news.denfaminicogamer.jp/news/261202l": {
+      "url": "https://news.denfaminicogamer.jp/news/261202l",
+      "title": "しまむら、新ロゴを制定。「ファッションセンター」表記が外れる",
+      "thumbnail": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-7.png",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.sankei.com/article/20261202-YU2P6CJ3UFMW7KBC3Z5YMRWOG4/": {
+      "url": "https://www.sankei.com/article/20261202-YU2P6CJ3UFMW7KBC3Z5YMRWOG4/",
+      "title": "公明・岡本代表「ホームドアがあったら…」　JR馬喰町駅の事件受け早期設置の必要性示す",
+      "thumbnail": "https://www.sankei.com/resizer/v2/4AFYOTXBI5CLVKK4C6E6MBMECY.JPG?auth=1a12feadca86254fe557bd70bb939eb43826c9e96650b4aea44521cf06f6e1ed&quality=50&smart=true&width=1200&height=675",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://www.capcom-games.com/product/ja-jp/dmc-devilmaycry/": {
+      "url": "https://www.capcom-games.com/product/ja-jp/dmc-devilmaycry/",
+      "title": "DmC Devil May Cry | CAPCOM",
+      "thumbnail": "https://www.capcom-games.com/product/wp-content/uploads/sites/3/2021/06/product_dmc_thumb.jpg",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://note.com/ukos2031649/n/ne05064be5fa8": {
+      "url": "https://note.com/ukos2031649/n/ne05064be5fa8",
+      "title": "vol.79 モンハン人気noteから見る「読まれる記事の解説」_へぼガンサーのヴェルニア氏のnote添削｜いすず",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357627271/rectangle_large_type_2_bfce44ad765c27183ac90f4a23fe6795.png?fit=bounds&quality=85&width=1280",
+      "status": "ok",
+      "reason": ""
+    },
+    "https://gamestalk.net/ff-nobuo-uematsu-orchestra-discomfort/": {
+      "url": "https://gamestalk.net/ff-nobuo-uematsu-orchestra-discomfort/",
+      "title": "『FF』作曲家・植松伸夫氏、自作曲のオーケストラ演奏に今も居心地の悪さ。「FFはまぐれで売れたと思っている」と明かす胸の内",
+      "thumbnail": "https://gamestalk.net/wp-content/uploads/2026/12/Nobuo-Uematsu_261218.webp",
+      "status": "ok",
+      "reason": ""
+    }
+  },
+  "youtube_dupes": {}
 }
