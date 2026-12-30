@@ -80,6 +80,16 @@
   border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
   border-radius: 16px;
 }
+.twilog-post[data-reply] {
+  margin-left: 1rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid color-mix(in srgb, currentColor 32%, transparent);
+}
+.twilog-reply-to {
+  margin: 0 0 0.15rem;
+  color: color-mix(in srgb, currentColor 55%, transparent);
+  font-size: 13px;
+}
 .twilog-timeline a.anchor {
   display: none;
 }
