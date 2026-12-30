@@ -151,12 +151,34 @@ module TwilogCards
   end
 
   def index_text(markdown)
-    markdown.to_s.gsub("\r\n", "\n").split("\n").map do |line|
+    timeline_source(markdown).map do |line|
       text = line.strip.sub(/\A#+\s*/, "").sub(/\A>\s?/, "")
       text = text.sub(IMAGE_RE, "")
       text = text.gsub(MD_LINK_RE) { "#{Regexp.last_match(1)} #{Regexp.last_match(2)}" }
       text.strip
     end.reject(&:empty?).join(" ")
+  end
+
+  def excerpt_text(markdown, title)
+    count = source_counts(markdown)[:posts]
+    "#{month_label(markdown, title)}分のTwilogアーカイブ（#{count}件）"
+  end
+
+  def month_label(markdown, title)
+    label = title.to_s.strip
+    return label if label.match?(/\A\d{4}年\d{1,2}月\z/)
+
+    if (match = markdown.to_s.match(/#### (\d{4})年(\d{2})月/))
+      return format("%s年%d月", match[1], match[2].to_i)
+    end
+
+    "Twilog"
+  end
+
+  def timeline_source(markdown)
+    lines = markdown.to_s.gsub("\r\n", "\n").split("\n")
+    start = lines.index { |line| DATE_RE.match?(line.strip) }
+    start ? lines[start..] : []
   end
 
   def render_preamble(lines)
@@ -1025,9 +1047,20 @@ module TwilogCards
   end
 end
 
+Jekyll::Hooks.register :site, :pre_render do |site|
+  site.posts.docs.each do |post|
+    next unless post.data["slug"].to_s.match?(/\Atwilog\d{4}\z/)
+
+    raw = post.content.to_s
+    excerpt = TwilogCards.excerpt_text(raw, post.data["title"])
+    post.data["twilog_excerpt"] = excerpt
+    post.data["excerpt"] = excerpt
+    post.data["twilog_index_text"] = TwilogCards.index_text(raw)
+  end
+end
+
 Jekyll::Hooks.register :posts, :pre_render do |post|
-  config = post.site.config["twilog_cards"] || {}
-  next unless TwilogCards.enabled_post?(post, config)
+  next unless post.data["slug"].to_s.match?(/\Atwilog\d{4}\z/)
 
   post.data["twilog_raw"] = post.content.dup
 end
@@ -1036,7 +1069,13 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   raw = post.data["twilog_raw"]
   next if raw.nil? || raw.empty?
 
+  excerpt = TwilogCards.excerpt_text(raw, post.data["title"])
+  post.data["twilog_excerpt"] = excerpt
+  post.data["excerpt"] = excerpt
+  post.data["twilog_index_text"] = TwilogCards.index_text(raw)
+
   config = post.site.config["twilog_cards"] || {}
+  next unless TwilogCards.enabled_post?(post, config)
   account = config["account"] || {}
   base = post.site.config["baseurl"].to_s
   css = "#{base}/assets/css/twilog-cards.css"
@@ -1083,7 +1122,6 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     next
   end
   post.content = html
-  post.data["twilog_index_text"] = TwilogCards.index_text(raw)
   source = counts[:source]
   actual = counts[:html]
   Jekyll.logger.info "Twilog cards:", "#{slug} source posts=#{source[:posts]} images=#{source[:images]} links=#{source[:links]} quotes=#{source[:quotes]} retweets=#{source[:retweets]} html posts=#{actual[:posts]} images=#{actual[:images]} links=#{actual[:links]} quotes=#{actual[:quotes]} retweets=#{actual[:retweets]} added_quotes=#{stats[:added_quotes]} added_images=#{stats[:added_images]} hidden_links=#{stats[:hidden_links]}"
@@ -1100,16 +1138,18 @@ module TwilogCards
 
   def enabled_post?(post, config)
     slug = post.data["slug"].to_s
-    only = config["only"]
-    return true if only.is_a?(Array) && targeted?(post, only)
-
     match = slug.match(/\Atwilog(\d{2})(\d{2})\z/)
-    return false unless match
+    if match
+      scope = post.site.data.dig("twilog_years", "20#{match[1]}", "scope")
+      if scope.is_a?(Hash)
+        return false if scope["enabled"] == false
+        return false if Array(scope["skip"]).map(&:to_s).include?(slug)
+      end
+      return true
+    end
 
-    scope = post.site.data.dig("twilog_years", "20#{match[1]}", "scope")
-    return false unless scope.is_a?(Hash) && scope["enabled"]
-
-    !Array(scope["skip"]).map(&:to_s).include?(slug)
+    only = config["only"]
+    only.is_a?(Array) && targeted?(post, only)
   end
 
   def merged_catalogs(site)
