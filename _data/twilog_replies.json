@@ -1,0 +1,6716 @@
+{
+  "version": 1,
+  "source": "fxtwitter replying_to_status",
+  "posts": {
+    "2127481682358128745": {
+      "time": "2026-12-01T04:15:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127535536038637612": {
+      "time": "2026-12-01T07:49:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127536060670599172": {
+      "time": "2026-12-01T07:51:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127536484697989486": {
+      "time": "2026-12-01T07:53:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127537257775235578": {
+      "time": "2026-12-01T07:56:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127650340623589404": {
+      "time": "2026-12-01T15:25:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127650430641733940": {
+      "time": "2026-12-01T15:26:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127651449979162668": {
+      "time": "2026-12-01T15:30:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127652597595353117": {
+      "time": "2026-12-01T15:34:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127653082570068426": {
+      "time": "2026-12-01T15:36:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127655059563663455": {
+      "time": "2026-12-01T15:44:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127656758923735061": {
+      "time": "2026-12-01T15:51:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127842449607553407": {
+      "time": "2026-12-02T04:09:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2127843347733844303": {
+      "time": "2026-12-02T04:12:42",
+      "author": "kantasama37564",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128064207874818169": {
+      "time": "2026-12-02T18:50:19",
+      "author": "famitsu",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128064326066225357": {
+      "time": "2026-12-02T18:50:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128065738829418659": {
+      "time": "2026-12-02T18:56:24",
+      "author": "purinxxHBG",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128068094623105472": {
+      "time": "2026-12-02T19:05:46",
+      "author": "Yingorama",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128068754940825859": {
+      "time": "2026-12-02T19:08:23",
+      "author": "nico_nico_info",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128073908452774258": {
+      "time": "2026-12-02T19:28:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128074102661673277": {
+      "time": "2026-12-02T19:29:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128074411937046988": {
+      "time": "2026-12-02T19:30:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128075768265933239": {
+      "time": "2026-12-02T19:36:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128082904110760136": {
+      "time": "2026-12-02T20:04:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128084821050351776": {
+      "time": "2026-12-02T20:12:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128085529313096121": {
+      "time": "2026-12-02T20:15:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128203974050529697": {
+      "time": "2026-12-03T04:05:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128204490579042540": {
+      "time": "2026-12-03T04:07:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128237450980204851": {
+      "time": "2026-12-03T06:18:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128371377506025744": {
+      "time": "2026-12-03T15:10:54",
+      "author": "hirox246",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128371437526454519": {
+      "time": "2026-12-03T15:11:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128372476329816436": {
+      "time": "2026-12-03T15:15:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128386898041389382": {
+      "time": "2026-12-03T16:12:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128387109472158054": {
+      "time": "2026-12-03T16:13:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128388699473981502": {
+      "time": "2026-12-03T16:19:44",
+      "author": "beard_papa",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128745076428005768": {
+      "time": "2026-12-04T15:55:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128781685122842775": {
+      "time": "2026-12-04T18:21:19",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128782185880821988": {
+      "time": "2026-12-04T18:23:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128783105783902651": {
+      "time": "2026-12-04T18:26:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128783708778008957": {
+      "time": "2026-12-04T18:29:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128784011694899583": {
+      "time": "2026-12-04T18:30:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128784262250057778": {
+      "time": "2026-12-04T18:31:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128785616519540851": {
+      "time": "2026-12-04T18:36:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128786969899708838": {
+      "time": "2026-12-04T18:42:19",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128791543930913175": {
+      "time": "2026-12-04T19:00:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128791857165664746": {
+      "time": "2026-12-04T19:01:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128798008791949722": {
+      "time": "2026-12-04T19:26:11",
+      "author": "bad_texter",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128798225784344989": {
+      "time": "2026-12-04T19:27:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128800202064798107": {
+      "time": "2026-12-04T19:34:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128800564251336928": {
+      "time": "2026-12-04T19:36:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128802890873753709": {
+      "time": "2026-12-04T19:45:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128804723763650916": {
+      "time": "2026-12-04T19:52:52",
+      "author": "tesuta001",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "tesuta001",
+      "reply_to_status": "1476209383285886981",
+      "reply_to_date": ""
+    },
+    "2128804765144608907": {
+      "time": "2026-12-04T19:53:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128804851161424054": {
+      "time": "2026-12-04T19:53:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128805208222466460": {
+      "time": "2026-12-04T19:54:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128807685202305081": {
+      "time": "2026-12-04T20:04:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128808284014694509": {
+      "time": "2026-12-04T20:07:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2128807685202305081",
+      "reply_to_date": ""
+    },
+    "2128808528395812972": {
+      "time": "2026-12-04T20:07:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128809150213947500": {
+      "time": "2026-12-04T20:10:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128809441822990453": {
+      "time": "2026-12-04T20:11:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2128809150213947500",
+      "reply_to_date": ""
+    },
+    "2128810076916072944": {
+      "time": "2026-12-04T20:14:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128810369162568161": {
+      "time": "2026-12-04T20:15:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128810859334090918": {
+      "time": "2026-12-04T20:17:14",
+      "author": "LZ77_3z8",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128811038233731511": {
+      "time": "2026-12-04T20:17:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128811758093766745": {
+      "time": "2026-12-04T20:20:49",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128814610195308854": {
+      "time": "2026-12-04T20:32:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128830807704039636": {
+      "time": "2026-12-04T21:36:30",
+      "author": "Katorisenkou_ks",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128830889048297777": {
+      "time": "2026-12-04T21:36:50",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128832022047269302": {
+      "time": "2026-12-04T21:41:20",
+      "author": "zhukova_nasty",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128833735080698098": {
+      "time": "2026-12-04T21:48:08",
+      "author": "PkmnPost",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128857158133637536": {
+      "time": "2026-12-04T23:21:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2128814610195308854",
+      "reply_to_date": ""
+    },
+    "2128862227872846011": {
+      "time": "2026-12-04T23:41:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128862724679672201": {
+      "time": "2026-12-04T23:43:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128863059481690588": {
+      "time": "2026-12-04T23:44:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2128862724679672201",
+      "reply_to_date": ""
+    },
+    "2128869145206997141": {
+      "time": "2026-12-05T00:08:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128869849028018318": {
+      "time": "2026-12-05T00:11:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128872275088953492": {
+      "time": "2026-12-05T00:21:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2128869849028018318",
+      "reply_to_date": ""
+    },
+    "2128984347156107366": {
+      "time": "2026-12-05T07:46:37",
+      "author": "MITOKOMON_TV",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128987111642775622": {
+      "time": "2026-12-05T07:57:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128987736241852608": {
+      "time": "2026-12-05T08:00:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128988912664408257": {
+      "time": "2026-12-05T08:04:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128991985243680895": {
+      "time": "2026-12-05T08:16:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128992483891888256": {
+      "time": "2026-12-05T08:18:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2128992855368888734": {
+      "time": "2026-12-05T08:20:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129044117116293445": {
+      "time": "2026-12-05T11:44:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129044281512055037": {
+      "time": "2026-12-05T11:44:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129044889409380412": {
+      "time": "2026-12-05T11:47:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129045268599562633": {
+      "time": "2026-12-05T11:48:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129045878917017762": {
+      "time": "2026-12-05T11:51:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129048691894001922": {
+      "time": "2026-12-05T12:02:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129049283467088241": {
+      "time": "2026-12-05T12:04:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129050622909669380": {
+      "time": "2026-12-05T12:09:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129050679817941076": {
+      "time": "2026-12-05T12:10:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129051321512919226": {
+      "time": "2026-12-05T12:12:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129058251149017214": {
+      "time": "2026-12-05T12:40:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129058795792077116": {
+      "time": "2026-12-05T12:42:27",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129058896555995256": {
+      "time": "2026-12-05T12:42:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129106108937851241": {
+      "time": "2026-12-05T15:50:27",
+      "author": "marina_nog__",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129110112778535205": {
+      "time": "2026-12-05T16:06:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129121801481716132": {
+      "time": "2026-12-05T16:52:49",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2129050679817941076",
+      "reply_to_date": ""
+    },
+    "2129122393453121799": {
+      "time": "2026-12-05T16:55:10",
+      "author": "moukerusub",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129122411245388141": {
+      "time": "2026-12-05T16:55:14",
+      "author": "moukerusub",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "moukerusub",
+      "reply_to_status": "2128820465275904425",
+      "reply_to_date": ""
+    },
+    "2129132748699054152": {
+      "time": "2026-12-05T17:36:19",
+      "author": "myshop_buddy",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129145034616529022": {
+      "time": "2026-12-05T18:25:08",
+      "author": "nozi0628",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129182109088825656": {
+      "time": "2026-12-05T20:52:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129183522640535766": {
+      "time": "2026-12-05T20:58:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129398643744723132": {
+      "time": "2026-12-06T11:12:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129399042258182309": {
+      "time": "2026-12-06T11:14:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129420497322725380": {
+      "time": "2026-12-06T12:39:43",
+      "author": "cocoaratte",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129459312192074016": {
+      "time": "2026-12-06T15:13:58",
+      "author": "soundofrei",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129461358668452272": {
+      "time": "2026-12-06T15:22:06",
+      "author": "AmezingNature77",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129463672393384255": {
+      "time": "2026-12-06T15:31:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129464087721738709": {
+      "time": "2026-12-06T15:32:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129464216063262754": {
+      "time": "2026-12-06T15:33:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129466158281802058": {
+      "time": "2026-12-06T15:41:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129466634641535426": {
+      "time": "2026-12-06T15:43:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129468782280323428": {
+      "time": "2026-12-06T15:51:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129468865356972258": {
+      "time": "2026-12-06T15:51:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129469277774442921": {
+      "time": "2026-12-06T15:53:34",
+      "author": "Sora_Sakurai",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129469338013057167": {
+      "time": "2026-12-06T15:53:48",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129469495958028539": {
+      "time": "2026-12-06T15:54:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129469936183693699": {
+      "time": "2026-12-06T15:56:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129469990177038747": {
+      "time": "2026-12-06T15:56:23",
+      "author": "Kaxx70",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129470031809687561": {
+      "time": "2026-12-06T15:56:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129470201699909785": {
+      "time": "2026-12-06T15:57:14",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129470651727798555": {
+      "time": "2026-12-06T15:59:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129470948323766638": {
+      "time": "2026-12-06T16:00:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129473200820203794": {
+      "time": "2026-12-06T16:09:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129474768470765941": {
+      "time": "2026-12-06T16:15:23",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129475038906900499": {
+      "time": "2026-12-06T16:16:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129475782594678832": {
+      "time": "2026-12-06T16:19:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129483333512147355": {
+      "time": "2026-12-06T16:49:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129483534025039923": {
+      "time": "2026-12-06T16:50:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2129483333512147355",
+      "reply_to_date": ""
+    },
+    "2129483743685706149": {
+      "time": "2026-12-06T16:51:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129483994979021125": {
+      "time": "2026-12-06T16:52:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129484125677740085": {
+      "time": "2026-12-06T16:52:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129484327083995630": {
+      "time": "2026-12-06T16:53:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129485411563270197": {
+      "time": "2026-12-06T16:57:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129485883435090325": {
+      "time": "2026-12-06T16:59:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129486363552829701": {
+      "time": "2026-12-06T17:01:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129486763374833932": {
+      "time": "2026-12-06T17:03:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129487093525266438": {
+      "time": "2026-12-06T17:04:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129488579680493943": {
+      "time": "2026-12-06T17:10:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129488651897946342": {
+      "time": "2026-12-06T17:10:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129488807150166022": {
+      "time": "2026-12-06T17:11:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "HOHJOHEMYU",
+      "reply_to_status": "2129488652778758588",
+      "reply_to_date": "2026年12月6日"
+    },
+    "2129489319668953293": {
+      "time": "2026-12-06T17:13:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129490407709159512": {
+      "time": "2026-12-06T17:17:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129492046583095521": {
+      "time": "2026-12-06T17:24:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129492206474121519": {
+      "time": "2026-12-06T17:24:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129505562278945170": {
+      "time": "2026-12-06T18:17:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129510051379646855": {
+      "time": "2026-12-06T18:35:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2129505562278945170",
+      "reply_to_date": ""
+    },
+    "2129511392772554826": {
+      "time": "2026-12-06T18:40:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129511803977941282": {
+      "time": "2026-12-06T18:42:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129536564749582558": {
+      "time": "2026-12-06T20:20:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129536867045679311": {
+      "time": "2026-12-06T20:22:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129538366115078466": {
+      "time": "2026-12-06T20:28:06",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129542607214878829": {
+      "time": "2026-12-06T20:44:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129542776895528989": {
+      "time": "2026-12-06T20:45:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129543994384564386": {
+      "time": "2026-12-06T20:50:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129544097392411046": {
+      "time": "2026-12-06T20:50:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129544435201609788": {
+      "time": "2026-12-06T20:52:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129544580131639452": {
+      "time": "2026-12-06T20:52:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129545401179271534": {
+      "time": "2026-12-06T20:56:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129546985359458340": {
+      "time": "2026-12-06T21:02:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129547479570100292": {
+      "time": "2026-12-06T21:04:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129550580549030070": {
+      "time": "2026-12-06T21:16:38",
+      "author": "sthmk123",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129550634504651076": {
+      "time": "2026-12-06T21:16:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129551621302739379": {
+      "time": "2026-12-06T21:20:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129551710674911575": {
+      "time": "2026-12-06T21:21:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129552184807444983": {
+      "time": "2026-12-06T21:23:00",
+      "author": "children_s_o",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129552247214539000": {
+      "time": "2026-12-06T21:23:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129552323919990808": {
+      "time": "2026-12-06T21:23:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129555965540528395": {
+      "time": "2026-12-06T21:38:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129558464624197757": {
+      "time": "2026-12-06T21:47:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129559244659892241": {
+      "time": "2026-12-06T21:51:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129561710583492869": {
+      "time": "2026-12-06T22:00:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129562358569984337": {
+      "time": "2026-12-06T22:03:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129565376170361107": {
+      "time": "2026-12-06T22:15:25",
+      "author": "purinxxHBG",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129565420730593425": {
+      "time": "2026-12-06T22:15:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129602487284023366": {
+      "time": "2026-12-07T00:42:53",
+      "author": "raus9",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129713197905322056": {
+      "time": "2026-12-07T08:02:49",
+      "author": "tokoya",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129713495084269686": {
+      "time": "2026-12-07T08:04:00",
+      "author": "raus9",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129759502065143939": {
+      "time": "2026-12-07T11:06:48",
+      "author": "v1dfo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129759511057682685": {
+      "time": "2026-12-07T11:06:51",
+      "author": "v1dfo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129759549020324351": {
+      "time": "2026-12-07T11:07:00",
+      "author": "v1dfo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129764569698672976": {
+      "time": "2026-12-07T11:26:57",
+      "author": "v1dfo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129781368695795982": {
+      "time": "2026-12-07T12:33:42",
+      "author": "megatachichu",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129781561075917105": {
+      "time": "2026-12-07T12:34:28",
+      "author": "aira_cyk",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129781614398021738": {
+      "time": "2026-12-07T12:34:40",
+      "author": "gopokenohito",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129797219452965067": {
+      "time": "2026-12-07T13:36:41",
+      "author": "denfaminicogame",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129831623847989585": {
+      "time": "2026-12-07T15:53:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129832104980779323": {
+      "time": "2026-12-07T15:55:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129832384539553811": {
+      "time": "2026-12-07T15:56:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129844764074037369": {
+      "time": "2026-12-07T16:45:37",
+      "author": "mgmwnn",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129844800098853067": {
+      "time": "2026-12-07T16:45:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2129901230348759144": {
+      "time": "2026-12-07T20:29:59",
+      "author": "tibesunasabu",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130073976122851391": {
+      "time": "2026-12-08T07:56:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130074157090279473": {
+      "time": "2026-12-08T07:57:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130076161074135114": {
+      "time": "2026-12-08T08:05:06",
+      "author": "omedetonyanko",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130076246885474331": {
+      "time": "2026-12-08T08:05:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130076418843550100": {
+      "time": "2026-12-08T08:06:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130078909656129631": {
+      "time": "2026-12-08T08:16:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130079881358917772": {
+      "time": "2026-12-08T08:19:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130302879684829234": {
+      "time": "2026-12-08T23:06:00",
+      "author": "BaseMdg",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130302950497239101": {
+      "time": "2026-12-08T23:06:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130303531039256683": {
+      "time": "2026-12-08T23:08:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130303741786284326": {
+      "time": "2026-12-08T23:09:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130304259245928842": {
+      "time": "2026-12-08T23:11:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130305136274887137": {
+      "time": "2026-12-08T23:14:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130308007892537626": {
+      "time": "2026-12-08T23:26:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130312449597505805": {
+      "time": "2026-12-08T23:44:01",
+      "author": "m0370",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130312839164494226": {
+      "time": "2026-12-08T23:45:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130314296492191835": {
+      "time": "2026-12-08T23:51:22",
+      "author": "TsukasaTawada",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130314609148211370": {
+      "time": "2026-12-08T23:52:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130314885523464442": {
+      "time": "2026-12-08T23:53:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130315855988998599": {
+      "time": "2026-12-08T23:57:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130317916382147053": {
+      "time": "2026-12-09T00:05:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130318927721087310": {
+      "time": "2026-12-09T00:09:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130319106935255225": {
+      "time": "2026-12-09T00:10:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130321240930009411": {
+      "time": "2026-12-09T00:18:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130321528948732395": {
+      "time": "2026-12-09T00:20:06",
+      "author": "key_hero",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130321900106887199": {
+      "time": "2026-12-09T00:21:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130322188893077690": {
+      "time": "2026-12-09T00:22:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130322497191199030": {
+      "time": "2026-12-09T00:23:57",
+      "author": "BAEL_001",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130322644579098795": {
+      "time": "2026-12-09T00:24:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130323010204901468": {
+      "time": "2026-12-09T00:25:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130325615723286898": {
+      "time": "2026-12-09T00:36:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130325748481466778": {
+      "time": "2026-12-09T00:36:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130328937725325460": {
+      "time": "2026-12-09T00:49:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130331585690173447": {
+      "time": "2026-12-09T01:00:04",
+      "author": "kirisanpo_ch",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130331918847955337": {
+      "time": "2026-12-09T01:01:23",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130339027278877031": {
+      "time": "2026-12-09T01:29:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130341870425518493": {
+      "time": "2026-12-09T01:40:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130588011608134124": {
+      "time": "2026-12-09T17:59:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130589303202062583": {
+      "time": "2026-12-09T18:04:08",
+      "author": "mymemeboxx",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130595285500117478": {
+      "time": "2026-12-09T18:27:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130595319008338405": {
+      "time": "2026-12-09T18:28:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130595379075047834": {
+      "time": "2026-12-09T18:28:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130596072422830408": {
+      "time": "2026-12-09T18:31:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130597862891560984": {
+      "time": "2026-12-09T18:38:09",
+      "author": "quiet_klaxon",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130606156909531420": {
+      "time": "2026-12-09T19:11:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130607401653178697": {
+      "time": "2026-12-09T19:16:03",
+      "author": "gypceros_at",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130607812430700560": {
+      "time": "2026-12-09T19:17:41",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130608527563706499": {
+      "time": "2026-12-09T19:20:32",
+      "author": "k_kobalt",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130608549365780759": {
+      "time": "2026-12-09T19:20:37",
+      "author": "k_kobalt",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "k_kobalt",
+      "reply_to_status": "2130347806305239469",
+      "reply_to_date": ""
+    },
+    "2130608623130919097": {
+      "time": "2026-12-09T19:20:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130608994360402156": {
+      "time": "2026-12-09T19:22:23",
+      "author": "EinsHander",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130609052430610925": {
+      "time": "2026-12-09T19:22:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130612605727527148": {
+      "time": "2026-12-09T19:36:44",
+      "author": "Ginmi_Ai",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130612670806331471": {
+      "time": "2026-12-09T19:37:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130640014560444733": {
+      "time": "2026-12-09T21:25:39",
+      "author": "kozokubo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130642688798318758": {
+      "time": "2026-12-09T21:36:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130642940087476672": {
+      "time": "2026-12-09T21:37:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130644255190429984": {
+      "time": "2026-12-09T21:42:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130646842736365821": {
+      "time": "2026-12-09T21:52:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130648661172564177": {
+      "time": "2026-12-09T22:00:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130648995467010282": {
+      "time": "2026-12-09T22:01:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130649434853921066": {
+      "time": "2026-12-09T22:03:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130650185370062863": {
+      "time": "2026-12-09T22:06:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130650789400264953": {
+      "time": "2026-12-09T22:08:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130651820028739959": {
+      "time": "2026-12-09T22:12:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130777179328049538": {
+      "time": "2026-12-10T06:30:42",
+      "author": "anish2good",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130979770930446688": {
+      "time": "2026-12-10T19:55:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130979970579366327": {
+      "time": "2026-12-10T19:56:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130980574882115700": {
+      "time": "2026-12-10T19:58:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130988434827379043": {
+      "time": "2026-12-10T20:30:09",
+      "author": "neo_kadas_t",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2130988538330227049": {
+      "time": "2026-12-10T20:30:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131089326880776328": {
+      "time": "2026-12-11T03:11:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131089629927665938": {
+      "time": "2026-12-11T03:12:16",
+      "author": "pourlesjolies",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131089733736628418": {
+      "time": "2026-12-11T03:12:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131089918416023617": {
+      "time": "2026-12-11T03:13:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131090460487921773": {
+      "time": "2026-12-11T03:15:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131092977846288528": {
+      "time": "2026-12-11T03:25:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131094550114709897": {
+      "time": "2026-12-11T03:31:49",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131095295417340167": {
+      "time": "2026-12-11T03:34:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131096630866972962": {
+      "time": "2026-12-11T03:40:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131099386533048460": {
+      "time": "2026-12-11T03:51:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131100608698687655": {
+      "time": "2026-12-11T03:55:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131101943397507168": {
+      "time": "2026-12-11T04:01:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131103507919118688": {
+      "time": "2026-12-11T04:07:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131104509896372353": {
+      "time": "2026-12-11T04:11:23",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131107507032785099": {
+      "time": "2026-12-11T04:23:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131107700562153736": {
+      "time": "2026-12-11T04:24:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131111323706814971": {
+      "time": "2026-12-11T04:38:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2130648995467010282",
+      "reply_to_date": ""
+    },
+    "2131114331320590450": {
+      "time": "2026-12-11T04:50:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131159571511304280": {
+      "time": "2026-12-11T07:50:11",
+      "author": "neguse",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131162961318445273": {
+      "time": "2026-12-11T08:03:39",
+      "author": "takumint325",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131317560058810846": {
+      "time": "2026-12-11T18:17:58",
+      "author": "MH_Wilds",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131317815756161097": {
+      "time": "2026-12-11T18:18:59",
+      "author": "mushibo916",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131318457417498723": {
+      "time": "2026-12-11T18:21:32",
+      "author": "nagi_mhhb",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131318868048306637": {
+      "time": "2026-12-11T18:23:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131319164350714283": {
+      "time": "2026-12-11T18:24:21",
+      "author": "tarotaro0_game",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131319293661102467": {
+      "time": "2026-12-11T18:24:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131319844733915257": {
+      "time": "2026-12-11T18:27:03",
+      "author": "purinxxHBG",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131319896919413112": {
+      "time": "2026-12-11T18:27:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131320157050195971": {
+      "time": "2026-12-11T18:28:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131320695405879613": {
+      "time": "2026-12-11T18:30:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131339742939881596": {
+      "time": "2026-12-11T19:46:07",
+      "author": "QuirklessStoner",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131393083359232490": {
+      "time": "2026-12-11T23:18:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131398219833962797": {
+      "time": "2026-12-11T23:38:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131402155101917601": {
+      "time": "2026-12-11T23:54:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131468112377831531": {
+      "time": "2026-12-12T04:16:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131554499190026703": {
+      "time": "2026-12-12T09:59:29",
+      "author": "INNOCENT_BRAVE",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131554542299107478": {
+      "time": "2026-12-12T09:59:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131554617024778522": {
+      "time": "2026-12-12T09:59:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131591668239626318": {
+      "time": "2026-12-12T12:27:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131697136647733470": {
+      "time": "2026-12-12T19:26:17",
+      "author": "nn930310",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131730427396477327": {
+      "time": "2026-12-12T21:38:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131731283613274447": {
+      "time": "2026-12-12T21:41:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131734493715440108": {
+      "time": "2026-12-12T21:54:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131734682534654370": {
+      "time": "2026-12-12T21:55:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131735699724652692": {
+      "time": "2026-12-12T21:59:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131735821892178230": {
+      "time": "2026-12-12T22:00:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131735940356022272": {
+      "time": "2026-12-12T22:00:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131736072422060474": {
+      "time": "2026-12-12T22:01:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131737237293535399": {
+      "time": "2026-12-12T22:05:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131741352811696404": {
+      "time": "2026-12-12T22:21:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131742585752604760": {
+      "time": "2026-12-12T22:26:52",
+      "author": "mtdjazzpiano",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131742668803969180": {
+      "time": "2026-12-12T22:27:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131742891240525881": {
+      "time": "2026-12-12T22:28:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131743807242904059": {
+      "time": "2026-12-12T22:31:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131743921139245235": {
+      "time": "2026-12-12T22:32:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131745535891750966": {
+      "time": "2026-12-12T22:38:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131745674551337246": {
+      "time": "2026-12-12T22:39:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131754971272261714": {
+      "time": "2026-12-12T23:16:05",
+      "author": "kurage1917",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131755031431139363": {
+      "time": "2026-12-12T23:16:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131793111928172859": {
+      "time": "2026-12-13T01:47:39",
+      "author": "omarfx_com",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131909218227847316": {
+      "time": "2026-12-13T09:29:01",
+      "author": "HiroakiGoto1",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131910950269997320": {
+      "time": "2026-12-13T09:35:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131952854651015418": {
+      "time": "2026-12-13T12:22:24",
+      "author": "aiueo336965",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2131952876067164319": {
+      "time": "2026-12-13T12:22:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132016035738030345": {
+      "time": "2026-12-13T16:33:28",
+      "author": "tarotaro0_game",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132017144221307224": {
+      "time": "2026-12-13T16:37:52",
+      "author": "ShiroKuro_Hairo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132017260273467409": {
+      "time": "2026-12-13T16:38:20",
+      "author": "Kei_HornSupport",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132020852262920693": {
+      "time": "2026-12-13T16:52:36",
+      "author": "fox_invictus",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132023658558419372": {
+      "time": "2026-12-13T17:03:45",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132023681807499763": {
+      "time": "2026-12-13T17:03:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132026835987042598": {
+      "time": "2026-12-13T17:16:23",
+      "author": "UFvzm0zmcN31521",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132026886784200785": {
+      "time": "2026-12-13T17:16:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132030656884719871": {
+      "time": "2026-12-13T17:31:34",
+      "author": "zone_ika",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132031860347957423": {
+      "time": "2026-12-13T17:36:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132033672794849419": {
+      "time": "2026-12-13T17:43:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132034287570698621": {
+      "time": "2026-12-13T17:46:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132073072253628869": {
+      "time": "2026-12-13T20:20:07",
+      "author": "IwlVv8B9xPIikH2",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132112305534247217": {
+      "time": "2026-12-13T22:56:01",
+      "author": "Peppo_LS",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132112555871220172": {
+      "time": "2026-12-13T22:57:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132150840786038822": {
+      "time": "2026-12-14T01:29:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132150964903940462": {
+      "time": "2026-12-14T01:29:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2132150840786038822",
+      "reply_to_date": ""
+    },
+    "2132247794039865399": {
+      "time": "2026-12-14T07:54:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132248070620680551": {
+      "time": "2026-12-14T07:55:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132248617075548408": {
+      "time": "2026-12-14T07:57:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132250282172277136": {
+      "time": "2026-12-14T08:04:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132250930804605346": {
+      "time": "2026-12-14T08:06:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132252183907418188": {
+      "time": "2026-12-14T08:11:50",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132252642349142168": {
+      "time": "2026-12-14T08:13:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132401624568283171": {
+      "time": "2026-12-14T18:05:40",
+      "author": "purinxxHBG",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132401960624283699": {
+      "time": "2026-12-14T18:07:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132402122348286192": {
+      "time": "2026-12-14T18:07:38",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132402141935575324": {
+      "time": "2026-12-14T18:07:43",
+      "author": "GS_ultrabomb",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132404094929416603": {
+      "time": "2026-12-14T18:15:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132406175878807710": {
+      "time": "2026-12-14T18:23:45",
+      "author": "moukerusub",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132406476337770528": {
+      "time": "2026-12-14T18:24:56",
+      "author": "purinxxHBG",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132406670689218611": {
+      "time": "2026-12-14T18:25:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132407232268767609": {
+      "time": "2026-12-14T18:27:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132407313017577504": {
+      "time": "2026-12-14T18:28:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132408318891348451": {
+      "time": "2026-12-14T18:32:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132409828463264230": {
+      "time": "2026-12-14T18:38:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132417728082567210": {
+      "time": "2026-12-14T19:09:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132435312689455268": {
+      "time": "2026-12-14T20:19:31",
+      "author": "Lagitama_MH",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132435491471729092": {
+      "time": "2026-12-14T20:20:14",
+      "author": "Eren_MH17",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132606860578697295": {
+      "time": "2026-12-15T07:41:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132607468119503333": {
+      "time": "2026-12-15T07:43:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132608182233244050": {
+      "time": "2026-12-15T07:46:27",
+      "author": "BAEL_001",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132608265985143106": {
+      "time": "2026-12-15T07:46:47",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132608738876166523": {
+      "time": "2026-12-15T07:48:39",
+      "author": "Kax7rUE",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132608787215425624": {
+      "time": "2026-12-15T07:48:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132609253047419366": {
+      "time": "2026-12-15T07:50:42",
+      "author": "Shirogisu26",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132609357120750077": {
+      "time": "2026-12-15T07:51:07",
+      "author": "KUUTYAN777",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132609378666918284": {
+      "time": "2026-12-15T07:51:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132610833826111679": {
+      "time": "2026-12-15T07:56:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132612916235133145": {
+      "time": "2026-12-15T08:05:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132761361986011557": {
+      "time": "2026-12-15T17:55:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132761511462666340": {
+      "time": "2026-12-15T17:55:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132762284674204127": {
+      "time": "2026-12-15T17:58:48",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132777416737325386": {
+      "time": "2026-12-15T18:58:55",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132777533859070115": {
+      "time": "2026-12-15T18:59:23",
+      "author": "lon_game_",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132777704072376387": {
+      "time": "2026-12-15T19:00:04",
+      "author": "Vycery",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132777861006430698": {
+      "time": "2026-12-15T19:00:41",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132778260266463608": {
+      "time": "2026-12-15T19:02:17",
+      "author": "habatan123451",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132778279711252963": {
+      "time": "2026-12-15T19:02:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132780863251415120": {
+      "time": "2026-12-15T19:12:37",
+      "author": "gypceros_at",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132781366047895741": {
+      "time": "2026-12-15T19:14:37",
+      "author": "Heavy_Ninja",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132788886955069544": {
+      "time": "2026-12-15T19:44:30",
+      "author": "czcgVk8RmA3eeMa",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132788943993348323": {
+      "time": "2026-12-15T19:44:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132792256759509111": {
+      "time": "2026-12-15T19:57:54",
+      "author": "toredaka0",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132812052620279982": {
+      "time": "2026-12-15T21:16:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132819979141890553": {
+      "time": "2026-12-15T21:48:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132860116320051463": {
+      "time": "2026-12-16T00:27:33",
+      "author": "raus9",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132860124427669528": {
+      "time": "2026-12-16T00:27:34",
+      "author": "raus9",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132860175111582188": {
+      "time": "2026-12-16T00:27:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132860389511909490": {
+      "time": "2026-12-16T00:28:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132861387647164894": {
+      "time": "2026-12-16T00:32:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132861717726298127": {
+      "time": "2026-12-16T00:33:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132952892348965238": {
+      "time": "2026-12-16T06:36:12",
+      "author": "CRCiencia",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132955912679944214": {
+      "time": "2026-12-16T06:48:12",
+      "author": "Rhayuumi",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132957068537798853": {
+      "time": "2026-12-16T06:52:48",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2132957928168763741": {
+      "time": "2026-12-16T06:56:13",
+      "author": "0rca910",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133123250150572127": {
+      "time": "2026-12-16T17:53:09",
+      "author": "hst_tvasahi",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133123312767426849": {
+      "time": "2026-12-16T17:53:23",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133136971208040591": {
+      "time": "2026-12-16T18:47:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133137900091171168": {
+      "time": "2026-12-16T18:51:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133138214949134560": {
+      "time": "2026-12-16T18:52:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133141690152304809": {
+      "time": "2026-12-16T19:06:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133142490756853868": {
+      "time": "2026-12-16T19:09:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2133141690152304809",
+      "reply_to_date": ""
+    },
+    "2133142891996569960": {
+      "time": "2026-12-16T19:11:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133143200638648557": {
+      "time": "2026-12-16T19:12:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133145503366107366": {
+      "time": "2026-12-16T19:21:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133149850724347940": {
+      "time": "2026-12-16T19:38:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133153599836528749": {
+      "time": "2026-12-16T19:53:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133153911263641677": {
+      "time": "2026-12-16T19:54:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133155393614573833": {
+      "time": "2026-12-16T20:00:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133338628436942950": {
+      "time": "2026-12-17T08:08:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133339370384216360": {
+      "time": "2026-12-17T08:11:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133339818843324923": {
+      "time": "2026-12-17T08:13:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133340489047032190": {
+      "time": "2026-12-17T08:16:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133499788813607052": {
+      "time": "2026-12-17T18:49:22",
+      "author": "BAEL_001",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133499828961477117": {
+      "time": "2026-12-17T18:49:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133502355736027596": {
+      "time": "2026-12-17T18:59:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133503690464284918": {
+      "time": "2026-12-17T19:04:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133505126900064532": {
+      "time": "2026-12-17T19:10:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133508997835808849": {
+      "time": "2026-12-17T19:25:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133509375503507668": {
+      "time": "2026-12-17T19:27:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133514840627147189": {
+      "time": "2026-12-17T19:49:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133516444126298445": {
+      "time": "2026-12-17T19:55:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133516566771945765": {
+      "time": "2026-12-17T19:56:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133521835249762430": {
+      "time": "2026-12-17T20:16:59",
+      "author": "chavisjiam",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133522201781665855": {
+      "time": "2026-12-17T20:18:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133545000856387834": {
+      "time": "2026-12-17T21:49:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133547276673151147": {
+      "time": "2026-12-17T21:58:04",
+      "author": "yakitori_yun",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133638686260818289": {
+      "time": "2026-12-18T04:01:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133640231744332230": {
+      "time": "2026-12-18T04:07:27",
+      "author": "PeachyStormie",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133640370336759809": {
+      "time": "2026-12-18T04:08:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133875189813563722": {
+      "time": "2026-12-18T19:41:05",
+      "author": "usui_sachiyo_",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133875254519124364": {
+      "time": "2026-12-18T19:41:20",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133876347915407493": {
+      "time": "2026-12-18T19:45:41",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133927522589081875": {
+      "time": "2026-12-18T23:09:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133955537805144552": {
+      "time": "2026-12-19T01:00:21",
+      "author": "CHIKA10_3",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133956234227449981": {
+      "time": "2026-12-19T01:03:07",
+      "author": "SonicHero3D",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133956823749390464": {
+      "time": "2026-12-19T01:05:28",
+      "author": "PeachyStormie",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133959140984938661": {
+      "time": "2026-12-19T01:14:40",
+      "author": "59cb81bdb0b6473",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133963762436899029": {
+      "time": "2026-12-19T01:33:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133964200053800991": {
+      "time": "2026-12-19T01:34:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2133966421361389573": {
+      "time": "2026-12-19T01:43:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134031850649874838": {
+      "time": "2026-12-19T06:03:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134078114041041135": {
+      "time": "2026-12-19T09:07:26",
+      "author": "maromaromonhan",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134079401558213093": {
+      "time": "2026-12-19T09:12:33",
+      "author": "ABBBBBBK_",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134079478515261883": {
+      "time": "2026-12-19T09:12:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134084451558961171": {
+      "time": "2026-12-19T09:32:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134084538787938557": {
+      "time": "2026-12-19T09:32:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134085676312428823": {
+      "time": "2026-12-19T09:37:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134094806381175066": {
+      "time": "2026-12-19T10:13:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134099033526591901": {
+      "time": "2026-12-19T10:30:33",
+      "author": "shade_62",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134099770293846423": {
+      "time": "2026-12-19T10:33:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134101323645940067": {
+      "time": "2026-12-19T10:39:39",
+      "author": "UematsuNobuo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134109738292097344": {
+      "time": "2026-12-19T11:13:06",
+      "author": "toricaferoppong",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134121146698395986": {
+      "time": "2026-12-19T11:58:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134124337359884452": {
+      "time": "2026-12-19T12:11:06",
+      "author": "Kyogre_you",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134132856624742695": {
+      "time": "2026-12-19T12:44:57",
+      "author": "ozakipiano88",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134132911721058563": {
+      "time": "2026-12-19T12:45:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134186719511752821": {
+      "time": "2026-12-19T16:18:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134188582986555535": {
+      "time": "2026-12-19T16:26:24",
+      "author": "hmbr_1024",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134188622148673895": {
+      "time": "2026-12-19T16:26:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134245275741065701": {
+      "time": "2026-12-19T20:11:40",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134248777146155148": {
+      "time": "2026-12-19T20:25:35",
+      "author": "The_Soldout",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134249009795695018": {
+      "time": "2026-12-19T20:26:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134249542929564003": {
+      "time": "2026-12-19T20:28:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134412974458900770": {
+      "time": "2026-12-20T07:18:03",
+      "author": "maaaaaaa_19",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134413531793797421": {
+      "time": "2026-12-20T07:20:16",
+      "author": "RafaDart17",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134413593986867575": {
+      "time": "2026-12-20T07:20:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134414463516446969": {
+      "time": "2026-12-20T07:23:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134415439174509010": {
+      "time": "2026-12-20T07:27:50",
+      "author": "yuukei3rd",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134416390899823022": {
+      "time": "2026-12-20T07:31:37",
+      "author": "Karakrl",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134416842500518209": {
+      "time": "2026-12-20T07:33:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134418869393711336": {
+      "time": "2026-12-20T07:41:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134438091427651744": {
+      "time": "2026-12-20T08:57:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134438131235721703": {
+      "time": "2026-12-20T08:58:01",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134440152370233483": {
+      "time": "2026-12-20T09:06:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134441630371659964": {
+      "time": "2026-12-20T09:11:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2134440152370233483",
+      "reply_to_date": ""
+    },
+    "2134442016977420704": {
+      "time": "2026-12-20T09:13:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134442205121310842": {
+      "time": "2026-12-20T09:14:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134443546413617284": {
+      "time": "2026-12-20T09:19:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134443888026976428": {
+      "time": "2026-12-20T09:20:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134498602903056740": {
+      "time": "2026-12-20T12:58:18",
+      "author": "CHAINSAWMAN_PR",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134501328835801528": {
+      "time": "2026-12-20T13:09:08",
+      "author": "elynifu",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134520709863141875": {
+      "time": "2026-12-20T14:26:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134521423461048551": {
+      "time": "2026-12-20T14:28:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134523811290910781": {
+      "time": "2026-12-20T14:38:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134525232543371749": {
+      "time": "2026-12-20T14:44:07",
+      "author": "y936_game",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134525517252669531": {
+      "time": "2026-12-20T14:45:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134527521555366286": {
+      "time": "2026-12-20T14:53:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134529453527368108": {
+      "time": "2026-12-20T15:00:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134531077570236501": {
+      "time": "2026-12-20T15:07:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134532188343574726": {
+      "time": "2026-12-20T15:11:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134534182554718691": {
+      "time": "2026-12-20T15:19:41",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134536055252734391": {
+      "time": "2026-12-20T15:27:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134536597211357450": {
+      "time": "2026-12-20T15:29:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134538763544285317": {
+      "time": "2026-12-20T15:37:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134539347055857902": {
+      "time": "2026-12-20T15:40:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134543473340735886": {
+      "time": "2026-12-20T15:56:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134545598095519998": {
+      "time": "2026-12-20T16:05:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134545939897700716": {
+      "time": "2026-12-20T16:06:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134547095713681633": {
+      "time": "2026-12-20T16:11:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134548755697549425": {
+      "time": "2026-12-20T16:17:36",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134549685079867832": {
+      "time": "2026-12-20T16:21:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134550256180474296": {
+      "time": "2026-12-20T16:23:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134551918974488890": {
+      "time": "2026-12-20T16:30:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134552849589936538": {
+      "time": "2026-12-20T16:33:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134553733531087063": {
+      "time": "2026-12-20T16:37:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134586850283286597": {
+      "time": "2026-12-20T18:48:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134591460980957519": {
+      "time": "2026-12-20T19:07:17",
+      "author": "pigeon_pippiyo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134591593768427661": {
+      "time": "2026-12-20T19:07:49",
+      "author": "animalkyat",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134592417689178599": {
+      "time": "2026-12-20T19:11:05",
+      "author": "hinekurebow",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134592512966946875": {
+      "time": "2026-12-20T19:11:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134595022570053733": {
+      "time": "2026-12-20T19:21:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "sheep_dog_BC",
+      "reply_to_status": "2134527104931033200",
+      "reply_to_date": "2026年12月20日"
+    },
+    "2134595047597486129": {
+      "time": "2026-12-20T19:21:32",
+      "author": "sheep_dog_BC",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134596915476201547": {
+      "time": "2026-12-20T19:28:58",
+      "author": "sangeki0822",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134604149362999808": {
+      "time": "2026-12-20T19:57:42",
+      "author": "v1dfo",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134604453202493854": {
+      "time": "2026-12-20T19:58:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134608476504752376": {
+      "time": "2026-12-20T20:14:54",
+      "author": "BAEL_001",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134608644897657083": {
+      "time": "2026-12-20T20:15:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134609690843902308": {
+      "time": "2026-12-20T20:19:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134610927643472221": {
+      "time": "2026-12-20T20:24:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134612474091700708": {
+      "time": "2026-12-20T20:30:47",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134614687740518666": {
+      "time": "2026-12-20T20:39:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134615095976292540": {
+      "time": "2026-12-20T20:41:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134623121399501247": {
+      "time": "2026-12-20T21:13:06",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134737641614815685": {
+      "time": "2026-12-21T04:48:09",
+      "author": "T509050995",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134737708564332565": {
+      "time": "2026-12-21T04:48:25",
+      "author": "gameshin_saga",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134738269166546991": {
+      "time": "2026-12-21T04:50:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134761060641173661": {
+      "time": "2026-12-21T06:21:13",
+      "author": "NH_MD_PhD",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134787623193636974": {
+      "time": "2026-12-21T08:06:46",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2134787845365871017": {
+      "time": "2026-12-21T08:07:39",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135050484763472129": {
+      "time": "2026-12-22T01:31:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135348136851972258": {
+      "time": "2026-12-22T21:14:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135658022072615423": {
+      "time": "2026-12-23T17:45:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135660274367738025": {
+      "time": "2026-12-23T17:54:22",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135664886684545349": {
+      "time": "2026-12-23T18:12:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135666367374508079": {
+      "time": "2026-12-23T18:18:35",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135668812112699574": {
+      "time": "2026-12-23T18:28:18",
+      "author": "PeachyStormie",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135668912327217312": {
+      "time": "2026-12-23T18:28:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135669127452999828": {
+      "time": "2026-12-23T18:29:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135760941732208725": {
+      "time": "2026-12-24T00:34:23",
+      "author": "nok_turn123",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135761555728024027": {
+      "time": "2026-12-24T00:36:50",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135874122664329627": {
+      "time": "2026-12-24T08:04:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135876581293994455": {
+      "time": "2026-12-24T08:13:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2135876947041558705": {
+      "time": "2026-12-24T08:15:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2135876581293994455",
+      "reply_to_date": ""
+    },
+    "2136053706177278017": {
+      "time": "2026-12-24T19:57:44",
+      "author": "my_pianism21",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136227073597567142": {
+      "time": "2026-12-25T07:26:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136227868682469445": {
+      "time": "2026-12-25T07:29:47",
+      "author": "nintendobu",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136231575750873196": {
+      "time": "2026-12-25T07:44:31",
+      "author": "koyomisiobu",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136232262756970738": {
+      "time": "2026-12-25T07:47:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136233942642721270": {
+      "time": "2026-12-25T07:53:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136236010145276414": {
+      "time": "2026-12-25T08:02:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136240160052576429": {
+      "time": "2026-12-25T08:18:38",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136240453410513076": {
+      "time": "2026-12-25T08:19:48",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136397842906501599": {
+      "time": "2026-12-25T18:45:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136397868789563742": {
+      "time": "2026-12-25T18:45:18",
+      "author": "SappleMyrup",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136398170620051620": {
+      "time": "2026-12-25T18:46:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136399412733821393": {
+      "time": "2026-12-25T18:51:27",
+      "author": "livedoornews",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136399832340447379": {
+      "time": "2026-12-25T18:53:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136401104896499797": {
+      "time": "2026-12-25T18:58:10",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136402953494044673": {
+      "time": "2026-12-25T19:05:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136404305951498254": {
+      "time": "2026-12-25T19:10:53",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136405410609586295": {
+      "time": "2026-12-25T19:15:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136405587055514091": {
+      "time": "2026-12-25T19:15:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136405733323473353": {
+      "time": "2026-12-25T19:16:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136407035248054708": {
+      "time": "2026-12-25T19:21:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136407159990866430": {
+      "time": "2026-12-25T19:22:14",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136407371073388762": {
+      "time": "2026-12-25T19:23:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2136407035248054708",
+      "reply_to_date": ""
+    },
+    "2136409916206407875": {
+      "time": "2026-12-25T19:33:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136410154967204289": {
+      "time": "2026-12-25T19:34:08",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136410815230329078": {
+      "time": "2026-12-25T19:36:45",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136411610084446595": {
+      "time": "2026-12-25T19:39:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136427193949671643": {
+      "time": "2026-12-25T20:41:50",
+      "author": "energyfrontline",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136427364712362029": {
+      "time": "2026-12-25T20:42:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136467967244431452": {
+      "time": "2026-12-25T23:23:51",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136604201459630268": {
+      "time": "2026-12-26T08:25:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136623516166635589": {
+      "time": "2026-12-26T09:41:57",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136624834289529171": {
+      "time": "2026-12-26T09:47:11",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136628239519064547": {
+      "time": "2026-12-26T10:00:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136628409304494149": {
+      "time": "2026-12-26T10:01:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136630828763697289": {
+      "time": "2026-12-26T10:11:00",
+      "author": "schu_pf",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136632174476685370": {
+      "time": "2026-12-26T10:16:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136633211589689483": {
+      "time": "2026-12-26T10:20:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136633705250889956": {
+      "time": "2026-12-26T10:22:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136634330277683488": {
+      "time": "2026-12-26T10:24:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136634463656534276": {
+      "time": "2026-12-26T10:25:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136635282183393338": {
+      "time": "2026-12-26T10:28:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136635849156763882": {
+      "time": "2026-12-26T10:30:57",
+      "author": "moukerusub",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136637635833831496": {
+      "time": "2026-12-26T10:38:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136694601495007490": {
+      "time": "2026-12-26T14:24:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136695029490171925": {
+      "time": "2026-12-26T14:26:07",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136764507750039846": {
+      "time": "2026-12-26T19:02:12",
+      "author": "Shawn6340819",
+      "self": false,
+      "status": "unavailable",
+      "reason": "not_found",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136830534458474869": {
+      "time": "2026-12-26T23:24:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136979742968733997": {
+      "time": "2026-12-27T09:17:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136979861369770457": {
+      "time": "2026-12-27T09:17:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136980233358315993": {
+      "time": "2026-12-27T09:19:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136980303390679329": {
+      "time": "2026-12-27T09:19:42",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136980493178704125": {
+      "time": "2026-12-27T09:20:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136980746602746140": {
+      "time": "2026-12-27T09:21:27",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136995211473768544": {
+      "time": "2026-12-27T10:18:56",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2136996998884761993": {
+      "time": "2026-12-27T10:26:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137059643021201714": {
+      "time": "2026-12-27T14:34:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137067733271593307": {
+      "time": "2026-12-27T15:07:07",
+      "author": "__htnysub__",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137068260827009276": {
+      "time": "2026-12-27T15:09:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137068815385272790": {
+      "time": "2026-12-27T15:11:25",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137069433130782972": {
+      "time": "2026-12-27T15:13:52",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137073498426380771": {
+      "time": "2026-12-27T15:30:01",
+      "author": "NintendoAmerica",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137074181422629022": {
+      "time": "2026-12-27T15:32:44",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137078830162702745": {
+      "time": "2026-12-27T15:51:12",
+      "author": "yakitori_yun",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137079101601317090": {
+      "time": "2026-12-27T15:52:17",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137079892525359319": {
+      "time": "2026-12-27T15:55:26",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137081292353380808": {
+      "time": "2026-12-27T16:00:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137082205386256884": {
+      "time": "2026-12-27T16:04:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137082391592366589": {
+      "time": "2026-12-27T16:05:21",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137083681210863993": {
+      "time": "2026-12-27T16:10:29",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137124052481593636": {
+      "time": "2026-12-27T18:50:54",
+      "author": "7ziUeU5ahvKskFs",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137323024101912667": {
+      "time": "2026-12-28T08:01:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137323203005747200": {
+      "time": "2026-12-28T08:02:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137323455389528293": {
+      "time": "2026-12-28T08:03:15",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137325902837223446": {
+      "time": "2026-12-28T08:12:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137328819879264389": {
+      "time": "2026-12-28T08:24:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137329757281038541": {
+      "time": "2026-12-28T08:28:18",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137330616509329612": {
+      "time": "2026-12-28T08:31:43",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137391219609309440": {
+      "time": "2026-12-28T12:32:32",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137394911393788270": {
+      "time": "2026-12-28T12:47:12",
+      "author": "_plimo_",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137395027177525535": {
+      "time": "2026-12-28T12:47:40",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137395086711505116": {
+      "time": "2026-12-28T12:47:54",
+      "author": "_plimo_",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137395178776482181": {
+      "time": "2026-12-28T12:48:16",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137395653357834605": {
+      "time": "2026-12-28T12:50:09",
+      "author": "MemoryCardFiles",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137395759742095665": {
+      "time": "2026-12-28T12:50:34",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137402846241030211": {
+      "time": "2026-12-28T13:18:44",
+      "author": "moukerusub",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137402928130629742": {
+      "time": "2026-12-28T13:19:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137465553908576572": {
+      "time": "2026-12-28T17:27:54",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137481762943230085": {
+      "time": "2026-12-28T18:32:19",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "HOHJOHEMYU",
+      "reply_to_status": "2137474540179693963",
+      "reply_to_date": "2026年12月28日"
+    },
+    "2137481812809302401": {
+      "time": "2026-12-28T18:32:31",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137482197334729024": {
+      "time": "2026-12-28T18:34:03",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137483852633579870": {
+      "time": "2026-12-28T18:40:37",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "lshlmasa_410",
+      "reply_to_status": "2137482337067876653",
+      "reply_to_date": "2026年12月28日"
+    },
+    "2137484324169716074": {
+      "time": "2026-12-28T18:42:30",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137488721511592241": {
+      "time": "2026-12-28T18:59:58",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137781709701857697": {
+      "time": "2026-12-29T14:24:12",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137783310357283175": {
+      "time": "2026-12-29T14:30:33",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137784445063344629": {
+      "time": "2026-12-29T14:35:04",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137796754607337643": {
+      "time": "2026-12-29T15:23:59",
+      "author": "RTAinJapan",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137800807223607802": {
+      "time": "2026-12-29T15:40:05",
+      "author": "UFvzm0zmcN31521",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137827855740567625": {
+      "time": "2026-12-29T17:27:34",
+      "author": "toredaka0",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137828488950497363": {
+      "time": "2026-12-29T17:30:05",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137828838478635101": {
+      "time": "2026-12-29T17:31:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137829090749194298": {
+      "time": "2026-12-29T17:32:28",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137829221699584206": {
+      "time": "2026-12-29T17:33:00",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137830963480809485": {
+      "time": "2026-12-29T17:39:55",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137831230993547744": {
+      "time": "2026-12-29T17:40:59",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137831272563229159": {
+      "time": "2026-12-29T17:41:09",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137915801609068711": {
+      "time": "2026-12-29T23:17:02",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137916602662449403": {
+      "time": "2026-12-29T23:20:13",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137917361701495162": {
+      "time": "2026-12-29T23:23:14",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137927968748105820": {
+      "time": "2026-12-30T00:05:23",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137929090019848534": {
+      "time": "2026-12-30T00:09:50",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137932250918559978": {
+      "time": "2026-12-30T00:22:24",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137937644105699508": {
+      "time": "2026-12-30T00:43:49",
+      "author": "rauszero",
+      "self": true,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    },
+    "2137941769690267948": {
+      "time": "2026-12-30T01:00:13",
+      "author": "Creeping_LUIGI",
+      "self": false,
+      "status": "ok",
+      "reason": "",
+      "reply_to": "",
+      "reply_to_status": "",
+      "reply_to_date": ""
+    }
+  }
+}

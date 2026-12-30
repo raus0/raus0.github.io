@@ -191,11 +191,23 @@ module TwilogCards
   end
 
   def article(kind, options, date, time, lines, name:, handle:, avatar: nil, label: false, source_date: nil)
-    html = +%(<article class="twilog-post" data-kind="#{kind}">\n)
+    info = reply_record(date, time, options)
+    classes = +"twilog-post"
+    reply = nil
+    note = ""
+    if reply_in_page?(info, options)
+      reply = "true"
+    elsif reply_outside?(info, options)
+      note = reply_note(info, options[:stats])
+    end
+    html = +%(<article class="#{classes}" data-kind="#{kind}")
+    html << %( data-reply="true") if reply
+    html << ">\n"
     html << %(<div class="twilog-main">\n)
     html << %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n) if label
     html << render_identity(name, handle, source_date) if kind == "rt"
     html << clock_markup(date, time)
+    html << note
     html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines), quote_context(lines, options))
     html << "</div>\n</div>\n</article>\n"
@@ -208,6 +220,40 @@ module TwilogCards
     html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines), quote_context(lines, options))
     html << "</div>\n</div>\n</article>\n"
+    html
+  end
+
+  def reply_record(date, time, options)
+    return nil unless date && time
+
+    (options[:replies_by_time] || {})["#{date["iso"]}T#{time}"]
+  end
+
+  def reply_in_page?(info, options)
+    parent = reply_parent(info)
+    !parent.empty? && (options[:reply_ids] || {}).key?(parent)
+  end
+
+  def reply_outside?(info, options)
+    parent = reply_parent(info)
+    !parent.empty? && !(options[:reply_ids] || {}).key?(parent)
+  end
+
+  def reply_parent(info)
+    return "" unless info.is_a?(Hash) && info["self"] && info["status"] == "ok"
+
+    info["reply_to_status"].to_s
+  end
+
+  def reply_note(info, stats)
+    handle = info["reply_to"].to_s
+    parent = info["reply_to_status"].to_s
+    date = info["reply_to_date"].to_s
+    url = handle.empty? ? "https://twitter.com/i/status/#{parent}" : "https://twitter.com/#{handle}/status/#{parent}"
+    stats[:added_links] += 1 if stats
+    html = +%(<p class="twilog-reply-to">返信先 <a href="#{escape_attr(url)}">@#{escape(handle)}</a>)
+    html << %( · #{escape(date)}) unless date.empty?
+    html << "</p>\n"
     html
   end
 
@@ -870,6 +916,16 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   data = post.site.data["twilog_quote_sources"] || {}
   quotes = data["tweets"] || {}
   embeds = post.site.data["twilog_embeds"] || {}
+  replies = post.site.data["twilog_replies"] || {}
+  reply_posts = replies["posts"] || {}
+  replies_by_time = {}
+  reply_ids = {}
+  reply_posts.each do |id, item|
+    next unless item.is_a?(Hash)
+
+    reply_ids[id] = true
+    replies_by_time[item["time"]] = item if item["time"]
+  end
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
@@ -878,6 +934,8 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     avatar: avatar,
     quotes: quotes,
     embeds: embeds,
+    replies_by_time: replies_by_time,
+    reply_ids: reply_ids,
     stats: stats
   })
   counts = TwilogCards.verify!(raw, html, stats, post.data["slug"])
