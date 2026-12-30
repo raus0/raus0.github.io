@@ -224,3 +224,13 @@ jekyll-archives:
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
+
+# Twilog monthly pages rendered as timeline cards. `only` is the post slug.
+# Remove a slug, or remove this block, to return that month to plain Markdown.
+twilog_cards:
+  only:
+    - twilog2612
+  account:
+    name: "†辣緒†(らつお)"
+    handle: rauszero
+    avatar: /assets/img/favicons/raus0.png
