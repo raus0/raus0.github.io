@@ -423,7 +423,19 @@ module TwilogCards
       ctx[:mention_pending] = false
       kept = strip_reply_mention(kept, ctx[:reply_mention])
     end
-    kept = [] if !ctx[:in_quote] && (ctx[:suppress_body] || duplicate_body?(kept, fresh, ctx))
+    if !ctx[:in_quote] && (ctx[:suppress_body] || duplicate_body?(kept, fresh, ctx))
+      shown = ctx[:shown_url_keys] || {}
+      remain = []
+      extra_hidden = 0
+      kept.each do |line|
+        urls = scan_urls(line)
+        unmatched = urls.reject { |url| shown[url_key(url)] }
+        extra_hidden += link_count_for(line) - unmatched.length
+        remain << unmatched.join(" ") unless unmatched.empty?
+      end
+      ctx[:stats][:hidden_links] += extra_hidden
+      kept = remain
+    end
     html = +""
     html << %(<p>#{kept.map { |line| inline(line) }.join("<br>\n")}</p>\n) unless kept.empty?
     cards.uniq.each do |id|
@@ -774,6 +786,27 @@ module TwilogCards
     lines[0].empty? ? lines.drop(1) : lines
   end
 
+  def url_key(url)
+    return "status:#{status_id(url)}" if status_id(url)
+
+    url.to_s.sub(/[.,;:)]+$/, "").sub(/\?.*$/, "").sub(%r{\Ahttps?://(?:www\.)?}i, "").downcase
+  end
+
+  def shown_url_keys(lines, catalog)
+    shown = {}
+    lines.each do |line|
+      line.to_s.scan(STATUS_RE) do
+        id = Regexp.last_match(2)
+        record = catalog[id]
+        next unless record && record["status"] == "ok"
+
+        shown["status:#{id}"] = true
+        scan_urls(record["text"].to_s).each { |url| shown[url_key(url)] = true }
+      end
+    end
+    shown
+  end
+
   def comparable_text(text)
     without_status_urls(text.to_s).gsub(URL_RE, "").gsub(/[[:space:]]+/, "")
   end
@@ -883,6 +916,7 @@ module TwilogCards
       suppress_body: body_matches_card?(lines, catalog),
       reply_mention: mention.to_s,
       mention_pending: !mention.to_s.empty?,
+      shown_url_keys: shown_url_keys(lines, catalog),
       metrics: options[:metrics] || {},
       metrics_note: options[:metrics_note].to_s,
       post_id: options[:current_id].to_s
