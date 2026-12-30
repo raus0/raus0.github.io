@@ -1,6 +1,4 @@
 {
   "enabled": true,
-  "skip": [
-    "twilog2410"
-  ]
+  "skip": []
 }
