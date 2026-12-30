@@ -1138,16 +1138,18 @@ module TwilogCards
 
   def enabled_post?(post, config)
     slug = post.data["slug"].to_s
-    only = config["only"]
-    return true if only.is_a?(Array) && targeted?(post, only)
-
     match = slug.match(/\Atwilog(\d{2})(\d{2})\z/)
-    return false unless match
+    if match
+      scope = post.site.data.dig("twilog_years", "20#{match[1]}", "scope")
+      if scope.is_a?(Hash)
+        return false if scope["enabled"] == false
+        return false if Array(scope["skip"]).map(&:to_s).include?(slug)
+      end
+      return true
+    end
 
-    scope = post.site.data.dig("twilog_years", "20#{match[1]}", "scope")
-    return false unless scope.is_a?(Hash) && scope["enabled"]
-
-    !Array(scope["skip"]).map(&:to_s).include?(slug)
+    only = config["only"]
+    only.is_a?(Array) && targeted?(post, only)
   end
 
   def merged_catalogs(site)
