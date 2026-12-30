@@ -184,7 +184,8 @@ module TwilogCards
     html = +%(<article class="twilog-post" data-kind="#{kind}">\n)
     html << %(<div class="twilog-main">\n)
     html << %(<p class="twilog-rt-label">#{escape(RT_DISPLAY)}</p>\n) if label
-    html << render_identity(name, handle, date, time)
+    html << render_identity(name, handle) if kind == "rt"
+    html << clock_markup(date, time)
     html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines))
     html << "</div>\n</div>\n</article>\n"
@@ -192,21 +193,24 @@ module TwilogCards
   end
 
   def article_raw(lines, date, time)
-    html = +%(<article class="twilog-post" data-kind="raw">\n<div class="twilog-main">\n<div class="twilog-body">\n)
+    html = +%(<article class="twilog-post" data-kind="raw">\n<div class="twilog-main">\n)
+    html << clock_markup(date, time)
+    html << %(<div class="twilog-body">\n)
     html << render_blocks(group_blocks(lines))
-    html << %(<p><time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{time_markup(date, time)}</time></p>\n)
     html << "</div>\n</div>\n</article>\n"
     html
   end
 
-  def render_identity(name, handle, date, time)
+  def render_identity(name, handle)
     html = +%(<header class="twilog-head">)
     html << %(<span class="twilog-name">#{escape(name)}</span>) unless name.to_s.empty?
     html << %(<span class="twilog-handle">@#{escape(handle)}</span>) unless handle.to_s.empty?
-    html << %(<span class="twilog-dot" aria-hidden="true">·</span>) if name.to_s != "" || handle.to_s != ""
-    html << %(<time class="twilog-time" datetime="#{escape_attr(datetime_value(date, time))}">#{time_markup(date, time)}</time>)
     html << "</header>\n"
     html
+  end
+
+  def clock_markup(date, time)
+    %(<time class="twilog-clock" datetime="#{escape_attr(datetime_value(date, time))}">#{escape(time.to_s)}</time>\n)
   end
 
   def group_blocks(lines)
@@ -369,24 +373,6 @@ module TwilogCards
     return time if date.nil? || date["iso"].to_s.empty?
 
     "#{date["iso"]}T#{time}"
-  end
-
-  def visible_time(date, time)
-    full, _short = time_texts(date, time)
-    full
-  end
-
-  def time_markup(date, time)
-    full, short = time_texts(date, time)
-    %(<span class="twilog-time-full">#{escape(full)}</span><span class="twilog-time-short">#{escape(short)}</span>)
-  end
-
-  def time_texts(date, time)
-    clock = time.to_s.sub(/:\d{2}\z/, "")
-    day = date && date["iso"].to_s.split("-")
-    return [clock, clock] unless day && day.length == 3
-
-    ["#{day[0]}年#{day[1]}月#{day[2]}日 #{clock}", "#{day[0]}/#{day[1]}/#{day[2]} #{clock}"]
   end
 
   def drop_nonblank(lines, count)
