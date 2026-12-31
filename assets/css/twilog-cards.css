@@ -162,14 +162,58 @@
   grid-column: 1 / -1;
 }
 .twilog-media > a,
-.twilog-media > img {
+.twilog-media > img,
+.twilog-media > button {
   display: block;
   min-width: 0;
 }
-.twilog-media img {
+.twilog-media img,
+.twilog-player {
   width: 100%;
   height: auto;
   border-radius: 16px;
+}
+button.twilog-video {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: inherit;
+}
+.twilog-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(15, 20, 25, 0.62);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.twilog-play::before {
+  content: "";
+  position: absolute;
+  top: 13px;
+  left: 17px;
+  border-style: solid;
+  border-width: 9px 0 9px 15px;
+  border-color: transparent transparent transparent #fff;
+}
+.twilog-player {
+  display: block;
+  width: 100%;
+  min-height: 200px;
+  background: #000;
+}
+.twilog-video-fallback {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-size: 13px;
 }
 @media (max-width: 575.98px) {
   .twilog-timeline {

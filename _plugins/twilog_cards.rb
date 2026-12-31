@@ -74,6 +74,7 @@ module TwilogCards
 
     html = +""
     html << %(<link rel="stylesheet" href="#{escape_attr(options[:css])}">\n) if options[:css]
+    html << %(<script src="#{escape_attr(options[:js])}" defer></script>\n) if options[:js]
     html << %(<div class="twilog-timeline">\n)
     body = +""
     blocks.each do |block|
@@ -418,8 +419,7 @@ module TwilogCards
         video = ctx[:pending_video]
         if video && !ctx[:video_linked] && match[2] =~ /video_thumb|amplify_video_thumb/
           ctx[:video_linked] = true
-          ctx[:stats][:added_links] += 1
-          imgs << %(<a class="twilog-video" href="#{escape_attr(video)}">#{img}</a>)
+          imgs << video_control(video, img, ctx, match[2])
         else
           imgs << img
         end
@@ -565,10 +565,11 @@ module TwilogCards
     end
     video = record["video"]
     if video.is_a?(Hash) && !video["thumbnail"].to_s.empty?
-      media << %(<a class="twilog-video" href="#{escape_attr(video["url"])}"><img src="#{escape_attr(video["thumbnail"])}" alt="動画"></a>)
+      thumb = video["thumbnail"].to_s
+      img = %(<img src="#{escape_attr(thumb)}" alt="動画">)
+      media << video_control(video["url"].to_s, img, ctx, thumb)
       stats[:added_images] += 1
-      stats[:added_links] += 1
-      ctx[:card_images][image_key(video["thumbnail"])] = true
+      ctx[:card_images][image_key(thumb)] = true
     end
     html << %(<div class="twilog-media" data-count="#{media.length}">#{media.join}</div>\n) unless media.empty?
     youtube_ids.uniq.each do |yid|
@@ -856,6 +857,31 @@ module TwilogCards
     !resolved.empty? && resolved == quote_id
   end
 
+  def video_control(fallback, thumb_html, ctx, poster)
+    direct = fallback.to_s
+    mp4 = ""
+    link = direct
+    if direct.include?(".mp4")
+      mp4 = direct
+    else
+      record = (ctx[:videos] || {})[status_id(direct).to_s]
+      if record.is_a?(Hash) && record["status"] == "ok" && !record["mp4"].to_s.empty?
+        mp4 = record["mp4"].to_s
+        link = record["fallback"].to_s
+        link = direct if link.empty?
+      end
+    end
+    if mp4.empty?
+      ctx[:stats][:added_links] += 1
+      return %(<a class="twilog-video" href="#{escape_attr(direct)}">#{thumb_html}</a>)
+    end
+
+    poster_attr = poster.to_s.empty? ? "" : %( data-video-poster="#{escape_attr(poster)}")
+    still = %(<a href="#{escape_attr(link)}">#{thumb_html}</a>)
+    ctx[:stats][:added_links] += 1
+    %(<button type="button" class="twilog-video" aria-label="動画を再生" data-video-src="#{escape_attr(mp4)}" data-video-fallback="#{escape_attr(link)}"#{poster_attr}><span class="twilog-play" aria-hidden="true"></span>#{still}</button>)
+  end
+
   def metrics_markup(id, options)
     data = (options[:metrics] || {})[id.to_s]
     return "" unless data.is_a?(Hash) && data["status"] == "ok"
@@ -945,6 +971,7 @@ module TwilogCards
       shown_url_keys: shown_url_keys(lines, catalog),
       metrics: options[:metrics] || {},
       metrics_note: options[:metrics_note].to_s,
+      videos: options[:videos] || {},
       post_id: options[:current_id].to_s
     }
   end
@@ -1079,9 +1106,10 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   account = config["account"] || {}
   base = post.site.config["baseurl"].to_s
   css = "#{base}/assets/css/twilog-cards.css"
+  js = "#{base}/assets/js/twilog-video.js"
   avatar = account["avatar"].to_s
   avatar = "#{base}#{avatar}" if avatar.start_with?("/") && !avatar.start_with?(base)
-  quotes, embeds, reply_posts, metrics_tweets, notes = TwilogCards.merged_catalogs(post.site)
+  quotes, embeds, reply_posts, metrics_tweets, notes, videos = TwilogCards.merged_catalogs(post.site)
   replies_by_time = {}
   reply_ids = {}
   reply_posts.each do |id, item|
@@ -1104,6 +1132,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   stats = Hash.new(0)
   html = TwilogCards.render(raw, {
     css: css,
+    js: js,
     name: account["name"].to_s,
     handle: account["handle"].to_s,
     avatar: avatar,
@@ -1113,6 +1142,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     reply_ids: reply_ids,
     metrics: metrics_tweets,
     metrics_note: note,
+    videos: videos,
     stats: stats
   })
   begin
@@ -1166,6 +1196,7 @@ module TwilogCards
     }
     replies = root_replies.dup
     metrics = root_metrics.dup
+    videos = ((data["twilog_videos"] || {})["tweets"] || {}).dup
     notes = {}
     years = data["twilog_years"]
     if years.is_a?(Hash)
@@ -1180,6 +1211,7 @@ module TwilogCards
           merge_missing(embeds["youtube_dupes"], embed["youtube_dupes"])
         end
         merge_missing(replies, bucket.dig("replies", "posts"))
+        merge_missing(videos, bucket.dig("videos", "tweets"))
         metric = bucket["metrics"]
         next unless metric.is_a?(Hash)
 
@@ -1188,7 +1220,7 @@ module TwilogCards
         notes[year.to_s] = note unless note.empty?
       end
     end
-    [quotes, embeds, replies, metrics, notes]
+    [quotes, embeds, replies, metrics, notes, videos]
   end
 
   def merge_missing(into, extra)
