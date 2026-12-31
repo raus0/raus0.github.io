@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "fxtwitter",
-  "fetched_at": "2026-12-30T22:50:00+09:00",
-  "note": "リプライ・リツイート・いいね・ブックマークは2026年12月30日時点の公開数です",
+  "fetched_at": "2026-12-31T12:11:49+09:00",
+  "note": "リプライ・リツイート・いいね・ブックマークは2026年12月31日時点の公開数です",
   "tweets": {
     "2127535536038637612": {
       "status": "ok",
@@ -2923,7 +2923,12 @@
       "bookmarks": 0
     },
     "2132819979141890553": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 1,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "resolved_id": "2132819979141890553"
     },
     "2133123250150572127": {
       "status": "ok",
@@ -2991,10 +2996,20 @@
       "bookmarks": 0
     },
     "2133142490756853868": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "2133142490756853868"
     },
     "2133142891996569960": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "2133142891996569960"
     },
     "2133153911263641677": {
       "status": "ok",
@@ -3011,7 +3026,12 @@
       "bookmarks": 0
     },
     "2133149850724347940": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "2133149850724347940"
     },
     "2133338628436942950": {
       "status": "ok",
@@ -3050,7 +3070,12 @@
       "resolved_id": "2133121896652931352"
     },
     "2133153599836528749": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 0,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "resolved_id": "2133153599836528749"
     },
     "2133499828961477117": {
       "status": "ok",
@@ -4502,7 +4527,12 @@
       "bookmarks": 0
     },
     "2137078830162702745": {
-      "status": "not_found"
+      "status": "ok",
+      "replies": 6,
+      "retweets": 10,
+      "likes": 139,
+      "bookmarks": 8,
+      "resolved_id": "2136797687085486502"
     },
     "2137323455389528293": {
       "status": "ok",
@@ -5592,6 +5622,14 @@
       "retweets": 852,
       "likes": 7282,
       "bookmarks": 382
+    },
+    "2136797687085486502": {
+      "status": "ok",
+      "replies": 6,
+      "retweets": 10,
+      "likes": 139,
+      "bookmarks": 8,
+      "resolved_id": "2136797687085486502"
     }
   }
 }
