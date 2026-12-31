@@ -407,7 +407,10 @@ module TwilogCards
       render_paragraph(block[1], ctx)
     when :images
       imgs = []
-      block[1].each do |match|
+      matches = video_thumb_matches(block[1], ctx)
+      multi = matches.length >= 2 || video_entries(ctx[:pending_video], ctx).length >= 2
+      used = {}
+      block[1].each_with_index do |match, index|
         key = image_key(match[2])
         if ctx[:card_images][key] || ctx[:shown_images][key]
           ctx[:stats][:skipped_images] += 1
@@ -416,8 +419,14 @@ module TwilogCards
         ctx[:shown_images][key] = true
         alt = match[1].empty? ? "画像" : match[1]
         img = %(<img src="#{escape_attr(match[2])}" alt="#{escape_attr(alt)}">)
+        hit = matches[index]
         video = ctx[:pending_video]
-        if video && !ctx[:video_linked] && match[2] =~ /video_thumb|amplify_video_thumb/
+        if multi && hit && !used[video_use_key(hit)]
+          used[video_use_key(hit)] = true
+          link = hit["fallback"].to_s
+          link = video.to_s if link.empty?
+          imgs << video_control(link, img, ctx, match[2], hit)
+        elsif video && !ctx[:video_linked] && match[2] =~ /video_thumb|amplify_video_thumb/ && !primary_video_used?(matches, video)
           ctx[:video_linked] = true
           imgs << video_control(video, img, ctx, match[2])
         else
@@ -857,11 +866,15 @@ module TwilogCards
     !resolved.empty? && resolved == quote_id
   end
 
-  def video_control(fallback, thumb_html, ctx, poster)
+  def video_control(fallback, thumb_html, ctx, poster, entry = nil)
     direct = fallback.to_s
     mp4 = ""
     link = direct
-    if direct.include?(".mp4")
+    if entry.is_a?(Hash) && !entry["mp4"].to_s.empty?
+      mp4 = entry["mp4"].to_s
+      link = entry["fallback"].to_s
+      link = direct if link.empty?
+    elsif direct.include?(".mp4")
       mp4 = direct
     else
       record = (ctx[:videos] || {})[status_id(direct).to_s]
@@ -972,8 +985,91 @@ module TwilogCards
       metrics: options[:metrics] || {},
       metrics_note: options[:metrics_note].to_s,
       videos: options[:videos] || {},
+      video_index: video_index(options[:videos] || {}),
       post_id: options[:current_id].to_s
     }
+  end
+
+  def video_thumb?(url)
+    url.to_s =~ /video_thumb|amplify_video_thumb/
+  end
+
+  def thumb_token(url)
+    url.to_s[%r{/img/([^./?#]+)}i, 1]
+  end
+
+  def thumb_media_id(url)
+    url.to_s[%r{/(?:ext_tw_video_thumb|amplify_video_thumb|tweet_video_thumb|ext_tw_video|amplify_video)/(\d+)}i, 1]
+  end
+
+  def video_entries(url, ctx)
+    id = status_id(url).to_s
+    return [] if id.empty?
+
+    record = (ctx[:videos] || {})[id]
+    return [] unless record.is_a?(Hash)
+
+    Array(record["videos"]).select { |item| item.is_a?(Hash) && !item["mp4"].to_s.empty? }
+  end
+
+  def video_index(videos)
+    by_media = {}
+    by_token = {}
+    videos.each do |id, record|
+      next unless record.is_a?(Hash)
+
+      list = Array(record["videos"]).select { |item| item.is_a?(Hash) && !item["mp4"].to_s.empty? }
+      next if list.length < 2
+
+      list.each do |entry|
+        item = entry.merge("tweet_id" => id.to_s)
+        media = item["media_id"].to_s
+        media = thumb_media_id(item["thumbnail"].to_s) if media.empty?
+        by_media[media] = item unless media.empty? || by_media[media]
+        token = thumb_token(item["thumbnail"].to_s)
+        by_token[token] = item if token && token.length >= 8 && !by_token[token]
+      end
+    end
+    { media: by_media, token: by_token }
+  end
+
+  def lookup_video(src, ctx)
+    index = ctx[:video_index] || {}
+    media = thumb_media_id(src)
+    hit = index.dig(:media, media) if media
+    return hit if hit
+
+    token = thumb_token(src)
+    return nil unless token && token.length >= 8
+
+    index.dig(:token, token)
+  end
+
+  def video_thumb_matches(images, ctx)
+    pending_id = status_id(ctx[:pending_video]).to_s
+    matches = {}
+    images.each_with_index do |match, index|
+      src = match[2]
+      next unless video_thumb?(src)
+
+      hit = lookup_video(src, ctx)
+      next unless hit
+      next if !pending_id.empty? && hit["tweet_id"].to_s != pending_id
+
+      matches[index] = hit
+    end
+    matches
+  end
+
+  def video_use_key(entry)
+    "#{entry["tweet_id"]}:#{entry["index"]}"
+  end
+
+  def primary_video_used?(matches, pending)
+    id = status_id(pending).to_s
+    return false if id.empty?
+
+    matches.values.any? { |entry| entry["tweet_id"].to_s == id && entry["index"].to_i == 1 }
   end
 
   def plain_inline(text)
