@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "fxtwitter public media lookup",
-  "fetched_at": "2026-12-31T12:38:01+09:00",
-  "note": "動画ファイルのURLはXのCDN（video.twimg.com）が返す参照です。今回確認したURLに署名の有効期限は無く、CDNの cache-control は max-age=604800（7日）でした。X側が無効化すると再生できなくなります。再生できない場合は投稿へのリンクを残します。",
+  "fetched_at": "2026-12-31T17:36:09+09:00",
+  "note": "動画ファイルのURLはXのCDN（video.twimg.com）が返す参照です。今回確認したURLに署名の有効期限は無く、CDNの cache-control は max-age=604800（7日）でした。X側が無効化すると再生できなくなります。再生できない場合は投稿へのリンクを残します。 1投稿に複数の動画がある場合は videos に各 mp4、サムネイル、video/1、video/2… を保存する。取得できなかった動画のURLは作っていない。",
   "tweets": {
     "1710897687971721503": {
       "status": "ok",
@@ -74,7 +74,29 @@
       "fallback": "https://twitter.com/rauszero/status/1889167601642975311/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1889167512904085504/vid/avc1/640x360/OGN7T_56g_v_uS5d.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1889167512904085504/img/DSHwJhuCo4C8O-jk.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1889167601642975311/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1889167512904085504"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1889167512883109888/vid/avc1/640x360/A6KW3Xa5Fc0l5Xgq.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1889167512883109888/img/lrckCdpuphtCY0dT.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1889167601642975311/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1889167512883109888"
+        }
+      ]
     },
     "1965349582399045832": {
       "status": "ok",
@@ -844,7 +866,29 @@
       "fallback": "https://twitter.com/Karakrl/status/2134209244685840569/video/1",
       "content_type": "video/mp4",
       "width": 1116,
-      "height": 628
+      "height": 628,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2134209202268860416/vid/avc1/638x360/6_EcOi8nd5f7xDx6.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2134209202268860416/img/f7zMDkEbIh_x-kTi.jpg",
+          "fallback": "https://twitter.com/Karakrl/status/2134209244685840569/video/1",
+          "content_type": "video/mp4",
+          "width": 1116,
+          "height": 628,
+          "media_id": "2134209202268860416"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2134209202243678208/vid/avc1/658x360/IEKxMirrK1HgksD8.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2134209202243678208/img/s6upAbOS1xNIVcVp.jpg",
+          "fallback": "https://twitter.com/Karakrl/status/2134209244685840569/video/2",
+          "content_type": "video/mp4",
+          "width": 1142,
+          "height": 624,
+          "media_id": "2134209202243678208"
+        }
+      ]
     },
     "2134219339167608995": {
       "status": "ok",
@@ -1570,7 +1614,29 @@
       "fallback": "https://twitter.com/rauszero/status/1777149893720891596/video/1",
       "content_type": "video/mp4",
       "width": 590,
-      "height": 1280
+      "height": 1280,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1777149855795937280/pu/vid/avc1/480x1040/Gj2hVnGE4UyUINvV.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1777149855795937280/pu/img/8M3JTiNJ0vJkdOOR.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1777149893720891596/video/1",
+          "content_type": "video/mp4",
+          "width": 590,
+          "height": 1280,
+          "media_id": "1777149855795937280"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1777149855791747073/pu/vid/avc1/480x1040/5zVacU3XhzvLns4x.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1777149855791747073/pu/img/zWQEgmRFMJxAV4gA.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1777149893720891596/video/2",
+          "content_type": "video/mp4",
+          "width": 590,
+          "height": 1280,
+          "media_id": "1777149855791747073"
+        }
+      ]
     },
     "1778003837502345376": {
       "status": "not_found",
@@ -2609,7 +2675,29 @@
       "fallback": "https://twitter.com/rauszero/status/1823396681574215946/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1823396635902377984/pu/vid/avc1/640x360/wk4kuKHRwmF3dfZ-.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1823396635902377984/pu/img/_Sq8oQ7A1WeU54Vc.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1823396681574215946/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1823396635902377984"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1823396635906592768/pu/vid/avc1/640x360/6U-Zb8290F0O1g1s.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1823396635906592768/pu/img/cL-AfZpl3_ktga96.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1823396681574215946/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1823396635906592768"
+        }
+      ]
     },
     "1823533694889680968": {
       "status": "not_found",
@@ -2977,7 +3065,39 @@
       "fallback": "https://twitter.com/nakaharasos/status/1838400151729377718/video/1",
       "content_type": "video/mp4",
       "width": 720,
-      "height": 1280
+      "height": 1280,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1838400034225950722/pu/vid/avc1/480x852/q31ra7YPJDJwwt1X.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1838400034225950722/pu/img/Vxx7qc6JAIdZxqDu.jpg",
+          "fallback": "https://twitter.com/nakaharasos/status/1838400151729377718/video/1",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "1838400034225950722"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1838400034259525632/pu/vid/avc1/480x852/K3hgcPZpoW9x1EKA.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1838400034259525632/pu/img/c_WFEc0Xe8eT7KA8.jpg",
+          "fallback": "https://twitter.com/nakaharasos/status/1838400151729377718/video/2",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "1838400034259525632"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/ext_tw_video/1838400034242801664/pu/vid/avc1/480x852/qwkxzgC2wPPBBwb4.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1838400034242801664/pu/img/mznUjzKiu8GGGFiU.jpg",
+          "fallback": "https://twitter.com/nakaharasos/status/1838400151729377718/video/3",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "1838400034242801664"
+        }
+      ]
     },
     "1838417298295787890": {
       "status": "ok",
@@ -3454,7 +3574,29 @@
       "fallback": "https://twitter.com/sekNw2XBqUKvVrI/status/1859869438272803299/video/1",
       "content_type": "video/mp4",
       "width": 720,
-      "height": 1280
+      "height": 1280,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1859869354281795588/pu/vid/avc1/480x852/j_dFJQbu9NGkU6QZ.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1859869354281795588/pu/img/oC-LZ9jBpHrMASCf.jpg",
+          "fallback": "https://twitter.com/sekNw2XBqUKvVrI/status/1859869438272803299/video/1",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "1859869354281795588"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/ext_tw_video/1859869354277658624/pu/vid/avc1/480x852/i0r9svAMmQrHYQ-K.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1859869354277658624/pu/img/M4oqPXePjKG7UKvW.jpg",
+          "fallback": "https://twitter.com/sekNw2XBqUKvVrI/status/1859869438272803299/video/3",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "1859869354277658624"
+        }
+      ]
     },
     "1862131756604010911": {
       "status": "ok",
@@ -3812,7 +3954,29 @@
       "fallback": "https://twitter.com/rauszero/status/1881999836561752106/video/1",
       "content_type": "video/mp4",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1881999710636175361/vid/avc1/480x852/8TfJ0LQFnwanw_Vl.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1881999710636175361/img/2IjLbAV8820lznxd.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1881999836561752106/video/1",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1881999710636175361"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1881999710552264705/vid/avc1/480x852/RcI0cef3gK1OLajQ.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1881999710552264705/img/F_CNgHbO3-jDvPAd.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1881999836561752106/video/2",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1881999710552264705"
+        }
+      ]
     },
     "1882189534697492803": {
       "status": "ok",
@@ -5093,7 +5257,49 @@
       "fallback": "https://twitter.com/rauszero/status/1917766613379735827/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1917766008875728896/vid/avc1/640x360/Nh2LXbsEWOZ9Neb_.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917766008875728896/img/wTcw1He1W5Fhn13d.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917766613379735827/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917766008875728896"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1917766008879865863/vid/avc1/640x360/HEZa8GiFdunymPjy.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917766008879865863/img/PwEVcgZ2eG8F5NDd.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917766613379735827/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917766008879865863"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/amplify_video/1917766008925986816/vid/avc1/640x360/M7tmRQmOxjjY9lkO.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917766008925986816/img/o7DBEsmzvSuvPknz.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917766613379735827/video/3",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917766008925986816"
+        },
+        {
+          "index": 4,
+          "mp4": "https://video.twimg.com/amplify_video/1917766008909225985/vid/avc1/640x360/HsMKPMnj2eZM2wwL.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917766008909225985/img/kOXqpwW84QvlXI9B.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917766613379735827/video/4",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917766008909225985"
+        }
+      ]
     },
     "1917767082705641530": {
       "status": "ok",
@@ -5111,7 +5317,39 @@
       "fallback": "https://twitter.com/rauszero/status/1917768359040672124/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1917768091649597441/vid/avc1/640x360/lG-fZwY4N8Ew8i5v.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917768091649597441/img/TqachgGWgyLDbQWH.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917768359040672124/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917768091649597441"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1917768092022915072/vid/avc1/640x360/-PAhTZWtwPyyc16Q.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917768092022915072/img/Zf3ohf-7tXyRyORH.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917768359040672124/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917768092022915072"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/amplify_video/1917768091968434176/vid/avc1/640x360/1o0KsK667DZ6moQP.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917768091968434176/img/c0Ftq8B-zlQC5AEp.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917768359040672124/video/3",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917768091968434176"
+        }
+      ]
     },
     "1917769212350849049": {
       "status": "ok",
@@ -5129,7 +5367,29 @@
       "fallback": "https://twitter.com/rauszero/status/1917811232998056273/video/1",
       "content_type": "video/mp4",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "videos": [
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/amplify_video/1917810732164591616/vid/avc1/480x852/ksJIj26YugqGfI56.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917810732164591616/img/GnBECzWvSFN5TKJU.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917811232998056273/video/3",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1917810732164591616"
+        },
+        {
+          "index": 4,
+          "mp4": "https://video.twimg.com/amplify_video/1917810732172992514/vid/avc1/640x360/M7hjBqtfpqPfQwGQ.mp4?tag=16",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1917810732172992514/img/ZSHpyqAXyIM1ZoCH.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1917811232998056273/video/4",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1917810732172992514"
+        }
+      ]
     },
     "1918698323021615170": {
       "status": "ok",
@@ -5748,7 +6008,29 @@
       "fallback": "https://twitter.com/rauszero/status/1937881644297588788/video/1",
       "content_type": "video/mp4",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1937881542799638529/vid/avc1/480x852/RP94bEoNf15nl8w4.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1937881542799638529/img/lvPF24KV0BkOdQrB.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1937881644297588788/video/1",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1937881542799638529"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1937881542816399360/vid/avc1/480x852/FZIaOe9-SUwcIqcQ.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1937881542816399360/img/8dnOirfuNHhCU9yj.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1937881644297588788/video/2",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1937881542816399360"
+        }
+      ]
     },
     "1937882848238907453": {
       "status": "ok",
@@ -5757,7 +6039,29 @@
       "fallback": "https://twitter.com/rauszero/status/1937882848238907453/video/1",
       "content_type": "video/mp4",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1937882218959159296/vid/avc1/480x852/zb8O5h7H-wtRmWdh.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1937882218959159296/img/dprq7oufuX4CDM-A.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1937882848238907453/video/1",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1937882218959159296"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1937882218971738112/vid/avc1/480x852/ja7ew2n8hYTI05fn.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1937882218971738112/img/jfGWwq0AS5IcrUmC.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1937882848238907453/video/2",
+          "content_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "media_id": "1937882218971738112"
+        }
+      ]
     },
     "1938074406947082707": {
       "status": "ok",
@@ -5811,7 +6115,29 @@
       "fallback": "https://twitter.com/rauszero/status/1939725338185265432/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1939705045924364288/vid/avc1/640x360/1V5FyV2HsLa-L2BE.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1939705045924364288/img/1qG8H1Um1nU89jPb.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1939725338185265432/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1939705045924364288"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1939711770756792320/vid/avc1/640x360/fYLfR2EKC53k6c9S.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1939711770756792320/img/jnqLhZpkHkG4aos1.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1939725338185265432/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1939711770756792320"
+        }
+      ]
     },
     "1940012604233327064": {
       "status": "ok",
@@ -8891,7 +9217,29 @@
       "fallback": "https://twitter.com/rauszero/status/1993314994226970698/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1993313938965233664/vid/avc1/640x360/e3rr_m4XLyb4vYUh.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1993313938965233664/img/l3EluLypfcSvwQKX.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1993314994226970698/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1993313938965233664"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1993313938956861444/vid/avc1/640x360/VhgPDsK8AazeTLjy.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1993313938956861444/img/s4Y7sGDsxfuyHdkm.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1993314994226970698/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1993313938956861444"
+        }
+      ]
     },
     "1993337841280336170": {
       "status": "ok",
@@ -8909,7 +9257,29 @@
       "fallback": "https://twitter.com/rauszero/status/1993808454126063901/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/1993807957222649856/vid/avc1/640x360/LBrdYx-RKeE_ErfL.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1993807957222649856/img/_oFXX2ChM5NDhS5t.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1993808454126063901/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1993807957222649856"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/1993807957239451648/vid/avc1/640x360/ZefUIB45_MZOicGC.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1993807957239451648/img/cugsgrzqdIrd5D33.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1993808454126063901/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "1993807957239451648"
+        }
+      ]
     },
     "1993878247302693172": {
       "status": "ok",
@@ -9578,7 +9948,29 @@
       "fallback": "https://twitter.com/rauszero/status/2005060646027886847/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2005060337729777664/vid/avc1/640x360/zvRk5lnNlHPb6z3X.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2005060337729777664/img/8KDWXqHTxxX6rPzR.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2005060646027886847/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2005060337729777664"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2005060337754857472/vid/avc1/640x360/ysRGTTZU1rtZ737m.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2005060337754857472/img/xB6lnePu_S_P1je7.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2005060646027886847/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2005060337754857472"
+        }
+      ]
     },
     "2005097445697749384": {
       "status": "not_found",
@@ -9898,7 +10290,39 @@
       "fallback": "https://twitter.com/rauszero/status/2011838286822863102/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2011835648567885828/vid/avc1/640x360/9qU94F_VZcK4C4zi.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2011835648567885828/img/SIBBbEaHL1NPTp2w.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2011838286822863102/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2011835648567885828"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2011835648580468742/vid/avc1/640x360/HNQplE8za5UWVZjb.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2011835648580468742/img/ZZyXEujL0MG_alMs.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2011838286822863102/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2011835648580468742"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/amplify_video/2011835648609783808/vid/avc1/640x360/XY5NAZnrhLFDTlU8.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2011835648609783808/img/Z6MU-o8j3dL-Xq0I.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2011838286822863102/video/3",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2011835648609783808"
+        }
+      ]
     },
     "2012171481665679676": {
       "status": "ok",
@@ -9916,7 +10340,49 @@
       "fallback": "https://twitter.com/kizagiza_zaiku/status/2012468156871348612/video/1",
       "content_type": "video/mp4",
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2012467775386603520/vid/avc1/640x360/W4Ut-LDwnU7DEERH.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2012467775386603520/img/qxDIYHAvQw9TceiX.jpg",
+          "fallback": "https://twitter.com/kizagiza_zaiku/status/2012468156871348612/video/1",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2012467775386603520"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2012467837856829440/vid/avc1/640x360/eqZWtUYFr_m5B4HA.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2012467837856829440/img/HPLMZfAUHzBif_qB.jpg",
+          "fallback": "https://twitter.com/kizagiza_zaiku/status/2012468156871348612/video/2",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2012467837856829440"
+        },
+        {
+          "index": 3,
+          "mp4": "https://video.twimg.com/amplify_video/2012467906131443713/vid/avc1/640x360/sivnMBNhR1mn_fEp.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2012467906131443713/img/YApy_q03QnoSjLIF.jpg",
+          "fallback": "https://twitter.com/kizagiza_zaiku/status/2012468156871348612/video/3",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2012467906131443713"
+        },
+        {
+          "index": 4,
+          "mp4": "https://video.twimg.com/amplify_video/2012467956991598592/vid/avc1/640x360/WzODoQrx4AqlWQpE.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2012467956991598592/img/58bzh-sdHJxGXNUa.jpg",
+          "fallback": "https://twitter.com/kizagiza_zaiku/status/2012468156871348612/video/4",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2012467956991598592"
+        }
+      ]
     },
     "2012643682483060801": {
       "status": "ok",
@@ -10070,7 +10536,29 @@
       "fallback": "https://twitter.com/rauszero/status/2022463410349478059/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2022463173748756484/vid/avc1/640x360/2NY8xEW68VcFMlpe.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2022463173748756484/img/QGFKj8GrGYIgPt9i.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2022463410349478059/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2022463173748756484"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2022463173727784965/vid/avc1/640x360/MFdasdkRvb1XSI1x.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2022463173727784965/img/2blkwjdAknlxql72.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2022463410349478059/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2022463173727784965"
+        }
+      ]
     },
     "2022531411056693582": {
       "status": "ok",
@@ -10122,7 +10610,29 @@
       "fallback": "https://twitter.com/rauszero/status/2023876133587218443/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2023875999470063616/vid/avc1/640x360/6aeeGK6kbeIzn61g.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2023875999470063616/img/T63-K_OHaSISPQ65.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2023876133587218443/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2023875999470063616"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2023875999461765120/vid/avc1/640x360/op0VVznP0Uh8suHK.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2023875999461765120/img/904zkkLaFMz2CAFd.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2023876133587218443/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2023875999461765120"
+        }
+      ]
     },
     "2024026643623195019": {
       "status": "ok",
@@ -10300,7 +10810,29 @@
       "fallback": "https://twitter.com/rauszero/status/2029336461028544613/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2029335461337153539/vid/avc1/640x360/ttbgbKW1uOPPfuAH.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2029335461337153539/img/3GlWQqrSrDDjmDqo.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2029336461028544613/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2029335461337153539"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2029335461345546240/vid/avc1/640x360/jSO-76wkye95ymMy.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2029335461345546240/img/qX1iSWNWdX4HtgSJ.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2029336461028544613/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2029335461345546240"
+        }
+      ]
     },
     "2029383899386941788": {
       "status": "ok",
@@ -10336,7 +10868,29 @@
       "fallback": "https://twitter.com/rauszero/status/2030253420888862939/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2030252930683764736/vid/avc1/640x360/33bCQ8sGdn2UhykE.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2030252930683764736/img/8ksxf21q1OpeeXiw.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2030253420888862939/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2030252930683764736"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2030252930704834560/vid/avc1/640x360/5vbtvCa3RbADiLUk.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2030252930704834560/img/U2f3jKEtkpNnbhnx.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2030253420888862939/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2030252930704834560"
+        }
+      ]
     },
     "2030278080573669482": {
       "status": "ok",
@@ -10575,7 +11129,29 @@
       "fallback": "https://twitter.com/rauszero/status/2039708868922728892/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2039706484641234944/vid/avc1/640x360/8E_QzUwrjhRg5KW3.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2039706484641234944/img/ErmfJGJG5zJQ1LYF.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2039708868922728892/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2039706484641234944"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2039706484620292096/vid/avc1/640x360/Vr6K0MfN8NQCtZy_.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2039706484620292096/img/ykrebqsbsEwl9DTq.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2039708868922728892/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2039706484620292096"
+        }
+      ]
     },
     "2039794140482060421": {
       "status": "ok",
@@ -11143,7 +11719,29 @@
       "fallback": "https://twitter.com/rauszero/status/2047981305825276092/video/1",
       "content_type": "video/mp4",
       "width": 684,
-      "height": 684
+      "height": 684,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2047981292143497216/vid/avc1/540x540/207I7QPYY3jbnoLe.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2047981292143497216/img/SsSV-OxgKtz8_PVG.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2047981305825276092/video/1",
+          "content_type": "video/mp4",
+          "width": 684,
+          "height": 684,
+          "media_id": "2047981292143497216"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2047981292147634176/vid/avc1/540x540/guOIyg8jtsOklyPl.mp4?tag=21",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2047981292147634176/img/6gx8uGwjMbm1Dpe4.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2047981305825276092/video/2",
+          "content_type": "video/mp4",
+          "width": 658,
+          "height": 658,
+          "media_id": "2047981292147634176"
+        }
+      ]
     },
     "2048066148688941319": {
       "status": "ok",
@@ -11528,7 +12126,29 @@
       "fallback": "https://twitter.com/rauszero/status/2058605256628691369/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2058604591672164352/vid/avc1/640x360/FK49Xx2e-sjr28xY.mp4?tag=27",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2058604591672164352/img/caGKLYZQBqOBVpxL.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2058605256628691369/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2058604591672164352"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2058604591672098816/vid/avc1/640x360/3o0nOVfN2uOJtEYf.mp4?tag=27",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2058604591672098816/img/KYjG4s2w6hfI5k2X.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2058605256628691369/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2058604591672098816"
+        }
+      ]
     },
     "2059412951279529988": {
       "status": "ok",
@@ -12060,7 +12680,29 @@
       "fallback": "https://twitter.com/rauszero/status/2075927364996104691/video/1",
       "content_type": "video/mp4",
       "width": 720,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2075927300659634176/vid/avc1/540x540/ZDdQ3vzyYrbFRoBH.mp4?tag=28",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2075927300659634176/img/N-u1AyhH4jZhM77K.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2075927364996104691/video/1",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 720,
+          "media_id": "2075927300659634176"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2075927300680589312/vid/avc1/540x540/ynw6EGcrVpEzZ9tQ.mp4?tag=28",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2075927300680589312/img/8Xj_Gp--dj_qcyvI.jpg",
+          "fallback": "https://twitter.com/rauszero/status/2075927364996104691/video/2",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 720,
+          "media_id": "2075927300680589312"
+        }
+      ]
     },
     "2076301659140133229": {
       "status": "ok",
@@ -12774,7 +13416,29 @@
       "fallback": "https://twitter.com/KTMH87/status/2098706610843718102/video/1",
       "content_type": "video/mp4",
       "width": 3840,
-      "height": 2160
+      "height": 2160,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2098704672244858880/vid/avc1/640x360/Cw10Hjn_-RpAP2CU.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2098704672244858880/img/DAmz25eo5g3n6ayS.jpg",
+          "fallback": "https://twitter.com/KTMH87/status/2098706610843718102/video/1",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2098704672244858880"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2098704671816941568/vid/avc1/640x360/gZRqBoCxXDbQQPDX.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2098704671816941568/img/0KkuPcbGfhYhW0ql.jpg",
+          "fallback": "https://twitter.com/KTMH87/status/2098706610843718102/video/2",
+          "content_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "media_id": "2098704671816941568"
+        }
+      ]
     },
     "2098785385254121646": {
       "status": "ok",
@@ -12819,7 +13483,29 @@
       "fallback": "https://twitter.com/tsubumi_MH/status/2099475882192896070/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2099474838276694016/vid/avc1/640x360/EvO1ioOI2nQwRBsH.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2099474838276694016/img/FOM23fF0T0MpoOZJ.jpg",
+          "fallback": "https://twitter.com/tsubumi_MH/status/2099475882192896070/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "2099474838276694016"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2099474852830998528/vid/avc1/640x360/6-aethpdA1MTHnsM.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2099474852830998528/img/1YwbeJOrJ04YnCRk.jpg",
+          "fallback": "https://twitter.com/tsubumi_MH/status/2099475882192896070/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "2099474852830998528"
+        }
+      ]
     },
     "2099476162930249778": {
       "status": "ok",
@@ -13555,7 +14241,29 @@
       "fallback": "https://twitter.com/9415st/status/2113292440417509885/video/1",
       "content_type": "video/mp4",
       "width": 1170,
-      "height": 1894
+      "height": 1894,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2113292355474481152/vid/avc1/480x776/mkxohVZQMl8pbec0.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2113292355474481152/img/zoiRIH_2G9foOq2Z.jpg",
+          "fallback": "https://twitter.com/9415st/status/2113292440417509885/video/1",
+          "content_type": "video/mp4",
+          "width": 1170,
+          "height": 1894,
+          "media_id": "2113292355474481152"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2113292355508015105/vid/avc1/480x852/oGkZFwxjirMI10BN.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2113292355508015105/img/stT2UaMDn4lQWgLg.jpg",
+          "fallback": "https://twitter.com/9415st/status/2113292440417509885/video/2",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "media_id": "2113292355508015105"
+        }
+      ]
     },
     "2113474414729895939": {
       "status": "ok",
@@ -13699,7 +14407,29 @@
       "fallback": "https://twitter.com/koyomisiobu/status/2115055783184580734/video/1",
       "content_type": "video/mp4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2115055406620000256/vid/avc1/640x360/EtdmR4LYGGe_AI52.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2115055406620000256/img/jbHIi6ssBwYrta4M.jpg",
+          "fallback": "https://twitter.com/koyomisiobu/status/2115055783184580734/video/1",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "2115055406620000256"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2115055406645223424/vid/avc1/640x360/1jy2LJfEcwgi5ZWD.mp4?tag=14",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2115055406645223424/img/xxdYWDjqt1dmD-R_.jpg",
+          "fallback": "https://twitter.com/koyomisiobu/status/2115055783184580734/video/2",
+          "content_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "media_id": "2115055406645223424"
+        }
+      ]
     },
     "2115076542598713714": {
       "status": "ok",
@@ -13870,7 +14600,29 @@
       "fallback": "https://twitter.com/pigeon_pippiyo/status/2117203532466298981/video/1",
       "content_type": "video/mp4",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/amplify_video/2117203494826557440/vid/avc1/640x360/4gxj8Flq-SVKym8A.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117203494826557440/img/eavYbFOYJ2q9kwKV.jpg",
+          "fallback": "https://twitter.com/pigeon_pippiyo/status/2117203532466298981/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2117203494826557440"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/amplify_video/2117203494872694784/vid/avc1/640x360/eRK9f4DvtwC7XRmk.mp4?tag=29",
+          "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2117203494872694784/img/usI88GdnpdBrULHm.jpg",
+          "fallback": "https://twitter.com/pigeon_pippiyo/status/2117203532466298981/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "2117203494872694784"
+        }
+      ]
     },
     "2117237107538444747": {
       "status": "ok",
