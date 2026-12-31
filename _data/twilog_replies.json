@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "fxtwitter replying_to_status / id redirect",
-  "fetched_at": "2026-12-30T22:50:00+09:00",
+  "fetched_at": "2026-12-31T12:11:49+09:00",
   "posts": {
     "2127481682358128745": {
       "time": "2026-12-01T04:15:34",
@@ -1958,7 +1958,7 @@
       "author": "tibesunasabu",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -2008,7 +2008,7 @@
       "author": "rauszero",
       "self": true,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -2688,7 +2688,7 @@
       "author": "pourlesjolies",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -2858,7 +2858,7 @@
       "author": "neguse",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -3268,7 +3268,7 @@
       "author": "omarfx_com",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -3967,8 +3967,8 @@
       "time": "2026-12-15T21:48:03",
       "author": "rauszero",
       "self": true,
-      "status": "not_found",
-      "reason": "not_found",
+      "status": "ok",
+      "reason": "",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4137,18 +4137,18 @@
       "time": "2026-12-16T19:09:36",
       "author": "rauszero",
       "self": true,
-      "status": "not_found",
-      "reason": "not_found",
-      "reply_to": "",
-      "reply_to_status": "",
-      "reply_to_date": ""
+      "status": "ok",
+      "reason": "",
+      "reply_to": "rauszero",
+      "reply_to_status": "2133141690152304809",
+      "reply_to_date": "2026年12月16日"
     },
     "2133142891996569960": {
       "time": "2026-12-16T19:11:11",
       "author": "rauszero",
       "self": true,
-      "status": "not_found",
-      "reason": "not_found",
+      "status": "ok",
+      "reason": "",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4177,8 +4177,8 @@
       "time": "2026-12-16T19:38:51",
       "author": "rauszero",
       "self": true,
-      "status": "not_found",
-      "reason": "not_found",
+      "status": "ok",
+      "reason": "",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4187,8 +4187,8 @@
       "time": "2026-12-16T19:53:44",
       "author": "rauszero",
       "self": true,
-      "status": "not_found",
-      "reason": "not_found",
+      "status": "ok",
+      "reason": "",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4428,7 +4428,7 @@
       "author": "usui_sachiyo_",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -4928,7 +4928,7 @@
       "author": "CHAINSAWMAN_PR",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -6033,7 +6033,7 @@
       "author": "Shawn6340819",
       "self": false,
       "status": "not_found",
-      "reason": "not_found",
+      "reason": "NOT_FOUND",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
@@ -6202,8 +6202,8 @@
       "time": "2026-12-27T15:51:12",
       "author": "yakitori_yun",
       "self": false,
-      "status": "not_found",
-      "reason": "not_found",
+      "status": "ok",
+      "reason": "",
       "reply_to": "",
       "reply_to_status": "",
       "reply_to_date": ""
