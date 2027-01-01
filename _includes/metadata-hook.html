@@ -1,8 +1,8 @@
 {% comment %}
   Chirpy 7.6.0 leaves this hook empty at the end of head.html.
-  The shipped script stores light/dark/system on data-bs-theme, while this
-  site's CSS still switches with data-mode. Keep the two attributes in sync
-  and turn the dropdown into an immediate light/dark button.
+  Colors come only from html[data-bs-theme], which the early script and
+  theme.min.js already share with Bootstrap. data-mode is the explicit
+  light/dark choice (absent in system mode) and only drives the toggle icon.
 {% endcomment %}
 <style>
   #mode-toggle + .dropdown-menu { display: none !important; }
