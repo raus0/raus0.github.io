@@ -36,8 +36,66 @@
   meta.setAttribute('name', 'theme-color');
   meta.setAttribute('content', color);
   document.head.appendChild(meta);
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () {
+      document.documentElement.classList.add('motion-ready');
+    });
+  });
 })();
 </script>
+<style id="theme-boot">
+  @font-face {
+    font-family: "Source Sans Pro Fallback";
+    src: local("Arial");
+    size-adjust: 93.75%;
+    ascent-override: 102%;
+    descent-override: 27%;
+    line-gap-override: 0%;
+  }
+  html { background: #ffffff; color-scheme: light; }
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: #34343c;
+    font-family: "Source Sans Pro", "Source Sans Pro Fallback", sans-serif;
+  }
+  #sidebar { background: #f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-mode]),
+    html[data-mode="dark"] { background: #161923; color-scheme: dark; }
+    html:not([data-mode]) body,
+    html[data-mode="dark"] body { background: #161923; color: #afb0b1; }
+    html:not([data-mode]) #sidebar,
+    html[data-mode="dark"] #sidebar { background: radial-gradient(circle, #000000 0%, #161923 100%); }
+  }
+  html[data-mode="light"] { background: #ffffff; color-scheme: light; }
+  html[data-mode="light"] body { background: #ffffff; color: #34343c; }
+  html[data-mode="light"] #sidebar { background: #f6f8fa; }
+  html[data-mode="dark"] { background: #161923; color-scheme: dark; }
+  html[data-mode="dark"] body { background: #161923; color: #afb0b1; }
+  html[data-mode="dark"] #sidebar { background: radial-gradient(circle, #000000 0%, #161923 100%); }
+  #sidebar { position: fixed; top: 0; left: 0; height: 100%; z-index: 99; }
+  #avatar { display: block; overflow: hidden; }
+  #avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (min-width: 850px) {
+    html { overflow-y: scroll; }
+    #sidebar { width: 260px; transform: none; }
+    #main-wrapper { margin-left: 260px; }
+    #avatar { width: 7rem; height: 7rem; }
+  }
+  @media (min-width: 1650px) {
+    #sidebar { width: 300px; }
+    #main-wrapper { margin-left: 300px; }
+  }
+  @media (max-width: 849px) {
+    #sidebar { width: 260px; transform: translateX(-260px); }
+    #main-wrapper { margin-left: 0; }
+    #avatar { width: 5rem; height: 5rem; }
+  }
+  @media (max-width: 576px) {
+    #avatar { width: 5rem; height: 5rem; }
+  }
+</style>
 <link rel="icon" type="image/png" sizes="32x32" href="{{ favicon_path }}/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="{{ favicon_path }}/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="96x96" href="{{ favicon_path }}/raus0.png">
