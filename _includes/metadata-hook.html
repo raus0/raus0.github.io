@@ -64,19 +64,35 @@
     }
   }
 
-  function applyExplicit(mode) {
+  var switchToken = 0;
+
+  function withoutThemeTransition(fn) {
     var root = document.documentElement;
-    root.setAttribute('data-mode', mode);
-    root.setAttribute('data-bs-theme', mode);
-    root.setAttribute('data-theme-persisted', '');
-    try { localStorage.setItem('theme', mode); } catch (e) {}
-    if (window.Theme && typeof Theme.update === 'function') {
-      try { Theme.update(mode); } catch (e) {}
-    }
-    root.setAttribute('data-mode', mode);
-    root.setAttribute('data-bs-theme', mode);
-    applyChrome(mode);
-    syncButton();
+    var token = ++switchToken;
+    root.classList.add('theme-switching');
+    fn();
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        if (token === switchToken) root.classList.remove('theme-switching');
+      });
+    });
+  }
+
+  function applyExplicit(mode) {
+    withoutThemeTransition(function () {
+      var root = document.documentElement;
+      root.setAttribute('data-mode', mode);
+      root.setAttribute('data-bs-theme', mode);
+      root.setAttribute('data-theme-persisted', '');
+      try { localStorage.setItem('theme', mode); } catch (e) {}
+      if (window.Theme && typeof Theme.update === 'function') {
+        try { Theme.update(mode); } catch (e) {}
+      }
+      root.setAttribute('data-mode', mode);
+      root.setAttribute('data-bs-theme', mode);
+      applyChrome(mode);
+      syncButton();
+    });
   }
 
   function boot() {
@@ -107,8 +123,10 @@
       media.__themeChromeBound = true;
       media.addEventListener('change', function () {
         if (explicitMode()) return;
-        applyChrome(systemMode());
-        syncButton();
+        withoutThemeTransition(function () {
+          applyChrome(systemMode());
+          syncButton();
+        });
       });
     }
   }

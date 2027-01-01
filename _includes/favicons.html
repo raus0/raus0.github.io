@@ -27,6 +27,8 @@
     root.setAttribute('data-mode', saved);
   }
   var mode = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  /* Stop color transitions until the saved theme has painted once. */
+  root.classList.add('theme-booting');
   var color = mode === 'dark' ? '#161923' : '#ffffff';
   var nodes = document.getElementsByName('theme-color');
   for (var i = nodes.length - 1; i >= 0; i--) {
@@ -36,11 +38,19 @@
   meta.setAttribute('name', 'theme-color');
   meta.setAttribute('content', color);
   document.head.appendChild(meta);
-  requestAnimationFrame(function () {
+  function settleThemeMotion() {
     requestAnimationFrame(function () {
-      document.documentElement.classList.add('motion-ready');
+      requestAnimationFrame(function () {
+        root.classList.remove('theme-booting');
+        root.classList.add('motion-ready');
+      });
     });
-  });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', settleThemeMotion);
+  } else {
+    settleThemeMotion();
+  }
 })();
 </script>
 <style id="theme-boot">
@@ -94,6 +104,109 @@
   }
   @media (max-width: 576px) {
     #avatar { width: 5rem; height: 5rem; }
+  }
+
+  /* Theme surfaces share one paint. Card background used to ease for 0.35s
+     after the body had already snapped, which showed white page + dark cards. */
+  html.theme-booting,
+  html.theme-booting *,
+  html.theme-booting *::before,
+  html.theme-booting *::after,
+  html.theme-switching,
+  html.theme-switching *,
+  html.theme-switching *::before,
+  html.theme-switching *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .post-preview { transition: none !important; }
+
+  html {
+    --main-bg: #ffffff !important;
+    --text-color: #34343c !important;
+    --heading-color: #2a2a2a !important;
+    --text-muted-color: #757575 !important;
+    --post-list-text-color: dimgray !important;
+    --card-bg: #ffffff !important;
+    --card-hovor-bg: #e2e2e2 !important;
+    --card-shadow: rgb(104, 104, 104, 0.05) 0 2px 6px 0, rgba(211, 209, 209, 0.15) 0 0 0 1px !important;
+    --sidebar-bg: #f6f8fa !important;
+    --sidebar-hover-bg: rgba(223, 233, 241, 0.64) !important;
+    --sidebar-active-color: #1d1d1d !important;
+    --sidebar-muted-color: #545454 !important;
+    --sidebar-btn-bg: #ffffff !important;
+    --sidebar-btn-color: #8e8e8e !important;
+    --button-bg: #ffffff !important;
+    --btn-border-color: #e9ecef !important;
+    --btn-paginator-hover-color: #f6f8fa !important;
+    --btn-patinator-text-color: #555555 !important;
+    --search-border-color: rgb(240, 240, 240) !important;
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-mode]),
+    html[data-mode="dark"] {
+      --main-bg: rgb(22, 25, 35) !important;
+      --text-color: rgb(175, 176, 177) !important;
+      --heading-color: #cccccc !important;
+      --text-muted-color: #868686 !important;
+      --post-list-text-color: rgb(175, 176, 177) !important;
+      --card-bg: #252832 !important;
+      --card-hovor-bg: #464d51 !important;
+      --card-shadow: rgb(21, 21, 21, 0.72) 0 6px 18px 0, rgb(137, 135, 135, 0.24) 0 0 0 1px !important;
+      --sidebar-bg: radial-gradient(circle, #000000 0%, #161923 100%) !important;
+      --sidebar-hover-bg: #262626 !important;
+      --sidebar-active-color: rgba(255, 255, 255, 0.95) !important;
+      --sidebar-muted-color: #868686 !important;
+      --sidebar-btn-bg: #232328 !important;
+      --sidebar-btn-color: #787878 !important;
+      --button-bg: #161923 !important;
+      --btn-border-color: #2e2f31 !important;
+      --btn-paginator-hover-color: #2e2e2e !important;
+      --btn-patinator-text-color: rgb(175, 176, 177) !important;
+      --search-border-color: rgb(55, 55, 55) !important;
+    }
+  }
+  html[data-mode="light"] {
+    --main-bg: #ffffff !important;
+    --text-color: #34343c !important;
+    --heading-color: #2a2a2a !important;
+    --text-muted-color: #757575 !important;
+    --post-list-text-color: dimgray !important;
+    --card-bg: #ffffff !important;
+    --card-hovor-bg: #e2e2e2 !important;
+    --card-shadow: rgb(104, 104, 104, 0.05) 0 2px 6px 0, rgba(211, 209, 209, 0.15) 0 0 0 1px !important;
+    --sidebar-bg: #f6f8fa !important;
+    --sidebar-hover-bg: rgba(223, 233, 241, 0.64) !important;
+    --sidebar-active-color: #1d1d1d !important;
+    --sidebar-muted-color: #545454 !important;
+    --sidebar-btn-bg: #ffffff !important;
+    --sidebar-btn-color: #8e8e8e !important;
+    --button-bg: #ffffff !important;
+    --btn-border-color: #e9ecef !important;
+    --btn-paginator-hover-color: #f6f8fa !important;
+    --btn-patinator-text-color: #555555 !important;
+    --search-border-color: rgb(240, 240, 240) !important;
+  }
+  html[data-mode="dark"] {
+    --main-bg: rgb(22, 25, 35) !important;
+    --text-color: rgb(175, 176, 177) !important;
+    --heading-color: #cccccc !important;
+    --text-muted-color: #868686 !important;
+    --post-list-text-color: rgb(175, 176, 177) !important;
+    --card-bg: #252832 !important;
+    --card-hovor-bg: #464d51 !important;
+    --card-shadow: rgb(21, 21, 21, 0.72) 0 6px 18px 0, rgb(137, 135, 135, 0.24) 0 0 0 1px !important;
+    --sidebar-bg: radial-gradient(circle, #000000 0%, #161923 100%) !important;
+    --sidebar-hover-bg: #262626 !important;
+    --sidebar-active-color: rgba(255, 255, 255, 0.95) !important;
+    --sidebar-muted-color: #868686 !important;
+    --sidebar-btn-bg: #232328 !important;
+    --sidebar-btn-color: #787878 !important;
+    --button-bg: #161923 !important;
+    --btn-border-color: #2e2f31 !important;
+    --btn-paginator-hover-color: #2e2e2e !important;
+    --btn-patinator-text-color: rgb(175, 176, 177) !important;
+    --search-border-color: rgb(55, 55, 55) !important;
   }
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="{{ favicon_path }}/favicon-32x32.png">
