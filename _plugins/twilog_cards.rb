@@ -1347,7 +1347,7 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   year = match ? "20#{match[1]}" : ""
   year_num = match ? 2000 + match[1].to_i : 0
   month_num = match ? match[2].to_i : 0
-  calendar = slug == "twilog2612"
+  calendar = true
   prev_y, prev_m = TwilogCards.shift_month(year_num, month_num, -1)
   next_y, next_m = TwilogCards.shift_month(year_num, month_num, 1)
   root_metrics = post.site.data["twilog_metrics"] || {}
@@ -1372,11 +1372,11 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     videos: videos,
     stats: stats,
     calendar: calendar,
-    lazy: calendar,
+    lazy: false,
     cal_year: year_num,
     cal_month: month_num,
-    cal_prev: calendar ? TwilogCards.month_post_url(post.site, prev_y, prev_m) : "",
-    cal_next: calendar ? TwilogCards.month_post_url(post.site, next_y, next_m) : ""
+    cal_prev: TwilogCards.month_post_url(post.site, prev_y, prev_m),
+    cal_next: TwilogCards.month_post_url(post.site, next_y, next_m)
   })
   begin
     counts = TwilogCards.verify!(raw, html, stats, slug)
