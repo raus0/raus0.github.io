@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require "date"
+
 # Turn Twilog monthly posts into timeline cards at build time.
 # The Markdown source is left untouched. Only slugs listed in
 # site config `twilog_cards.only` are converted.
@@ -43,9 +45,13 @@ module TwilogCards
           preamble.concat(buffer)
           buffer = []
         end
+        text = line.strip.sub(/\A####\s+/, "")
         date = {
-          "text" => line.strip.sub(/\A####\s+/, ""),
-          "iso" => format("%s-%s-%s", match[1], match[2], match[3])
+          "text" => text,
+          "iso" => format("%s-%s-%s", match[1], match[2], match[3]),
+          "day" => match[3].to_i,
+          "count" => match[5].to_i,
+          "id" => heading_id(text)
         }
         blocks << [:date, date]
         seen_date = true
@@ -75,6 +81,7 @@ module TwilogCards
     html = +""
     html << %(<link rel="stylesheet" href="#{escape_attr(options[:css])}">\n) if options[:css]
     html << %(<script src="#{escape_attr(options[:js])}" defer></script>\n) if options[:js]
+    html << calendar_html(blocks, options) if options[:calendar]
     html << %(<div class="twilog-timeline">\n)
     body = +""
     blocks.each do |block|
@@ -190,8 +197,175 @@ module TwilogCards
   end
 
   def render_date(date)
-    id = heading_id(date["text"])
+    id = date["id"] || heading_id(date["text"])
     %(<h4 id="#{escape_attr(id)}">#{escape(date["text"])}</h4>\n)
+  end
+
+  def timeline_img(src, alt, _lazy = nil)
+    # Chirpy's default layout runs refactor-content, which already adds
+    # loading="lazy" to every content image. Emitting it here duplicates it.
+    %(<img src="#{escape_attr(src)}" alt="#{escape_attr(alt)}">)
+  end
+
+  def shift_month(year, month, delta)
+    return [0, 0] if year < 2000 || month < 1
+
+    index = year * 12 + (month - 1) + delta
+    [index / 12, (index % 12) + 1]
+  end
+
+  def month_post_url(site, year, month)
+    return "" if year < 2000 || month < 1
+
+    slug = format("twilog%02d%02d", year % 100, month)
+    doc = site.posts.docs.find { |item| item.data["slug"].to_s == slug }
+    doc ? doc.url.to_s : ""
+  end
+
+  def calendar_nav(url, label, glyph)
+    if url.to_s.empty?
+      %(<span class="twilog-cal-nav is-disabled" aria-hidden="true">#{glyph}</span>)
+    else
+      %(<a class="twilog-cal-nav" href="#{escape_attr(url)}" aria-label="#{escape_attr(label)}">#{glyph}</a>)
+    end
+  end
+
+  def calendar_html(blocks, options)
+    year = options[:cal_year].to_i
+    month = options[:cal_month].to_i
+    return "" if year < 2000 || month < 1
+
+    days = {}
+    blocks.each do |block|
+      next unless block[0] == :date
+
+      date = block[1]
+      days[date["day"]] ||= date
+    end
+    offset = (Date.new(year, month, 1).wday + 6) % 7
+    last = Date.new(year, month, -1).day
+    label = format("%d年%d月", year, month)
+    cells = +""
+    [%w[月], %w[火], %w[水], %w[木], %w[金], %w[土 is-sat], %w[日 is-sun]].each do |name, kind|
+      cells << %(<span class="twilog-cal-wd#{kind ? " #{kind}" : ""}">#{name}</span>)
+    end
+    offset.times { cells << '<span class="twilog-cal-pad"></span>' }
+    (1..last).each do |day|
+      date = Date.new(year, month, day)
+      weekend = date.wday == 6 ? " is-sat" : (date.wday.zero? ? " is-sun" : "")
+      info = days[day]
+      if info
+        cells << %(<a class="twilog-cal-day#{weekend}" href="##{escape_attr(info["id"])}"><span class="twilog-cal-num">#{day}</span><small class="twilog-cal-count">#{info["count"].to_i}</small></a>)
+      else
+        cells << %(<span class="twilog-cal-day is-empty#{weekend}"><span class="twilog-cal-num">#{day}</span></span>)
+      end
+    end
+    prev = calendar_nav(options[:cal_prev], "前の月", "‹")
+    nxt = calendar_nav(options[:cal_next], "次の月", "›")
+    <<~HTML
+      <div class="twilog-cal-slot" data-twilog-cal-slot>
+        <button type="button" class="twilog-cal-open" data-twilog-cal-open aria-expanded="false">日付を選ぶ</button>
+        <nav class="twilog-cal" data-twilog-cal aria-label="#{escape_attr(label)}の日付">
+          <div class="twilog-cal-bar">#{prev}<span class="twilog-cal-title">#{escape(label)}</span>#{nxt}</div>
+          <div class="twilog-cal-grid">#{cells}</div>
+        </nav>
+      </div>
+      <button type="button" class="twilog-cal-fab" data-twilog-cal-open aria-expanded="false">日付</button>
+      <script>
+      (function () {
+        var slot = document.querySelector("[data-twilog-cal-slot]");
+        if (!slot || slot.getAttribute("data-ready") === "1") return;
+        slot.setAttribute("data-ready", "1");
+        var cal = slot.querySelector("[data-twilog-cal]");
+        var desktop = window.matchMedia("(min-width: 1200px)");
+        function buttons() {
+          return document.querySelectorAll("[data-twilog-cal-open]");
+        }
+        function place() {
+          var panel = document.getElementById("panel-wrapper");
+          if (desktop.matches && panel) {
+            cal.style.bottom = "";
+            cal.style.maxHeight = "";
+            if (cal.parentElement !== panel) panel.insertBefore(cal, panel.firstChild);
+            cal.classList.add("is-docked");
+            cal.classList.remove("is-open");
+            var toc = document.getElementById("toc-wrapper");
+            if (toc) toc.hidden = true;
+            buttons().forEach(function (button) { button.hidden = true; });
+          } else if (!cal.classList.contains("is-open")) {
+            if (cal.parentElement !== slot) slot.appendChild(cal);
+            cal.classList.remove("is-docked");
+            buttons().forEach(function (button) { button.hidden = false; });
+          }
+        }
+        function fitSheet() {
+          if (!cal.classList.contains("is-open")) return;
+          var vv = window.visualViewport;
+          var height = vv ? vv.height : window.innerHeight;
+          var offsetTop = vv ? vv.offsetTop : 0;
+          var hiddenBelow = window.innerHeight - (offsetTop + height);
+          if (hiddenBelow < 0) hiddenBelow = 0;
+          var bottomPx = 72 + hiddenBelow;
+          cal.style.bottom = bottomPx + "px";
+          var maxH = height - bottomPx - 12;
+          if (maxH < 180) maxH = 180;
+          cal.style.maxHeight = maxH + "px";
+        }
+        function setOpen(open) {
+          if (desktop.matches) return;
+          if (open) {
+            document.body.appendChild(cal);
+            cal.classList.add("is-open");
+            cal.classList.remove("is-docked");
+            var grid = cal.querySelector(".twilog-cal-grid");
+            if (grid) grid.scrollTop = 0;
+            fitSheet();
+          } else {
+            cal.classList.remove("is-open");
+            cal.style.bottom = "";
+            cal.style.maxHeight = "";
+            if (cal.parentElement !== slot) slot.appendChild(cal);
+          }
+          buttons().forEach(function (button) {
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+        }
+        document.addEventListener("click", function (event) {
+          var button = event.target.closest("[data-twilog-cal-open]");
+          if (!button) return;
+          event.preventDefault();
+          event.stopPropagation();
+          setOpen(!cal.classList.contains("is-open"));
+        }, true);
+        cal.addEventListener("click", function (event) {
+          var day = event.target.closest("a.twilog-cal-day");
+          if (!day) return;
+          event.preventDefault();
+          var id = decodeURIComponent(day.getAttribute("href").replace(/^#/, ""));
+          var heading = document.getElementById(id);
+          setOpen(false);
+          if (!heading) return;
+          var root = document.documentElement;
+          var previous = root.style.scrollBehavior;
+          root.style.scrollBehavior = "auto";
+          heading.scrollIntoView({ block: "start" });
+          root.style.scrollBehavior = previous;
+          if (history.replaceState) history.replaceState(null, "", "#" + id);
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") setOpen(false);
+        });
+        if (window.visualViewport) {
+          window.visualViewport.addEventListener("resize", fitSheet);
+          window.visualViewport.addEventListener("scroll", fitSheet);
+        }
+        window.addEventListener("resize", fitSheet);
+        if (typeof desktop.addEventListener === "function") desktop.addEventListener("change", place);
+        if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", place);
+        else place();
+      })();
+      </script>
+    HTML
   end
 
   def render_post(lines, time, date, options)
@@ -418,7 +592,7 @@ module TwilogCards
         end
         ctx[:shown_images][key] = true
         alt = match[1].empty? ? "画像" : match[1]
-        img = %(<img src="#{escape_attr(match[2])}" alt="#{escape_attr(alt)}">)
+        img = timeline_img(match[2], alt, ctx[:lazy])
         hit = matches[index]
         video = ctx[:pending_video]
         if multi && hit && !used[video_use_key(hit)]
@@ -497,7 +671,7 @@ module TwilogCards
       next if ctx[:emitted][key]
 
       ctx[:emitted][key] = true
-      html << render_link_card(record, ctx[:stats])
+      html << render_link_card(record, ctx)
     end
     ctx[:pending_links] = []
     html
@@ -568,14 +742,14 @@ module TwilogCards
     Array(record["images"]).each do |src|
       next if src.to_s.empty?
 
-      media << %(<img src="#{escape_attr(src)}" alt="画像">)
+      media << timeline_img(src, "画像", ctx[:lazy])
       stats[:added_images] += 1
       ctx[:card_images][image_key(src)] = true
     end
     video = record["video"]
     if video.is_a?(Hash) && !video["thumbnail"].to_s.empty?
       thumb = video["thumbnail"].to_s
-      img = %(<img src="#{escape_attr(thumb)}" alt="動画">)
+      img = timeline_img(thumb, "動画", ctx[:lazy])
       media << video_control(video["url"].to_s, img, ctx, thumb)
       stats[:added_images] += 1
       ctx[:card_images][image_key(thumb)] = true
@@ -604,7 +778,7 @@ module TwilogCards
     html = +%(<figure class="twilog-embed">\n)
     unless hide_thumb || record["thumbnail"].to_s.empty?
       html << %(<a href="#{escape_attr(url)}">)
-      html << %(<img src="#{escape_attr(record["thumbnail"])}" alt="#{escape_attr(title.empty? ? "YouTube" : title)}">)
+      html << timeline_img(record["thumbnail"], title.empty? ? "YouTube" : title, ctx[:lazy])
       html << "</a>\n"
       stats[:added_images] += 1
       stats[:added_links] += 1
@@ -617,13 +791,14 @@ module TwilogCards
     html
   end
 
-  def render_link_card(record, stats)
+  def render_link_card(record, ctx)
+    stats = ctx[:stats]
     title = record["title"].to_s
     url = record["url"]
     thumb = record["thumbnail"].to_s
     html = +%(<figure class="twilog-embed">\n)
     unless thumb.empty?
-      html << %(<a href="#{escape_attr(url)}"><img src="#{escape_attr(thumb)}" alt="#{escape_attr(title)}"></a>\n)
+      html << %(<a href="#{escape_attr(url)}">#{timeline_img(thumb, title, ctx[:lazy])}</a>\n)
       stats[:added_images] += 1
       stats[:added_links] += 1
     end
@@ -986,7 +1161,8 @@ module TwilogCards
       metrics_note: options[:metrics_note].to_s,
       videos: options[:videos] || {},
       video_index: video_index(options[:videos] || {}),
-      post_id: options[:current_id].to_s
+      post_id: options[:current_id].to_s,
+      lazy: options[:lazy] ? true : false
     }
   end
 
@@ -1219,6 +1395,11 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   match = slug.match(/\Atwilog(\d{2})(\d{2})\z/)
   month_key = match ? "20#{match[1]}-#{match[2]}" : ""
   year = match ? "20#{match[1]}" : ""
+  year_num = match ? 2000 + match[1].to_i : 0
+  month_num = match ? match[2].to_i : 0
+  calendar = true
+  prev_y, prev_m = TwilogCards.shift_month(year_num, month_num, -1)
+  next_y, next_m = TwilogCards.shift_month(year_num, month_num, 1)
   root_metrics = post.site.data["twilog_metrics"] || {}
   note = if month_key == "2026-12"
            root_metrics["note"].to_s
@@ -1239,7 +1420,13 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
     metrics: metrics_tweets,
     metrics_note: note,
     videos: videos,
-    stats: stats
+    stats: stats,
+    calendar: calendar,
+    lazy: false,
+    cal_year: year_num,
+    cal_month: month_num,
+    cal_prev: TwilogCards.month_post_url(post.site, prev_y, prev_m),
+    cal_next: TwilogCards.month_post_url(post.site, next_y, next_m)
   })
   begin
     counts = TwilogCards.verify!(raw, html, stats, slug)
