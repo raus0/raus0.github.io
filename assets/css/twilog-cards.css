@@ -270,12 +270,12 @@ button.twilog-video {
   box-shadow: var(--card-shadow);
 }
 .twilog-cal {
-  background: var(--card-bg);
+  background: var(--main-bg);
   color: var(--text-color);
-  border: 1px solid var(--btn-border-color);
+  border: 0;
   border-radius: 1rem;
   padding: 0.75rem 0.7rem 0.85rem;
-  box-shadow: var(--card-shadow);
+  box-shadow: none;
 }
 .twilog-cal-bar {
   display: flex;
@@ -335,7 +335,7 @@ button.twilog-video {
   background: color-mix(in srgb, var(--text-color) 6%, transparent);
 }
 a.twilog-cal-day:hover {
-  background: color-mix(in srgb, var(--link-color) 18%, var(--card-bg));
+  background: color-mix(in srgb, var(--link-color) 18%, var(--main-bg));
 }
 .twilog-cal-day.is-empty {
   background: transparent;
@@ -361,14 +361,28 @@ a.twilog-cal-day:hover {
 @media (max-width: 1199.98px) {
   .twilog-cal { display: none; }
   .twilog-cal.is-open {
-    display: block;
+    display: flex;
+    flex-direction: column;
     position: fixed;
     z-index: 40;
     left: 0.75rem;
     right: 0.75rem;
-    bottom: 4.6rem;
-    max-height: min(70vh, 34rem);
-    overflow: auto;
+    bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
+    max-height: calc(100vh - 8rem);
+    max-height: calc(100dvh - 8rem - env(safe-area-inset-bottom, 0px));
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--text-color) 16%, transparent);
+  }
+  .twilog-cal.is-open .twilog-cal-bar {
+    flex: 0 0 auto;
+  }
+  .twilog-cal.is-open .twilog-cal-grid {
+    overflow-y: auto;
+    min-height: 0;
+    flex: 1 1 auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.35rem;
   }
 }
 @media (min-width: 1200px) {

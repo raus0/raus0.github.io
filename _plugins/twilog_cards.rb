@@ -277,39 +277,89 @@ module TwilogCards
         if (!slot || slot.getAttribute("data-ready") === "1") return;
         slot.setAttribute("data-ready", "1");
         var cal = slot.querySelector("[data-twilog-cal]");
-        var buttons = document.querySelectorAll("[data-twilog-cal-open]");
         var desktop = window.matchMedia("(min-width: 1200px)");
+        function buttons() {
+          return document.querySelectorAll("[data-twilog-cal-open]");
+        }
         function place() {
           var panel = document.getElementById("panel-wrapper");
           if (desktop.matches && panel) {
+            cal.style.bottom = "";
+            cal.style.maxHeight = "";
             if (cal.parentElement !== panel) panel.insertBefore(cal, panel.firstChild);
             cal.classList.add("is-docked");
             cal.classList.remove("is-open");
             var toc = document.getElementById("toc-wrapper");
             if (toc) toc.hidden = true;
-            buttons.forEach(function (button) { button.hidden = true; });
-          } else {
+            buttons().forEach(function (button) { button.hidden = true; });
+          } else if (!cal.classList.contains("is-open")) {
             if (cal.parentElement !== slot) slot.appendChild(cal);
             cal.classList.remove("is-docked");
-            buttons.forEach(function (button) { button.hidden = false; });
+            buttons().forEach(function (button) { button.hidden = false; });
           }
+        }
+        function fitSheet() {
+          if (!cal.classList.contains("is-open")) return;
+          var vv = window.visualViewport;
+          var height = vv ? vv.height : window.innerHeight;
+          var offsetTop = vv ? vv.offsetTop : 0;
+          var hiddenBelow = window.innerHeight - (offsetTop + height);
+          if (hiddenBelow < 0) hiddenBelow = 0;
+          var bottomPx = 72 + hiddenBelow;
+          cal.style.bottom = bottomPx + "px";
+          var maxH = height - bottomPx - 12;
+          if (maxH < 180) maxH = 180;
+          cal.style.maxHeight = maxH + "px";
         }
         function setOpen(open) {
           if (desktop.matches) return;
-          cal.classList.toggle("is-open", open);
-          buttons.forEach(function (button) {
+          if (open) {
+            document.body.appendChild(cal);
+            cal.classList.add("is-open");
+            cal.classList.remove("is-docked");
+            var grid = cal.querySelector(".twilog-cal-grid");
+            if (grid) grid.scrollTop = 0;
+            fitSheet();
+          } else {
+            cal.classList.remove("is-open");
+            cal.style.bottom = "";
+            cal.style.maxHeight = "";
+            if (cal.parentElement !== slot) slot.appendChild(cal);
+          }
+          buttons().forEach(function (button) {
             button.setAttribute("aria-expanded", open ? "true" : "false");
           });
         }
-        buttons.forEach(function (button) {
-          button.addEventListener("click", function () { setOpen(!cal.classList.contains("is-open")); });
-        });
+        document.addEventListener("click", function (event) {
+          var button = event.target.closest("[data-twilog-cal-open]");
+          if (!button) return;
+          event.preventDefault();
+          event.stopPropagation();
+          setOpen(!cal.classList.contains("is-open"));
+        }, true);
         cal.addEventListener("click", function (event) {
-          if (event.target.closest("a.twilog-cal-day")) setOpen(false);
+          var day = event.target.closest("a.twilog-cal-day");
+          if (!day) return;
+          event.preventDefault();
+          var id = decodeURIComponent(day.getAttribute("href").replace(/^#/, ""));
+          var heading = document.getElementById(id);
+          setOpen(false);
+          if (!heading) return;
+          var root = document.documentElement;
+          var previous = root.style.scrollBehavior;
+          root.style.scrollBehavior = "auto";
+          heading.scrollIntoView({ block: "start" });
+          root.style.scrollBehavior = previous;
+          if (history.replaceState) history.replaceState(null, "", "#" + id);
         });
         document.addEventListener("keydown", function (event) {
           if (event.key === "Escape") setOpen(false);
         });
+        if (window.visualViewport) {
+          window.visualViewport.addEventListener("resize", fitSheet);
+          window.visualViewport.addEventListener("scroll", fitSheet);
+        }
+        window.addEventListener("resize", fitSheet);
         if (typeof desktop.addEventListener === "function") desktop.addEventListener("change", place);
         if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", place);
         else place();
