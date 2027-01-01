@@ -1,5 +1,23 @@
 /* The common styles */
 
+@font-face {
+  font-family: 'Source Sans Pro Fallback';
+  src: local('Arial');
+  size-adjust: 93.75%;
+  ascent-override: 102%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Lato Fallback';
+  src: local('Arial');
+  size-adjust: 97.4%;
+  ascent-override: 96%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
 html {
   font-size: 12px;
   @media (prefers-color-scheme: light) {
@@ -71,7 +89,8 @@ a {
 img {
   max-width: 100%;
   height: auto;
-  transition: all 0.35s ease-in-out;
+  /* Size must not animate. `all` made late-loading images slide the page. */
+  transition: filter 0.35s ease-in-out;
 
   .blur & {
     $blur: 20px;
@@ -763,7 +782,9 @@ $btn-mb: 0.5rem;
 
   .site-subtitle {
     font-size: 95%;
-    font-style: normal;
+    /* Chirpy adds .fst-italic, which is `font-style: italic !important`. */
+    font-style: normal !important;
+    font-synthesis: none;
     color: var(--site-subtitle-color);
     margin-top: 0.25rem;
     margin-left: 10%;
@@ -1376,6 +1397,18 @@ search {
 }
 
 /* max-width: 849px */
+
+/* The off-canvas slide is for the menu button, not the first paint. */
+@media all and (max-width: 849px) {
+  html:not(.motion-ready) {
+    #sidebar,
+    #main-wrapper,
+    #topbar-wrapper,
+    footer {
+      transition: none;
+    }
+  }
+}
 
 /* Sidebar is visible */
 @media all and (min-width: 850px) {

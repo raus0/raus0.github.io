@@ -97,13 +97,25 @@
   .page-item {
     .page-link {
       color: var(--btn-patinator-text-color);
-      padding: 0 0.6rem;
-      display: -webkit-box;
-      -webkit-box-pack: center;
-      -webkit-box-align: center;
-      border-radius: 0.5rem;
-      border: 0;
-      background-color: inherit;
+      width: 2.5rem;
+      height: 2.5rem;
+      min-width: 2.5rem;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      line-height: 1;
+      border-radius: 50%;
+      border: 1px solid var(--btn-border-color);
+      background-color: var(--button-bg);
+    }
+
+    &:first-child,
+    &:last-child {
+      .page-link {
+        border-radius: 50%;
+      }
     }
 
     &.active {
