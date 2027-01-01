@@ -6,27 +6,23 @@
 @import 'colors/syntax-dark';
 
 html {
+  &[data-bs-theme='light'] {
+    @include light-syntax;
+  }
+
+  &[data-bs-theme='dark'] {
+    @include dark-syntax;
+  }
+
   @media (prefers-color-scheme: light) {
-
-    &:not([data-mode]),
-    &[data-mode='light'] {
+    &:not([data-bs-theme]) {
       @include light-syntax;
-    }
-
-    &[data-mode='dark'] {
-      @include dark-syntax;
     }
   }
 
   @media (prefers-color-scheme: dark) {
-
-    &:not([data-mode]),
-    &[data-mode='dark'] {
+    &:not([data-bs-theme]) {
       @include dark-syntax;
-    }
-
-    &[data-mode='light'] {
-      @include light-syntax;
     }
   }
 }

@@ -109,4 +109,11 @@
   --timeline-color: rgba(0, 0, 0, 0.075);
   --timeline-node-bg: #c2c6cc;
   --timeline-year-dot-color: #ffffff;
+
+  color-scheme: light;
+  background-color: var(--main-bg);
+  color: var(--text-color);
+  --bs-body-bg: var(--main-bg);
+  --bs-body-color: var(--text-color);
+  --bs-heading-color: var(--heading-color);
 } /* light-scheme */

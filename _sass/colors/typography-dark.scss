@@ -137,6 +137,11 @@
   }
 
   color-scheme: dark;
+  background-color: var(--main-bg);
+  color: var(--text-color);
+  --bs-body-bg: var(--main-bg);
+  --bs-body-color: var(--text-color);
+  --bs-heading-color: var(--heading-color);
 
   /* stylelint-disable-next-line selector-id-pattern */
   #disqus_thread {

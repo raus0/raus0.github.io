@@ -20,27 +20,26 @@
 
 html {
   font-size: 12px;
+
+  /* One switch: Bootstrap, theme.min.js, and this palette all read data-bs-theme.
+     The attribute is set before any stylesheet, so the first paint is already final. */
+  &[data-bs-theme='light'] {
+    @include light-scheme;
+  }
+
+  &[data-bs-theme='dark'] {
+    @include dark-scheme;
+  }
+
   @media (prefers-color-scheme: light) {
-
-    &:not([data-mode]),
-    &[data-mode='light'] {
+    &:not([data-bs-theme]) {
       @include light-scheme;
-    }
-
-    &[data-mode='dark'] {
-      @include dark-scheme;
     }
   }
 
   @media (prefers-color-scheme: dark) {
-
-    &:not([data-mode]),
-    &[data-mode='dark'] {
+    &:not([data-bs-theme]) {
       @include dark-scheme;
-    }
-
-    &[data-mode='light'] {
-      @include light-scheme;
     }
   }
 }
