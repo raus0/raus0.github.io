@@ -53,3 +53,42 @@
     true
   );
 })();
+
+(function () {
+  if (window.__twilogHash) return;
+  window.__twilogHash = true;
+  var userMoved = false;
+  function note() { userMoved = true; }
+  window.addEventListener("wheel", note, { passive: true });
+  window.addEventListener("touchmove", note, { passive: true });
+  window.addEventListener("keydown", function (event) {
+    if (event.key === "ArrowDown" || event.key === "ArrowUp" || event.key === "PageDown" || event.key === "PageUp" || event.key === " ") note();
+  });
+
+  function revealHash() {
+    if (userMoved) return;
+    var raw = (location.hash || "").replace(/^#/, "");
+    if (!raw) return;
+    var id = raw;
+    try { id = decodeURIComponent(raw); } catch (e) {}
+    var heading = document.getElementById(id) || document.getElementById(raw);
+    if (!heading) return;
+    var root = document.documentElement;
+    var previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    heading.scrollIntoView({ block: "start" });
+    root.style.scrollBehavior = previous;
+  }
+
+  function arm() {
+    revealHash();
+    setTimeout(revealHash, 250);
+    setTimeout(revealHash, 900);
+  }
+  window.addEventListener("hashchange", function () {
+    userMoved = false;
+    revealHash();
+  });
+  if (document.readyState === "complete") arm();
+  else window.addEventListener("load", arm);
+})();
