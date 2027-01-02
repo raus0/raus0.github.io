@@ -57,38 +57,100 @@
 (function () {
   if (window.__twilogHash) return;
   window.__twilogHash = true;
-  var userMoved = false;
-  function note() { userMoved = true; }
-  window.addEventListener("wheel", note, { passive: true });
-  window.addEventListener("touchmove", note, { passive: true });
-  window.addEventListener("keydown", function (event) {
-    if (event.key === "ArrowDown" || event.key === "ArrowUp" || event.key === "PageDown" || event.key === "PageUp" || event.key === " ") note();
-  });
 
-  function revealHash() {
-    if (userMoved) return;
+  var tracking = false;
+  var stopped = false;
+  var touchArmed = false;
+  var observer = null;
+  var capTimer = 0;
+
+  function fragmentId() {
     var raw = (location.hash || "").replace(/^#/, "");
-    if (!raw) return;
-    var id = raw;
-    try { id = decodeURIComponent(raw); } catch (e) {}
-    var heading = document.getElementById(id) || document.getElementById(raw);
-    if (!heading) return;
-    var root = document.documentElement;
-    var previous = root.style.scrollBehavior;
-    root.style.scrollBehavior = "auto";
-    heading.scrollIntoView({ block: "start" });
-    root.style.scrollBehavior = previous;
+    if (!raw) return "";
+    try { return decodeURIComponent(raw); } catch (e) { return raw; }
+  }
+
+  function headingEl() {
+    var id = fragmentId();
+    if (!id) return null;
+    return document.getElementById(id);
+  }
+
+  function selectDay(id) {
+    var days = document.querySelectorAll("a.twilog-cal-day");
+    days.forEach(function (day) {
+      var href = (day.getAttribute("href") || "").replace(/^#/, "");
+      var target = href;
+      try { target = decodeURIComponent(href); } catch (e) {}
+      var on = !!id && (target === id || href === id);
+      day.classList.toggle("is-selected", on);
+      if (on) day.setAttribute("aria-current", "date");
+      else day.removeAttribute("aria-current");
+    });
+  }
+
+  function align() {
+    if (stopped) return;
+    var node = headingEl();
+    if (!node) return;
+    selectDay(node.id);
+    var gap = parseFloat(getComputedStyle(node).scrollMarginTop);
+    if (!isFinite(gap)) gap = 0;
+    var top = node.getBoundingClientRect().top;
+    if (Math.abs(top - gap) <= 2) return;
+    var y = top + window.scrollY - gap;
+    if (y < 0) y = 0;
+    window.scrollTo({ top: y, left: 0, behavior: "auto" });
+  }
+
+  function stop() {
+    stopped = true;
+    tracking = false;
+    if (observer) observer.disconnect();
+    observer = null;
+    if (capTimer) clearTimeout(capTimer);
+    capTimer = 0;
+    document.documentElement.style.scrollBehavior = "";
   }
 
   function arm() {
-    revealHash();
-    setTimeout(revealHash, 250);
-    setTimeout(revealHash, 900);
+    if (!headingEl()) return;
+    stopped = false;
+    tracking = true;
+    touchArmed = false;
+    document.documentElement.style.scrollBehavior = "auto";
+    align();
+    var root = document.querySelector(".twilog-timeline") || document.body;
+    if (observer) observer.disconnect();
+    if (window.ResizeObserver) {
+      observer = new ResizeObserver(function () { align(); });
+      observer.observe(root);
+    }
+    root.querySelectorAll("img").forEach(function (img) {
+      if (img.complete || img.getAttribute("data-twilog-wait") === "1") return;
+      img.setAttribute("data-twilog-wait", "1");
+      img.addEventListener("load", align);
+      img.addEventListener("error", align);
+    });
+    if (capTimer) clearTimeout(capTimer);
+    capTimer = setTimeout(stop, 15000);
   }
-  window.addEventListener("hashchange", function () {
-    userMoved = false;
-    revealHash();
+
+  window.addEventListener("touchstart", function () { touchArmed = true; }, { passive: true });
+  window.addEventListener("touchmove", function () { if (touchArmed && tracking) stop(); }, { passive: true });
+  window.addEventListener("wheel", function () { if (tracking) stop(); }, { passive: true });
+  window.addEventListener("keydown", function (event) {
+    if (!tracking) return;
+    if (event.key === "ArrowDown" || event.key === "ArrowUp" || event.key === "PageDown" || event.key === "PageUp" || event.key === "Home" || event.key === "End" || event.key === " ") stop();
   });
-  if (document.readyState === "complete") arm();
-  else window.addEventListener("load", arm);
+  document.addEventListener("click", function (event) {
+    if (event.target.closest("[data-twilog-cal-open]")) setTimeout(function () { selectDay(fragmentId()); }, 0);
+  }, true);
+
+  window.addEventListener("hashchange", arm);
+  window.addEventListener("pageshow", arm);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", arm);
+  else arm();
+  window.addEventListener("load", function () { if (!stopped) align(); });
 })();
+
