@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "fxtwitter public media lookup",
-  "fetched_at": "2026-12-31T17:36:09+09:00",
+  "fetched_at": "2027-01-02T13:46:30+09:00",
   "note": "動画ファイルのURLはXのCDN（video.twimg.com）が返す参照です。今回確認したURLに署名の有効期限は無く、CDNの cache-control は max-age=604800（7日）でした。X側が無効化すると再生できなくなります。再生できない場合は投稿へのリンクを残します。 1投稿に複数の動画がある場合は videos に各 mp4、サムネイル、video/1、video/2… を保存する。取得できなかった動画のURLは作っていない。",
   "tweets": {
     "1710897687971721503": {
@@ -15298,6 +15298,3567 @@
       "mp4": "https://video.twimg.com/ext_tw_video/968053008444538880/pu/vid/640x360/z64pu24aGWAfXv4l.mp4",
       "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/968053008444538880/pu/img/CzshLyeMFnBVQMxd.jpg",
       "fallback": "https://twitter.com/MH_official_JP/status/968055305811578880/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1182562300193959937": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1182562198041714689/pu/vid/1152x720/WkO6HW6XPva-T-xM.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1182562198041714689/pu/img/oPHTkrKlSv_qUSgt.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1182562300193959937/video/1",
+      "content_type": "video/mp4",
+      "width": 1152,
+      "height": 720
+    },
+    "1182579948881510400": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1182579895777366016/pu/vid/1080x720/8APSMFDsGmFA-Tph.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1182579895777366016/pu/img/CbiHn3rC4KeDyNdr.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1182579948881510400/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 720
+    },
+    "1182581593249943553": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1182581536618450945/pu/vid/1016x712/DA4L4xjCsF-BzEtJ.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1182581536618450945/pu/img/-sUlSUIL2EMLzBIP.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1182581593249943553/video/1",
+      "content_type": "video/mp4",
+      "width": 1016,
+      "height": 712
+    },
+    "1185500919791640576": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1185500858055708672/pu/vid/1152x720/UysCrzSY9lF3h5if.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1185500858055708672/pu/img/_oM4P8UZ4wfAuqkV.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1185500919791640576/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 800
+    },
+    "1185576774802915328": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1185576595378995200/pu/vid/1152x720/zcKmkVIaEYBY8LwT.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1185576595378995200/pu/img/imGkvo5N3f8j21d1.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1185576774802915328/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 800
+    },
+    "1186153313609236481": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1193340719127302146": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1193182601776787456/pu/vid/720x1280/vBVQrSzKjcWswKqc.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1193182601776787456/pu/img/b90enSPLKy0zNuH0.jpg",
+      "fallback": "https://twitter.com/k_game_leo/status/1193340719127302146/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1193915132918685697": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1193914903339253760/pu/vid/1280x720/fS5pzGiX6MW667C-.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1193914903339253760/pu/img/RAHA5npIcN__TVG4.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1193915132918685697/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1195368214722514945": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1199195779660836864": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1199195692280844288/pu/vid/1152x720/8_UyFwTLV8MW3MCg.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1199195692280844288/pu/img/ALzlWiRbiSVsmQUV.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1199195779660836864/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 800
+    },
+    "1229359270224748544": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1162619272096432129/pu/vid/960x540/onJtcJrIL2b8ta16.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1162619272096432129/pu/img/5n2eeR_cLkK0iGr6.jpg",
+      "fallback": "https://twitter.com/natsume_aurlia/status/1229359270224748544/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 540
+    },
+    "1242753167734915072": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1242753134100754433/pu/vid/1280x720/sWLrsbfHEz-5ywMQ.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1242753134100754433/pu/img/WaPPXMI3HZdMX7cP.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1242753167734915072/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1244834473939595264": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1247529988372353026": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1252080858116153344": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1251888996080168961/pu/vid/1280x720/9JiNqKq7eij2a3y-.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1251888996080168961/pu/img/Zgwc5q3wS8lcSYED.jpg",
+      "fallback": "https://twitter.com/FLRSP_sgrsgr72/status/1252080858116153344/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1252960388569690113": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1248952240598953984/pu/vid/1280x720/YIQ5YW0G5UKIfTeJ.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1248952240598953984/pu/img/wOeXctqdDCSJiSOd.jpg",
+      "fallback": "https://twitter.com/kiwamissimo/status/1252960388569690113/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1252960476922699779": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1290993931723800577": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1296065276081917954": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1294602228880343040/pu/vid/640x800/rI37lKPMXQdxKUM7.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1294602228880343040/pu/img/87RDWfPCx2OGOvGw.jpg",
+      "fallback": "https://twitter.com/tourismjaponais/status/1296065276081917954/video/1",
+      "content_type": "video/mp4",
+      "width": 640,
+      "height": 800
+    },
+    "1307393235908661249": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1305520269847453700/pu/vid/720x1280/aJ98IMi7p7W8sCJI.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1305520269847453700/pu/img/T8Qa1hyNfiIAMgLq.jpg",
+      "fallback": "https://twitter.com/saoSeVeN712/status/1307393235908661249/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1325504673969664000": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1325384309985800195/pu/vid/720x720/Q_fuVeYiIE5SNnYv.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1325384309985800195/pu/img/d_7Pu-hTiy4marAI.jpg",
+      "fallback": "https://twitter.com/nekochan3232/status/1325504673969664000/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    "1326514927352213504": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1344860944246083584": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1344860905805291524/pu/vid/1280x720/RUKG4iDe8wUkI11c.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1344860905805291524/pu/img/bWFPh98ttZBBRUnY.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1344860944246083584/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1345373619577180161": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1345715954399907840": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1345715816113659906/pu/vid/1280x720/xmqzhHG-6x6cpCKB.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1345715816113659906/pu/img/QFgxZfTx808gYsRp.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1345715954399907840/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1351877806750220290": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1355572268248797184": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1355508749687906329/pu/vid/960x720/LtoVTMC89EJrOvqO.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1355508749687906329/pu/img/kN26NRXVd59BBtfL.jpg",
+      "fallback": "https://twitter.com/baaaaacham/status/1355572268248797184/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 720
+    },
+    "1369636470877655044": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1374538373277253634": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1377190157841952773": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1389210383173308416": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1389210302017769479/pu/vid/1280x720/gnoMxEzeOWfYN6H5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1389210302017769479/pu/img/8EyPXwv9cspVuQeB.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1389210383173308416/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1389460177007480837": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1394787989067210756": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1394687793318797315/pu/vid/720x720/vinp0yhfu0_6-7mL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1394687793318797315/pu/img/73qrMY8UwvNax0uE.jpg",
+      "fallback": "https://twitter.com/spritesaurus/status/1394787989067210756/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1395218798756569091": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1394924716457009153/pu/vid/720x1280/1RHsXtpFl6SAYdEM.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1394924716457009153/pu/img/e-GN6x0oWPhnWM_i.jpg",
+      "fallback": "https://twitter.com/tontsu_yakiniku/status/1395218798756569091/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1402274166565376001": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1402274579108843526": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1380793626964357125/pu/vid/1280x720/veCfr7WQpUSj9tur.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1380793626964357125/pu/img/V_ZqGKi-Fb1JrVF5.jpg",
+      "fallback": "https://twitter.com/tiisaisamurai/status/1402274579108843526/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1402613074587111433": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1402173185018130432/pu/vid/1280x720/rufd8kfRViklVYCA.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1402173185018130432/pu/img/GgyL0wO_0xS7QlA5.jpg",
+      "fallback": "https://twitter.com/tiisaisamurai/status/1402613074587111433/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1402623116858204161": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1402622927745392641/pu/vid/1280x720/u9sjTo0efapG9nEy.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1402622927745392641/pu/img/dFmD5peNPNfHqa4h.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1402623116858204161/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1407639899528859655": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1407617523600658433/pu/vid/720x720/J9S8xQc4HjmK97iu.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1407617523600658433/pu/img/rTvUIXVjJHxgNEI4.jpg",
+      "fallback": "https://twitter.com/cambrian_palace/status/1407639899528859655/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1408659219063009283": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1408659153099186178/pu/vid/1152x720/OyPIRMwuh-6Y6_vE.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1408659153099186178/pu/img/9SMAsZ17ffHPAGaD.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1408659219063009283/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 800
+    },
+    "1426392740766490624": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1426392657861898242/pu/vid/1280x720/Hu72pqIWW-S35BOx.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1426392657861898242/pu/img/tA-OF8U7T_xRf0oR.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1426392740766490624/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1429460764465586176": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1429460716243746823/pu/vid/1280x592/Lfsxaf76_mGx0nHk.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1429460716243746823/pu/img/AjFgK9S7f2li9eB5.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1429460764465586176/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 592
+    },
+    "1434128213223952386": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1434128165211762688/pu/vid/1280x720/VXorvdF2_QND1YmP.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1434128165211762688/pu/img/qK3Px8_c_H0zOEMO.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1434128213223952386/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1434486942012370962": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1434571573596356608": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1436684270316101634": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1436824378130403331": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1437371618905374724": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1438481492313735168": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1439381113533648898": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1439410612639989764": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1439410584475213826/pu/vid/640x400/B8Da3cJ5omC6X81o.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1439410584475213826/pu/img/Y-_MRCIA6e-DO-qm.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1439410612639989764/video/1",
+      "content_type": "video/mp4",
+      "width": 640,
+      "height": 400
+    },
+    "1450447539333857284": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1450447096746635264/pu/vid/1280x592/Iz9IzmIHhlRHinqs.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1450447096746635264/pu/img/7VZxRwNDrGcoGDEt.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1450447539333857284/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 592
+    },
+    "1451521509378310144": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1457304764836823046": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1479016255071965187": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1479081925071364097": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1479081883011272705/pu/vid/1280x720/vBPK9e9tr5VvKkLD.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1479081883011272705/pu/img/h7OjEInond_A3Vs0.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1479081925071364097/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1480090282238816258": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1480090261938393093/pu/vid/1280x720/OiURzqAXt3RlbQ-h.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1480090261938393093/pu/img/8zv-o7s4IuCc-F8O.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1480090282238816258/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1482331041180241922": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1482077844519878657/pu/vid/1280x720/_fbt4_JnClJ0NN2-.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1482077844519878657/pu/img/ZiR8QbG92BrjC97H.jpg",
+      "fallback": "https://twitter.com/abeshi_official/status/1482331041180241922/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1485118761858322435": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1484523926503886849/pu/vid/720x1280/3NMJTy7NZokyP98f.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1484523926503886849/pu/img/9ndw4uAewkaNN6Cu.jpg",
+      "fallback": "https://twitter.com/oryzae1824/status/1485118761858322435/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1492111042175926274": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1492111023360274435/pu/vid/1280x720/MFOnNSYoTtLY-qE8.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1492111023360274435/pu/img/hRCPDNUl1IQ745yL.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1492111042175926274/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1494323063214657537": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1494327566760509452": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1496616729652252672": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1182579895777366016/pu/vid/1080x720/8APSMFDsGmFA-Tph.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1182579895777366016/pu/img/CbiHn3rC4KeDyNdr.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1496616729652252672/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 720
+    },
+    "1496616766532841474": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1497213977293557762": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1496757780849389569/pu/vid/1280x720/2KfSI_Wj5vSkSDUb.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1496757780849389569/pu/img/n_IU6xddSkX7D3zK.jpg",
+      "fallback": "https://twitter.com/ado1024imokenp/status/1497213977293557762/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1501398595303448578": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1507471388839317504": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1507471352587988998/pu/vid/1280x720/JsSphzaVjIvixDuz.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1507471352587988998/pu/img/M96J1A1NEtGurCGp.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1507471388839317504/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1512697906989436928": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1512697759807455232/pu/vid/1280x720/w0t8uytuYome0Z-B.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1512697759807455232/pu/img/1ewd9rWMwQzjEadU.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1512697906989436928/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1515928580458307587": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1515928472157241349/pu/vid/1280x720/-_Rwmv-NNR9OKgaW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1515928472157241349/pu/img/jakwgYM5BdnBk5Gz.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1515928580458307587/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1515955188862840832": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1517468731449827328": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1517466634801532928/pu/vid/1280x720/Qk4LDDP-WhFq0GZL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1517466634801532928/pu/img/J09BT2iMQynpQYgY.jpg",
+      "fallback": "https://twitter.com/SHOWGO_beatbox/status/1517468731449827328/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1517681513558470656": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1517512800801030144/pu/vid/1280x720/s3j13gjCF3-7xT9_.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1517512800801030144/pu/img/GKKcOVS--mU8moxP.jpg",
+      "fallback": "https://twitter.com/aruneko99/status/1517681513558470656/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1518016477684658177": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1517370536887611392/pu/vid/480x852/8pM50QrBwjnCbVYS.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1517370536887611392/pu/img/KaLVJGxr4y6C8nDL.jpg",
+      "fallback": "https://twitter.com/tetsuo_tk/status/1518016477684658177/video/1",
+      "content_type": "video/mp4",
+      "width": 480,
+      "height": 852
+    },
+    "1520350606342324225": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1518955223653679111/pu/vid/1280x720/b4IQ83TzlnJwxBki.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1518955223653679111/pu/img/04x7hCIbFbnpVclh.jpg",
+      "fallback": "https://twitter.com/zyagapi/status/1520350606342324225/video/1",
+      "content_type": "video/mp4",
+      "width": 1600,
+      "height": 900
+    },
+    "1520350618279608322": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1518955718648659968/pu/vid/1280x720/7mEd0OxG5OPegVX2.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1518955718648659968/pu/img/H1ABQoH6viHZqIFU.jpg",
+      "fallback": "https://twitter.com/zyagapi/status/1520350618279608322/video/1",
+      "content_type": "video/mp4",
+      "width": 1600,
+      "height": 900
+    },
+    "1520763493825204225": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1516696478617837570/pu/vid/1280x720/MIRUo01rQe-Ks2I-.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1516696478617837570/pu/img/cDZATNsPgt41j3Jm.jpg",
+      "fallback": "https://twitter.com/sakuzyo_skz/status/1520763493825204225/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1521456279268470784": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1521456055959449600/pu/vid/1280x720/kCxQSAgJJ7FhTMA9.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1521456055959449600/pu/img/3YrLC5JLGiV81Z6p.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1521456279268470784/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1522103893525557248": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1522103831416377344/pu/vid/1280x720/nR7wk2ScTT3wVLPj.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1522103831416377344/pu/img/31uLm944h-13qBSX.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1522103893525557248/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1524387406379511808": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1527870210039947264": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1527870110806921216/pu/vid/1920x1080/wz61ochfMzZ1ALIr.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1527870110806921216/pu/img/F6giIF07J1q8UX4n.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1527870210039947264/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1528328005126221826": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1528335038365937664": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1528334938633711617/pu/vid/1920x1080/4qMFspH-UQPoFbmb.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1528334938633711617/pu/img/ARFSjR07RDkXz6-u.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1528335038365937664/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1530497513643397125": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1531655190020956160": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1531972422349426689": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1101446954297356288/pu/vid/1280x720/rsMXQAorTm66uu_z.mp4?tag=6",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1101446954297356288/pu/img/CyZTPFcnk60_BnJC.jpg",
+      "fallback": "https://twitter.com/komuro_metal/status/1531972422349426689/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1533445967021629440": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1535097734490824704": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1543948859646156806": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1545787060396519425": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1546507924901466112": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1547943624398163969": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1549593170970697729": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1551196373982547970": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1551205834004111360": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1550466091587358721/pu/vid/640x360/n0HR_eKGW1iKDKpL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1550466091587358721/pu/img/c44Cj2M9Cuuj8vmj.jpg",
+      "fallback": "https://twitter.com/vinly45/status/1551205834004111360/video/1",
+      "content_type": "video/mp4",
+      "width": 640,
+      "height": 360
+    },
+    "1551530204975157250": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1553167004076371968": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1553673599361241089": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1553647849623396352/pu/vid/1280x720/msJex0TifGzKyP0E.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1553647849623396352/pu/img/UKYKos3NsUYRT-4j.jpg",
+      "fallback": "https://twitter.com/dai2noyuyuta/status/1553673599361241089/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1554830732446420992": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1554947319836975104": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1554947469619785729": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1557320784418258944": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1557320741082714113/pu/vid/886x1920/9zxC__HGvWA1Wu9G.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1557320741082714113/pu/img/PTRhmijrRZiPdKoi.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1557320784418258944/video/1",
+      "content_type": "video/mp4",
+      "width": 886,
+      "height": 1920
+    },
+    "1558096131841671174": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1559412096344788992": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1559566044078911489": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1560971140742275073": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1560614661955133440/pu/vid/1280x720/bUk5yaAVqWO0-i0L.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1560614661955133440/pu/img/FELl7Sx2mb-rS3Im.jpg",
+      "fallback": "https://twitter.com/saxtoo/status/1560971140742275073/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1561297331135213569": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1561298073732534272": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1561297952789786627/pu/vid/1920x1080/jNAiWCFjt8iF0h1u.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1561297952789786627/pu/img/qo5Edxl9-gxVoVPY.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1561298073732534272/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1561357324656054273": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1561357259824701441/pu/vid/1080x1080/q82IZa2OqgnRTftG.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1561357259824701441/pu/img/byIzf-_VWtQVSyVu.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1561357324656054273/video/1",
+      "content_type": "video/mp4",
+      "width": 1808,
+      "height": 1808
+    },
+    "1561360728409268225": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1561360699934142464/pu/vid/1920x886/yCUeJ-KCT7q8_nqP.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1561360699934142464/pu/img/AVokxIDurVoagazL.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1561360728409268225/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 886
+    },
+    "1562438248676204545": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1562779140830334976": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1561709783094525952/pu/vid/480x852/MSPf_QrJ-D91vO-9.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1561709783094525952/pu/img/9FmLp0Cy0bHe9jR3.jpg",
+      "fallback": "https://twitter.com/rebecca_wire/status/1562779140830334976/video/1",
+      "content_type": "video/mp4",
+      "width": 480,
+      "height": 852
+    },
+    "1563446681202720769": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1563870341293694977": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1500742562864582661/pu/vid/1280x720/MoMPnWBrJbF5Wlq3.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1500742562864582661/pu/img/R0vuesK1Go5EMd0r.jpg",
+      "fallback": "https://twitter.com/mochi_cnc/status/1563870341293694977/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1564267859777167362": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1379750815934476289/pu/vid/1000x500/vBmOP09Vpu6-VSgR.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1379750815934476289/pu/img/Gf1pouzGBmYLbqqe.jpg",
+      "fallback": "https://twitter.com/mochi_cnc/status/1564267859777167362/video/1",
+      "content_type": "video/mp4",
+      "width": 1000,
+      "height": 500
+    },
+    "1569642158344523782": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1569340097144754176/pu/vid/1280x704/G_LlBglfGhcynS0w.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1569340097144754176/pu/img/VtmgTKoU5GUZgZic.jpg",
+      "fallback": "https://twitter.com/fake_pikachu__/status/1569642158344523782/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 704
+    },
+    "1571363282350657536": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1571291677498937345/pu/vid/720x1280/RWftiUc4so6l868x.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1571291677498937345/pu/img/SHXjDPO9TFf9-NeD.jpg",
+      "fallback": "https://twitter.com/kurosuke_0020/status/1571363282350657536/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1571363294740647940": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1571329150962790400/pu/vid/1280x720/lS3qXwjp_vH7QvH5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1571329150962790400/pu/img/0BF8VTl3RANkrVnM.jpg",
+      "fallback": "https://twitter.com/enemy_nine/status/1571363294740647940/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1573255647877013507": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1573305848780443648": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1573305670413197312/pu/vid/1920x886/NnbwaxpUHfhm-sPr.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1573305670413197312/pu/img/QxFPPGKc6IWFcu1e.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1573305848780443648/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 886
+    },
+    "1573309659297247237": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1573489588743548929": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1573476992854675457/pu/vid/1280x720/0qrbn_d1XM72-pzV.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1573476992854675457/pu/img/ryr2s_8LIH9CG4RR.jpg",
+      "fallback": "https://twitter.com/aruneko99/status/1573489588743548929/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1573816946461548545": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1573816879105204225/pu/vid/1646x1080/uPCdn-L8fvCF1fZk.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1573816879105204225/pu/img/QJU7_5GIEcvys3jw.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1573816946461548545/video/1",
+      "content_type": "video/mp4",
+      "width": 1646,
+      "height": 1080
+    },
+    "1581581414075490306": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1568177062913146882/pu/vid/1280x720/DbgN6X3yPmuq2rsv.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1568177062913146882/pu/img/YWQ5Wfi8dDKLrbtw.jpg",
+      "fallback": "https://twitter.com/sanmura666/status/1581581414075490306/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1585279531710959619": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1585212993100398592/pu/vid/1280x720/aCcbrjBnWwHT2bNW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1585212993100398592/pu/img/2h0lMfyMayeEKaMH.jpg",
+      "fallback": "https://twitter.com/strikitea/status/1585279531710959619/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1591199573443514368": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1591035191769804800/pu/vid/1280x720/auHxp1P3sexzd_6l.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1591035191769804800/pu/img/xqB3tEWZbXO0XaLU.jpg",
+      "fallback": "https://twitter.com/SHOWGO_beatbox/status/1591199573443514368/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1593548197032775680": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1201860228058189824/pu/vid/1280x720/0Vt-DG823AFvqTTp.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1201860228058189824/pu/img/_z6D10sjzGmFiHQU.jpg",
+      "fallback": "https://twitter.com/KunioMatsuzaki/status/1593548197032775680/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1593719139629436928": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1593484954318811138/pu/vid/960x540/UVWi72PGItvMlQwT.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1593484954318811138/pu/img/_tNlHTKTGgRja0Sh.jpg",
+      "fallback": "https://twitter.com/tan_sui_kabutz/status/1593719139629436928/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 540
+    },
+    "1596861523238227974": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1596861463997472768/pu/vid/1098x720/2ZJlP0AAyG7GbB3n.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1596861463997472768/pu/img/a5p8VmIUyN_gXR0_.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1596861523238227974/video/1",
+      "content_type": "video/mp4",
+      "width": 1098,
+      "height": 720
+    },
+    "1597947654876848130": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1597913557609615360/pu/vid/1384x720/2Hy-k364Sr999wrr.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1597913557609615360/pu/img/p3CGoJwiK6HqsfdC.jpg",
+      "fallback": "https://twitter.com/Dr_Coppelius/status/1597947654876848130/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 998
+    },
+    "1600832255768678400": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1600830211582726145/pu/vid/590x1280/CjtPCbYxmkIsM4SO.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1600830211582726145/pu/img/ifYTk3zOszZCnf5d.jpg",
+      "fallback": "https://twitter.com/raus9/status/1600832255768678400/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1600847083166371841": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1293175978131218433/pu/vid/1280x720/hJEzupf9yXA6869X.mp4?tag=10",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1293175978131218433/pu/img/l3Se0YKi9lNi99wT.jpg",
+      "fallback": "https://twitter.com/KunioMatsuzaki/status/1600847083166371841/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1605588636824588288": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1605588511695855616/pu/vid/720x1098/GWj-0EIOMQa0q-gL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1605588511695855616/pu/img/jVeroiFj8veOVRX_.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1605588636824588288/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1098,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1605588511695855616/pu/vid/720x1098/GWj-0EIOMQa0q-gL.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1605588511695855616/pu/img/jVeroiFj8veOVRX_.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1605588636824588288/video/1",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 1098,
+          "media_id": "1605588511695855616"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1605588511704301568/pu/vid/1098x720/NrOvVIYbf9p2zphT.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1605588511704301568/pu/img/MkD4w7KAXSa7gJ9L.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1605588636824588288/video/2",
+          "content_type": "video/mp4",
+          "width": 1098,
+          "height": 720,
+          "media_id": "1605588511704301568"
+        }
+      ]
+    },
+    "1605904455580278784": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1606967253479862273": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1606959806010773505/pu/vid/1280x720/Hm19Din67nhcsCQu.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1606959806010773505/pu/img/FR1i26cKmFjkdZcN.jpg",
+      "fallback": "https://twitter.com/880hz/status/1606967253479862273/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1606995864333189121": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1606995831793790976/pu/vid/1280x720/ul2tUFwKJwP25vjn.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1606995831793790976/pu/img/DqKsnBL7zf8g4Lar.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1606995864333189121/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1607006592008065027": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1607006566615748608/pu/vid/1280x720/O5GklHP2RtAYhkIe.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1607006566615748608/pu/img/adR1kF0j4nhRzdrc.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1607006592008065027/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1607150412297297921": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1607236064154124289": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1606925435853766656/pu/vid/1280x720/7q5QVAu782uxF-4B.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1606925435853766656/pu/img/LV2B3TD5fU7OanaV.jpg",
+      "fallback": "https://twitter.com/perry1853108/status/1607236064154124289/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1607312944379105288": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1607876032320897026": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1608625919333396480": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1608372271131037696/pu/vid/720x960/DrZZdcfOqmGpdEsU.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1608372271131037696/pu/img/abGvm4iupSAjofqg.jpg",
+      "fallback": "https://twitter.com/oshiruko_s2/status/1608625919333396480/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 960
+    },
+    "1608698457308663808": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1608834792728190977": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1608786241830649857/pu/vid/1280x720/QHOTvRVhHTE2uyoR.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1608786241830649857/pu/img/42P9MkBJeGibY-Pe.jpg",
+      "fallback": "https://twitter.com/thorndique/status/1608834792728190977/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1609156650413481986": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1609149160074383362/pu/vid/1280x720/uESWNjxA38tDQqoq.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1609149160074383362/pu/img/f_3hqkdXD8WhSau-.jpg",
+      "fallback": "https://twitter.com/kazuopiano/status/1609156650413481986/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1609410564035575808": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1609410526051991553/pu/vid/538x538/MgYJLLpLdkAS73Ok.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1609410526051991553/pu/img/I1BCNYW439xNN0-e.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1609410564035575808/video/1",
+      "content_type": "video/mp4",
+      "width": 538,
+      "height": 538
+    },
+    "1609530389466603521": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1609530444579758080": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1610602012537937921": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1611352235639984132": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1611589067946491904": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1611696894539083777": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1611696763156717571/pu/vid/1280x720/vA5bAjh5KY4j77KW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1611696763156717571/pu/img/1YSsVH9GxK4DFJ7Z.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1611696894539083777/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1611696763156717571/pu/vid/1280x720/vA5bAjh5KY4j77KW.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1611696763156717571/pu/img/1YSsVH9GxK4DFJ7Z.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1611696894539083777/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1611696763156717571"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1611696763156713475/pu/vid/720x720/_2CSt2lromj081Im.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1611696763156713475/pu/img/Ajp2fUAQYMzCXhiF.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1611696894539083777/video/2",
+          "content_type": "video/mp4",
+          "width": 720,
+          "height": 720,
+          "media_id": "1611696763156713475"
+        }
+      ]
+    },
+    "1611711315541913601": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1611896985300369410": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1610284565498855426/pu/vid/1280x720/4fBjslA5Pmlc3IMD.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1610284565498855426/pu/img/TAhBA8wQKj5iU4mH.jpg",
+      "fallback": "https://twitter.com/southn_channel/status/1611896985300369410/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1612052718012727305": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1612052593005719552/pu/vid/1280x720/-uePSEk9Vl-Laett.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1612052593005719552/pu/img/0ww6fY85Zzd9pDHR.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1612052718012727305/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1612240091996639233": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1400423475580264452/pu/vid/1280x720/6GKxSBvmOyMMoD-6.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1400423475580264452/pu/img/9cNWdraL9ken-O9w.jpg",
+      "fallback": "https://twitter.com/muda_zukuri/status/1612240091996639233/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1612256999793905671": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1612612573505126401": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1612597955017715712/pu/vid/1280x720/oPFaY-FCCVFnLovL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1612597955017715712/pu/img/U1DW9y8IktcQ8iln.jpg",
+      "fallback": "https://twitter.com/aruneko99/status/1612612573505126401/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1615298644449841152": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1616823899966304257": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1619015442777124866": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1621172594799169537": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1621172441262481409/pu/vid/1280x720/C3V4xg9Rtcr0BPYv.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1621172441262481409/pu/img/hLiTRun3O2jWzBuq.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1621172594799169537/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1623455314279538688": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1623455331501375488": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1569695336008142854/pu/vid/1280x720/f-acsPt3BfZbRlRK.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1569695336008142854/pu/img/cH8uDsAvY4IB6VuW.jpg",
+      "fallback": "https://twitter.com/ZeldaOfficialJP/status/1623455331501375488/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1624196766391468032": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1624026592103272449/pu/vid/1280x720/RPxOquALEntfs3m6.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1624026592103272449/pu/img/NzQExntixJiNOiL6.jpg",
+      "fallback": "https://twitter.com/CANACANA_BROTH/status/1624196766391468032/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1624378081464156161": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1623462468067418112/pu/vid/914x686/sCmHUNMdz7DLNOU0.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1623462468067418112/pu/img/F7wZGxkdfNK0Wyud.jpg",
+      "fallback": "https://twitter.com/Silast_UP/status/1624378081464156161/video/1",
+      "content_type": "video/mp4",
+      "width": 914,
+      "height": 686
+    },
+    "1624618989669478401": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1626205859939508225": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1626205798648123392/pu/vid/590x1280/hZ1kkWxqUa2oq1H9.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1626205798648123392/pu/img/xL7PI-eKH_3wkaf0.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1626205859939508225/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1626221064471842816": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1626146819150614528/pu/vid/1280x720/h1bQlfhybrk0jOiE.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1626146819150614528/pu/img/U-ZtKso9mY1-gP47.jpg",
+      "fallback": "https://twitter.com/i_c_e_i_c_e_/status/1626221064471842816/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1627100119278702593": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1625680618746183680/pu/vid/720x1280/7adDlNXq2YJrll7f.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1625680618746183680/pu/img/JXgmrrL3Y4QMQuYD.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1627100119278702593/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1627654449262112769": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1627503312110231552/pu/vid/960x540/67nyGAOsjh5hOUa8.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1627503312110231552/pu/img/WSd6OnKLGzvKO902.jpg",
+      "fallback": "https://twitter.com/zoids_official/status/1627654449262112769/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 540
+    },
+    "1627667021239578625": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1627537306193371136/pu/vid/698x1240/70xEo65b3A3_GWZh.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1627537306193371136/pu/img/IIcgyexcaP6AdLDi.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1627667021239578625/video/1",
+      "content_type": "video/mp4",
+      "width": 698,
+      "height": 1240
+    },
+    "1629011853996351488": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1630130584323526657": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1631638452973506560": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1631973748793577472": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1631956176039739392/pu/vid/1280x720/2_7P-PEXkGqr1uqg.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1631956176039739392/pu/img/T-tM6dVZHFL4ULlS.jpg",
+      "fallback": "https://twitter.com/880hz/status/1631973748793577472/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1632720908019462144": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1632716008892018689/pu/vid/720x1280/T8SRVierSBvgPfKx.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1632716008892018689/pu/img/qMu-QMpzTXW1jXDx.jpg",
+      "fallback": "https://twitter.com/ichika_mo/status/1632720908019462144/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1634354183620136966": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1634354152573923330/pu/vid/590x1280/ZDYVYlmoFggeu0t3.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1634354152573923330/pu/img/Kj_GPltFVUjp03SO.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1634354183620136966/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1634356533655142405": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1634356501275111425/pu/vid/590x1280/R0W8t-025rbbnghK.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1634356501275111425/pu/img/Gkp4KoYXb4pKs7wT.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1634356533655142405/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1634378389045002241": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1634384293635174407": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1634384844695416833": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1634384741632983040/pu/vid/1280x720/poq299upBzpWIVFX.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1634384741632983040/pu/img/utdxTbTMfYrzBEG4.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1634384844695416833/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1635630063604625408": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1372729616012611587/pu/vid/654x480/jee-tctkP88rop3s.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1372729616012611587/pu/img/BulXrAOkcrZYgLHw.jpg",
+      "fallback": "https://twitter.com/poke_times/status/1635630063604625408/video/1",
+      "content_type": "video/mp4",
+      "width": 654,
+      "height": 480
+    },
+    "1639781735939604480": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1639421657285804032/pu/vid/720x1280/v5gr88YskhoFFuoC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1639421657285804032/pu/img/tjYPLP4uLY5byzKj.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1639781735939604480/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1642341200563933185": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1642283106450423809/pu/vid/1222x720/vSRqnDAlIu4kHFUX.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1642283106450423809/pu/img/SvPq5PmbCEGcrhPI.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1642341200563933185/video/1",
+      "content_type": "video/mp4",
+      "width": 1222,
+      "height": 720
+    },
+    "1644318487459016704": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1644318439874629632/pu/vid/1098x720/yRsh-P71meJAtaAb.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1644318439874629632/pu/img/1oPvP9Foyg9FSvO5.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1644318487459016704/video/1",
+      "content_type": "video/mp4",
+      "width": 1098,
+      "height": 720
+    },
+    "1646650419278655488": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1646712281743638533": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1646712232863215617/pu/vid/590x1280/HttQSLDFLCrLogVl.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1646712232863215617/pu/img/xvjAP8Ad7mRewmtg.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1646712281743638533/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1649502659945320448": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1645502601394356224/pu/vid/906x680/EaJZ-3cJBrJ0xBxw.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1645502601394356224/pu/img/dE4ypFrTzxOsmqGa.jpg",
+      "fallback": "https://twitter.com/Silast_UP/status/1649502659945320448/video/1",
+      "content_type": "video/mp4",
+      "width": 906,
+      "height": 680
+    },
+    "1651078236619833346": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1650821316218593281/pu/vid/1280x720/Lh62M1dpVo3weKG3.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1650821316218593281/pu/img/NyEWJpn-WsMPGw7z.jpg",
+      "fallback": "https://twitter.com/ymdaqua/status/1651078236619833346/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1652238746753040387": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1652453885951512577": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1652453682091524097/pu/vid/1280x720/xAwPmQdA4YSHkQOE.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1652453682091524097/pu/img/eaUUPecbUEFhsChE.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1652453885951512577/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1652453682091524097/pu/vid/1280x720/xAwPmQdA4YSHkQOE.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1652453682091524097/pu/img/eaUUPecbUEFhsChE.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1652453885951512577/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1652453682091524097"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1652453682171236354/pu/vid/1280x720/_TbhjXhYAulz0itt.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1652453682171236354/pu/img/1TQrIvSawsZE0lpY.jpg",
+          "fallback": "https://twitter.com/rauszero/status/1652453885951512577/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "media_id": "1652453682171236354"
+        }
+      ]
+    },
+    "1655082339775709186": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1656589976447090688": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1649700012249726976/pu/vid/1280x720/T_hFh7pXsn91H5T-.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1649700012249726976/pu/img/FKVn4vaBATcWSh0G.jpg",
+      "fallback": "https://twitter.com/KoalaEnglish180/status/1656589976447090688/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1656916022044299267": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1656915951605129217/pu/vid/590x1280/DPO_0Zz3kZQU2M9X.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1656915951605129217/pu/img/8U6bkRygGMOeuZEK.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1656916022044299267/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1658964499540643840": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1660084890367578114": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1661382430010253315": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1661539677164437504": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1661561240920166401": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1661233068525465601/pu/vid/640x360/FiumMQD3sLEoIBr5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1661233068525465601/pu/img/SPTr15OmHQ-rD5bv.jpg",
+      "fallback": "https://twitter.com/nhk_news/status/1661561240920166401/video/1",
+      "content_type": "video/mp4",
+      "width": 640,
+      "height": 360
+    },
+    "1662029922800640001": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1662029869142904832/pu/vid/1280x720/SV6ay7iynkWI7BAD.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1662029869142904832/pu/img/YknFrEIZ2uSZsr0p.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1662029922800640001/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1662054836551184384": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1662054773510795266/pu/vid/590x1280/gugBZAy3H5gBGj91.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1662054773510795266/pu/img/8_rDU8997KIh0y5S.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1662054836551184384/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1662295165200138242": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1663528601298558978": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1663524400073969664/pu/vid/720x1280/icsBo0FVVMs3UXFp.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1663524400073969664/pu/img/dFJElxm0qGkS9wRN.jpg",
+      "fallback": "https://twitter.com/ichika_mo/status/1663528601298558978/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1668198456169762816": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1668267497957588992": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1668089426243911680/pu/vid/720x1280/3eUbY3vnu90il069.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1668089426243911680/pu/img/uv8gVytCIDnYPyV6.jpg",
+      "fallback": "https://twitter.com/komu_mtg/status/1668267497957588992/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1668751275826229249": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1670161133305753601": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1669891742718656512/pu/vid/720x1280/T-9oud3bkffBE46O.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1669891742718656512/pu/img/kY-22BcgqVsex_aq.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1670161133305753601/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1671732309857554434": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1671558550160809984/pu/vid/406x720/mUKGlrL4dKpQ6ORB.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1671558550160809984/pu/img/ulR5dXNfZo71sJki.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1671732309857554434/video/1",
+      "content_type": "video/mp4",
+      "width": 406,
+      "height": 720
+    },
+    "1671862865366765568": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1672124443949416453": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1671882438795202567/pu/vid/480x480/nrmZgHwlyGrwM8bH.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1671882438795202567/pu/img/JVshxSw95kmb4THi.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1672124443949416453/video/1",
+      "content_type": "video/mp4",
+      "width": 480,
+      "height": 480
+    },
+    "1672196740496375809": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1672182851922698242/pu/vid/1280x720/akZ82jNE4rMB56pm.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1672182851922698242/pu/img/x0N3Jj5sJ9F6OJ5d.jpg",
+      "fallback": "https://twitter.com/tiisaisamurai/status/1672196740496375809/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1672959632040669184": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1672960334775320576": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1672930272109821952/pu/vid/1280x720/YtoOGmSuAVa3BU35.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1672930272109821952/pu/img/2hPt2iBFz5lA-vic.jpg",
+      "fallback": "https://twitter.com/phyxinon/status/1672960334775320576/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1674080154728161281": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1671771002106179584/pu/vid/720x1280/gq4Y0gcP1cy6udff.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1671771002106179584/pu/img/kA8yWavVE81ZYWJI.jpg",
+      "fallback": "https://twitter.com/TheFigen_/status/1674080154728161281/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1675053506817036289": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1675541268578058241": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1675543573113225219": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1593428776674697216/pu/vid/606x1080/SN9QL6VPGDgmRqff.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1593428776674697216/pu/img/AOytfu6kVOMYicXz.jpg",
+      "fallback": "https://twitter.com/christoq/status/1675543573113225219/video/1",
+      "content_type": "video/mp4",
+      "width": 606,
+      "height": 1080
+    },
+    "1675757600275836928": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1676291632621318144": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1676228538729365504/pu/vid/1280x720/Q5ePc_qlD5o1B8Z5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1676228538729365504/pu/img/0pQN1wbq7tmsYlX_.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1676291632621318144/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1676857664922595333": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1676762589924298752/pu/vid/720x1280/nfG1ZomK-izn7fA5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1676762589924298752/pu/img/WsRmR2NVw7Jc9x7z.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1676857664922595333/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1680352565073186816": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1680345672946704384/pu/vid/720x1280/NP30_RQTSc2UT71a.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1680345672946704384/pu/img/kgeK4QCcNl0IR_06.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1680352565073186816/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1680741583120121857": {
+      "status": "unavailable",
+      "reason": "NO_VIDEO",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1680819445663670272": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1680683285561720833/pu/vid/748x720/CRJGhMkuFQSUQcnU.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1680683285561720833/pu/img/_hD2uysLd9MPW-yM.jpg",
+      "fallback": "https://twitter.com/ShindoMiyu/status/1680819445663670272/video/1",
+      "content_type": "video/mp4",
+      "width": 748,
+      "height": 720
+    },
+    "1684847320444354560": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1684833895999762432/pu/vid/1280x592/QVsY6dPNff2NMWb5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1684833895999762432/pu/img/YZ6VQxlryRtRRt5N.jpg",
+      "fallback": "https://twitter.com/shobenchibiru/status/1684847320444354560/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 592,
+      "videos": [
+        {
+          "index": 1,
+          "mp4": "https://video.twimg.com/ext_tw_video/1684833895999762432/pu/vid/1280x592/QVsY6dPNff2NMWb5.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1684833895999762432/pu/img/YZ6VQxlryRtRRt5N.jpg",
+          "fallback": "https://twitter.com/shobenchibiru/status/1684847320444354560/video/1",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 592,
+          "media_id": "1684833895999762432"
+        },
+        {
+          "index": 2,
+          "mp4": "https://video.twimg.com/ext_tw_video/1684833896008130561/pu/vid/1280x592/PVq0-alXVbkI5Mxf.mp4?tag=12",
+          "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1684833896008130561/pu/img/XDEeqll3svu9w_sZ.jpg",
+          "fallback": "https://twitter.com/shobenchibiru/status/1684847320444354560/video/2",
+          "content_type": "video/mp4",
+          "width": 1280,
+          "height": 592,
+          "media_id": "1684833896008130561"
+        }
+      ]
+    },
+    "1685063930945941504": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1685157273143013376": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1684206060020674560/pu/vid/720x720/xs9KM9XIcHOEmf4t.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1684206060020674560/pu/img/-zhglCiAt7NJO4I7.jpg",
+      "fallback": "https://twitter.com/galshirart/status/1685157273143013376/video/1",
+      "content_type": "video/mp4",
+      "width": 2302,
+      "height": 2302
+    },
+    "1685186209482711042": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1685186086509932544/pu/vid/590x1280/Ix7YixbESdUVhWJ5.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1685186086509932544/pu/img/rHyYUPloOEM4vpEx.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1685186209482711042/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1685635209872687104": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1670880233699028992/pu/vid/720x720/bY3qpMaBpihKjuCq.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1670880233699028992/pu/img/0dF_xLh052voA-M_.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1685635209872687104/video/1",
+      "content_type": "video/mp4",
+      "width": 2160,
+      "height": 2160
+    },
+    "1686354044477120512": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1591835562444554242/pu/vid/720x1030/pqhaWJprJCPU6exb.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1591835562444554242/pu/img/-Uhc3X3QQ5wot6Nt.jpg",
+      "fallback": "https://twitter.com/tmbIrpics/status/1686354044477120512/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1030
+    },
+    "1687051156743417856": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1687026669713006592/pu/vid/720x1280/9tjcRm9Ml_JUcw0a.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1687026669713006592/pu/img/XcDKVyTA6bhs6VFR.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1687051156743417856/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1687433010386481153": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1687206535737528328/pu/vid/1280x720/ZEMZmr_mU7ANkEzF.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1687206535737528328/pu/img/TfLfYxNsV-wmylsh.jpg",
+      "fallback": "https://twitter.com/tamaruema/status/1687433010386481153/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1688156907939536896": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1688127412876570624/pu/vid/1122x720/ynkq8uksbcmMOczR.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1688127412876570624/pu/img/JBmrJ_AboNhfNdAO.jpg",
+      "fallback": "https://twitter.com/dydt_Nao/status/1688156907939536896/video/1",
+      "content_type": "video/mp4",
+      "width": 1122,
+      "height": 720
+    },
+    "1689561125812379653": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1689547132682764288/pu/vid/852x480/8s60t7pMrlg7jbaB.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1689547132682764288/pu/img/JFPuwM8QBa86YrSA.jpg",
+      "fallback": "https://twitter.com/Bank_of_Japan_j/status/1689561125812379653/video/1",
+      "content_type": "video/mp4",
+      "width": 852,
+      "height": 480
+    },
+    "1690268118604820480": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1690267962425683969/pu/vid/1280x720/ApEnG3CQyVUb7BQr.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1690267962425683969/pu/img/g-_3puYXlWGvmTFh.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1690268118604820480/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1690282562009346048": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1689263003139776512/pu/vid/1280x720/FP73A19TyBOCWEbW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1689263003139776512/pu/img/sI-ipYFeuWboZ-Tv.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1690282562009346048/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1690724060664328192": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1690634277606862849/pu/vid/1280x720/fCbJqiEIpj0a94AX.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1690634277606862849/pu/img/9jDFlvU8uWuMeBDO.jpg",
+      "fallback": "https://twitter.com/Reo5419233/status/1690724060664328192/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1693237177411604736": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1693591649866465507": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1693512378921721856/pu/vid/960x720/T3hrkQ-jfSwOeKSQ.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1693512378921721856/pu/img/UXHLqiKpcSrVJzca.jpg",
+      "fallback": "https://twitter.com/toike_shimamura/status/1693591649866465507/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 720
+    },
+    "1693839310615928835": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1695586095390667236": {
+      "status": "unavailable",
+      "reason": "NO_VIDEO",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1695601358043504921": {
+      "status": "unavailable",
+      "reason": "NO_VIDEO",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1697960765620400177": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1697955793902149632/pu/vid/1280x720/NYRPKQjCtF9O6ofX.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1697955793902149632/pu/img/O-d7fW83WSLTsmkl.jpg",
+      "fallback": "https://twitter.com/inouetake/status/1697960765620400177/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1700081602792169676": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1699781996455788544/pu/vid/avc1/1280x720/J_Du7ew_f0MeErvo.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1699781996455788544/pu/img/i81u8A-C2_ExWiEc.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1700081602792169676/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1700499102407201076": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1649457694141497344/pu/vid/720x1060/b0f4KEQwPOienlVc.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1649457694141497344/pu/img/mI8yIoXaJ6WBfVd6.jpg",
+      "fallback": "https://twitter.com/M1ONLOVER/status/1700499102407201076/video/1",
+      "content_type": "video/mp4",
+      "width": 868,
+      "height": 1280
+    },
+    "1700513912301781121": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1700507938522095618/pu/vid/avc1/1280x720/XRK0EbxWAwvP8aGQ.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1700507938522095618/pu/img/bifR9yM6P6yVzPPf.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1700513912301781121/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1701601578422296887": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1704087341261000757": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1703767675720081408/pu/vid/avc1/1280x720/DwNDfop4WGOiKZOC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1703767675720081408/pu/img/tarekVWy7B7R8bQn.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1704087341261000757/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1704569749160813016": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1704493820937674752/pu/vid/avc1/1280x720/Uduu3hhBWkp16F3b.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1704493820937674752/pu/img/osW0Q0EQA96VaQFB.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1704569749160813016/video/1",
+      "content_type": "video/mp4",
+      "width": 2560,
+      "height": 1440
+    },
+    "1705381816423911710": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1705031888950431744/pu/vid/avc1/1280x720/ciBnHgV2gY1EfqzC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1705031888950431744/pu/img/Yfy7E0x0JLH_blmj.jpg",
+      "fallback": "https://twitter.com/JiangTimo/status/1705381816423911710/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1705481699512213955": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1705449313017671681/pu/vid/avc1/1080x1920/pExUUYJEFdg0mIrb.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1705449313017671681/pu/img/7OqXaRc-lxufuAfX.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1705481699512213955/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1705701984685506940": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1705688170195771392/pu/vid/avc1/1080x1920/2uWBL325q_gkd80L.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1705688170195771392/pu/img/9YMdzPDeOqz3j3rc.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1705701984685506940/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1705947398412079365": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1705942576262414338/pu/vid/avc1/1280x720/Y1dM_7ZUfMAzsFn6.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1705942576262414338/pu/img/NFH5iNxFPPXzMpqM.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1705947398412079365/video/1",
+      "content_type": "video/mp4",
+      "width": 2560,
+      "height": 1440
+    },
+    "1706097641413906649": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1706097593636560896/pu/vid/avc1/590x1280/E85eGhcYhNSBLZ9V.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1706097593636560896/pu/img/MvmkufB1-BVZEviQ.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1706097641413906649/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1708726436977357005": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1708726412709154816/pu/vid/avc1/590x1280/5vmvKs_flgfDgSNC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1708726412709154816/pu/img/OkUBMvBZLjEJfsBr.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1708726436977357005/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1708732081118019844": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1708732060989607936/pu/vid/avc1/590x1280/YwI5QwRVRihi3-Th.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1708732060989607936/pu/img/h9xBw1gyAr-rqonZ.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1708732081118019844/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1709883716242481382": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1709883633849528320/pu/vid/avc1/1280x720/mJPX1SI8Q76kpmVl.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1709883633849528320/pu/img/nIZEY__5cXkNplQy.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1709883716242481382/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1709884537654936024": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1709884504008261632/pu/vid/avc1/1280x720/_d5yfmElkajs2fDt.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1709884504008261632/pu/img/boOYlXW3yeDys84g.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1709884537654936024/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1710079501382955481": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1709963761476661248/pu/vid/avc1/720x1236/SwqaCEA7B7-HV2vo.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1709963761476661248/pu/img/ZnLVZimrgv3PXUL-.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1710079501382955481/video/1",
+      "content_type": "video/mp4",
+      "width": 748,
+      "height": 1286
+    },
+    "1710247601986326822": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1709928714564427776/pu/vid/avc1/1280x720/5SfxYG9PbA0G_cOX.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1709928714564427776/pu/img/IKlDa6Jo0KLWOVQ4.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1710247601986326822/video/1",
+      "content_type": "video/mp4",
+      "width": 2560,
+      "height": 1440
+    },
+    "1710393801448284580": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1710393760771969024/pu/vid/avc1/590x1280/uFTRCohtYjAasPvy.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1710393760771969024/pu/img/Sd2A8ZS5cpR5_T6s.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1710393801448284580/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1711324796053758039": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1711324771324157952/pu/vid/avc1/590x1280/0OcNWZ1oUmQh0JqQ.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1711324771324157952/pu/img/-FTaYGum9LKJkQMu.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1711324796053758039/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1711342051533738367": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1711342021607342081/pu/vid/avc1/590x1280/VIye5VVPnIQSpSWm.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1711342021607342081/pu/img/5vhLVvyOJVpRlGhm.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1711342051533738367/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1712064898405109773": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1711959082373206016/pu/vid/avc1/1280x720/HbYWDSM7wElA72_D.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1711959082373206016/pu/img/aTOMKDuwPmz4FokV.jpg",
+      "fallback": "https://twitter.com/takinonomori/status/1712064898405109773/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1712757140228841800": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1712601726128447488/pu/vid/avc1/1080x1920/TTOhrlIEf_zxNbnC.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1712601726128447488/pu/img/Ru_X2wvbO-wU6W8C.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1712757140228841800/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1713419423649083888": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1713132579384090624/pu/vid/avc1/1280x720/IV5_MZQmdlmAiP2R.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1713132579384090624/pu/img/D8wf9PxW5DCXqE-C.jpg",
+      "fallback": "https://twitter.com/SteinwayAndSons/status/1713419423649083888/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1713739577670979640": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1713739474587553792/pu/vid/avc1/590x1280/-qqa13WYwzblrP80.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1713739474587553792/pu/img/n9vNQThrpBtDp3ZZ.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1713739577670979640/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1715202404290122233": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1715559226972746021": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1715003120105738241/pu/vid/avc1/1280x720/PCrsmLOho18nBju-.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1715003120105738241/pu/img/JMD2gehXcorN7sER.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1715559226972746021/video/1",
+      "content_type": "video/mp4",
+      "width": 2560,
+      "height": 1440
+    },
+    "1715569111294726314": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1715298709888720896/pu/vid/avc1/1280x720/76Ori2mSc4Y7dH6-.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1715298709888720896/pu/img/2cYFS_tOdhrepg87.jpg",
+      "fallback": "https://twitter.com/OoCPokemon/status/1715569111294726314/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1716017631147503828": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1715356272386797568/pu/vid/avc1/720x720/rStP3YqtfirW41YC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1715356272386797568/pu/img/-ruCEb8_zRLdN7yO.jpg",
+      "fallback": "https://twitter.com/ideal_exe/status/1716017631147503828/video/1",
+      "content_type": "video/mp4",
+      "width": 1024,
+      "height": 1024
+    },
+    "1716018515541737791": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1716019598418669755": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1716048288045211697": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1715560076675624960/pu/vid/avc1/720x720/RomHlwP1TN7OLkVK.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1715560076675624960/pu/img/oTQ4_RfjALCQH2-n.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1716048288045211697/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1716077053412536635": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1716651213545185283": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/969332076125110272/pu/vid/1280x720/bexLSeuA6fz0nUMs.mp4",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/969332076125110272/pu/img/8XSY_lE6rvSrQIBj.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1716651213545185283/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1716951330542235946": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1716823180449566720/pu/vid/avc1/1280x720/AokcpKyZjlatD_VH.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1716823180449566720/pu/img/W8PHqqf6jr_6Hsrh.jpg",
+      "fallback": "https://twitter.com/percell100/status/1716951330542235946/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1719017032052834815": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1719827776277246390": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1719728673727688704/pu/vid/avc1/1280x720/hAygjoLV3akWeyvb.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1719728673727688704/pu/img/0yZApuzQqSZ6LxQy.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1719827776277246390/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1720263086903583099": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1693384351873105920/pu/vid/1080x1350/1TzxnioiKzf4xQSv.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1693384351873105920/pu/img/OQElD8dEiNcR0mcL.jpg",
+      "fallback": "https://twitter.com/rocksforthe/status/1720263086903583099/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1350
+    },
+    "1721140631517757560": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1721017234372562944/pu/vid/avc1/720x720/WyAN9oYcd7EhQVq3.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1721017234372562944/pu/img/MtiRUIPhRqNkkONo.jpg",
+      "fallback": "https://twitter.com/takuyanokaiga/status/1721140631517757560/video/1",
+      "content_type": "video/mp4",
+      "width": 900,
+      "height": 900
+    },
+    "1721908040189071469": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1721906748351741952/pu/vid/avc1/1280x720/CKAq27minKP41OuQ.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1721906748351741952/pu/img/tjZ9_izqoVMLM0JF.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1721908040189071469/video/1",
+      "content_type": "video/mp4",
+      "width": 3840,
+      "height": 2160
+    },
+    "1722530910644605016": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1722530890952368128/pu/vid/avc1/590x1280/JmxjdtHkdOigZ5bA.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1722530890952368128/pu/img/GGz0qFby6HqVa5cs.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1722530910644605016/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1723544870311399495": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1723335904616402944/pu/vid/avc1/1280x720/wFcyvf3a05WMDZk6.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1723335904616402944/pu/img/m99D7IHFxWwmoZNh.jpg",
+      "fallback": "https://twitter.com/Xandrecos1/status/1723544870311399495/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1723970156282737024": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1723970139253788672/pu/vid/avc1/590x1280/5naCb92Ce92DlA_1.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1723970139253788672/pu/img/MW9WIbP__68xLYzF.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1723970156282737024/video/1",
+      "content_type": "video/mp4",
+      "width": 590,
+      "height": 1280
+    },
+    "1728470856601649255": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1728428501911441408/pu/vid/avc1/1920x1080/Ep0IEk07ahOFsx7M.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1728428501911441408/pu/img/U5tZC9gORdVvVNAn.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1728470856601649255/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1730063685425803299": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1729891740327325696/pu/vid/avc1/900x720/XUEM22IGsVdoCqvL.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1729891740327325696/pu/img/WEuqRjdgWHOgIH17.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1730063685425803299/video/1",
+      "content_type": "video/mp4",
+      "width": 900,
+      "height": 720
+    },
+    "1730230325458911438": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1730180986976030721/pu/vid/avc1/1280x720/3buhf31Ps-b-bDtW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1730180986976030721/pu/img/6neIorDYOMuu-Umd.jpg",
+      "fallback": "https://twitter.com/mohikanmeriri/status/1730230325458911438/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1730567749636849707": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1730869665747091879": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1730578067175940096/pu/vid/avc1/720x1280/ozdXNT-sIz5HlbEt.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1730578067175940096/pu/img/_W1R1QYFrF9-YTj-.jpg",
+      "fallback": "https://twitter.com/konel_bread/status/1730869665747091879/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1730911587530399951": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1730892862609563649/pu/vid/avc1/720x1280/BIMlpMe5IPtb1bw1.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1730892862609563649/pu/img/Yzb7bO6elM6ISU8m.jpg",
+      "fallback": "https://twitter.com/yasuhironatsume/status/1730911587530399951/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1731202675843412477": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1730943902289633280/pu/vid/avc1/720x1280/A-GARKggORIL0Ha4.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1730943902289633280/pu/img/LPAUSn3XeQk05x4f.jpg",
+      "fallback": "https://twitter.com/konel_bread/status/1731202675843412477/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1731886558041854288": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1731884099709833216/pu/vid/avc1/1080x1920/0mGZ7uzl7knaN3Os.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1731884099709833216/pu/img/aUwdAWMyehBF5lYv.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1731886558041854288/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1732738880506671509": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1733081488592384103": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1732915680822071296/pu/vid/avc1/480x864/QgKXPfW3tpa_eL2W.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1732915680822071296/pu/img/2EU1bHBDwNLDPyrp.jpg",
+      "fallback": "https://twitter.com/jacobkoller/status/1733081488592384103/video/1",
+      "content_type": "video/mp4",
+      "width": 480,
+      "height": 864
+    },
+    "1733083482820403209": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1733258205437018193": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1733665765990211724": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1734059451152552077": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1734003816675057664/pu/vid/avc1/720x720/SeLeZeoBYNS4AMo4.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1734003816675057664/pu/img/kPkpJItELQ2CYx5d.jpg",
+      "fallback": "https://twitter.com/AMAZlNGNATURE/status/1734059451152552077/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1734400547514732882": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1734781266128785833": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1730204658713628672/pu/vid/avc1/640x480/lwNQH3KWcB6IHbzo.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1730204658713628672/pu/img/JlDDbUO_vbPaTy6l.jpg",
+      "fallback": "https://twitter.com/kunta_/status/1734781266128785833/video/1",
+      "content_type": "video/mp4",
+      "width": 640,
+      "height": 480
+    },
+    "1734935118983422316": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1703930119973376000/pu/vid/avc1/1080x1920/8ySNQhMIh3fji8jb.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1703930119973376000/pu/img/SX9eiEoQJt-lLAKN.jpg",
+      "fallback": "https://twitter.com/MasayukiTsuda2/status/1734935118983422316/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1735485582087008370": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1735604930738864385": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1736330886352961714": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1736337108158316767": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1736215752309628928/pu/vid/avc1/1280x720/lL9ttWihPzVkSQbq.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1736215752309628928/pu/img/JfK1iOf_PsA_Rl31.jpg",
+      "fallback": "https://twitter.com/146Moltres/status/1736337108158316767/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1737974373771055121": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1740121428127596714": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1740514302204031433": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1740270272014581760/pu/vid/avc1/1280x720/DjgXQ8w9CFk4jneQ.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1740270272014581760/pu/img/iboiDpLvowiQ3dJk.jpg",
+      "fallback": "https://twitter.com/Daydreamerdan_/status/1740514302204031433/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1741257783662854264": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1741162135818792960/pu/vid/avc1/720x1280/Nhx4tW7eTqq_TEct.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1741162135818792960/pu/img/P9YqRKj80fcyGseI.jpg",
+      "fallback": "https://twitter.com/MiscMao/status/1741257783662854264/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1741386052718502395": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1742507141406261253": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1743220084829757476": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1743215262399397888/pu/vid/avc1/1280x720/4RxOX1UIddIF_bo6.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1743215262399397888/pu/img/DpMUD-RoJjG50Fg_.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1743220084829757476/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1743317738775253391": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1742968880572907520/pu/vid/avc1/1206x720/tZWGRI-YYh0NZDdN.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1742968880572907520/pu/img/ynYSTGqp2lzSyP4K.jpg",
+      "fallback": "https://twitter.com/piao_piano/status/1743317738775253391/video/1",
+      "content_type": "video/mp4",
+      "width": 1810,
+      "height": 1080
+    },
+    "1744024588177355082": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1745100958957539775": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1745096264822165504/pu/vid/avc1/1920x1080/Qb2OgldUIJEPq37H.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1745096264822165504/pu/img/5gi4OI4pgleF8mFI.jpg",
+      "fallback": "https://twitter.com/TheYisusOne/status/1745100958957539775/video/1",
+      "content_type": "video/mp4",
+      "width": 2560,
+      "height": 1440
+    },
+    "1749644151447257579": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1572870518356705281/pu/vid/720x1280/bccZZcDyRrefTp9M.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1572870518356705281/pu/img/q4eoyKpUkXI8QJmh.jpg",
+      "fallback": "https://twitter.com/ichiipsy/status/1749644151447257579/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1751633404460929439": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1751633329324277761/pu/vid/avc1/720x720/I4nm47Bxpit2Qvub.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1751633329324277761/pu/img/qmNXGjRmIsoJUWS2.jpg",
+      "fallback": "https://twitter.com/rauszero/status/1751633404460929439/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1751916123032056026": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1752634678367187143": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1753690384977518595": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1753585742444691456/pu/vid/avc1/720x720/6oqbOF8SWCiu0F9P.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1753585742444691456/pu/img/2u4BlBqbPAK_J_qs.jpg",
+      "fallback": "https://twitter.com/PunchingCat/status/1753690384977518595/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 720
+    },
+    "1753767226145145194": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1753652912767574016/pu/vid/avc1/720x778/TWl5zpicbr0uEKfr.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1753652912767574016/pu/img/IGMtqTsM7f6ff9HW.jpg",
+      "fallback": "https://twitter.com/historyinmemes/status/1753767226145145194/video/1",
+      "content_type": "video/mp4",
+      "width": 922,
+      "height": 998
+    },
+    "1753818892705861837": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1754115539205869614": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1753799253917343744/pu/vid/avc1/720x1280/e-k8IUkxckSUA_qE.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1753799253917343744/pu/img/mFDadnjrEoxcZ3Fa.jpg",
+      "fallback": "https://twitter.com/AMAZlNGNATURE/status/1754115539205869614/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1755573768867696763": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1754454182516727808/pu/vid/avc1/576x1024/IoExsBpiWYP6Ol5I.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1754454182516727808/pu/img/2Mgc6gFhjqnVpd4-.jpg",
+      "fallback": "https://twitter.com/mrjeffu/status/1755573768867696763/video/1",
+      "content_type": "video/mp4",
+      "width": 576,
+      "height": 1024
+    },
+    "1758489529290539442": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1759130653101338921": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1759520656767803517": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1759243142593978368/pu/vid/avc1/1280x720/8sE7qftfygnOFD0x.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1759243142593978368/pu/img/x-D4Bshcf9sSPVVr.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1759520656767803517/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1759567411475525947": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1759566091951710208/pu/vid/avc1/1280x720/Un38_7Eg9EVJFG7B.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1759566091951710208/pu/img/kbc0LKGZ3W90-SKx.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1759567411475525947/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1760153628860616820": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1759873377458888704/pu/vid/avc1/720x720/i8f5zhtXoSJm4t_I.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1759873377458888704/pu/img/zuLcTs54kXg0toD5.jpg",
+      "fallback": "https://twitter.com/bobacupcake/status/1760153628860616820/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    "1760609084829769834": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1760634640019468397": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1760632032953319424/pu/vid/avc1/1280x720/bCR1oq6Vwh0aHBXt.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1760632032953319424/pu/img/1_Pi7fPdXZiR3eZK.jpg",
+      "fallback": "https://twitter.com/denfaminicogame/status/1760634640019468397/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1760677623855014348": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1760599292946022400/pu/vid/avc1/480x270/-JZExiVHBBSPSypR.mp4?tag=15",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1760599292946022400/pu/img/71aBTIoVxlzaHO2S.jpg",
+      "fallback": "https://twitter.com/joypiano_m/status/1760677623855014348/video/1",
+      "content_type": "video/mp4",
+      "width": 960,
+      "height": 540
+    },
+    "1761616780748034495": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1759939132619673600/pu/vid/avc1/1280x720/wYDaV9ycUHOj_bgh.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1759939132619673600/pu/img/twyHh87Oxnv3pA1E.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1761616780748034495/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1763588752797319227": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1763586842128195584/pu/vid/avc1/1280x720/RIvaw5R2gsxArRy7.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1763586842128195584/pu/img/eTAta2IyQuu6JgjI.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1763588752797319227/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1763596359234711792": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1763762327344869566": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1763947902739812796": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1763945234818572288/pu/vid/avc1/1280x720/gKKyVissha8pinOu.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1763945234818572288/pu/img/rdIG_A42ce5r-GJ_.jpg",
+      "fallback": "https://twitter.com/RozeDepami1085/status/1763947902739812796/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1763952545331139015": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1763727866368495616/pu/vid/avc1/720x1280/aTmIOVKT7IUnD8Ip.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1763727866368495616/pu/img/FGZ_QYJ2zkE5JGtV.jpg",
+      "fallback": "https://twitter.com/OKA_NO_KAIZOKU/status/1763952545331139015/video/1",
+      "content_type": "video/mp4",
+      "width": 720,
+      "height": 1280
+    },
+    "1764177314714406936": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1763965283201658880/pu/vid/avc1/1280x720/a3AQJij9taw3MCZC.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1763965283201658880/pu/img/KD5fH9YcjSHDYjjd.jpg",
+      "fallback": "https://twitter.com/taso_sit/status/1764177314714406936/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1773299166749352045": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1778632577697636510": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1781847629372264727": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1785492562733891614": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1787170194034708887": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1787611326816338296": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1789231075354648677": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1789884518779773306": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1789962107141636385": {
+      "status": "unavailable",
+      "reason": "NO_VIDEO",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1791243991348084828": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1792301445905371532": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1792572199041171762": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1796391126133539248": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1796299478766641152/pu/vid/avc1/1280x720/3PiAhHMNiHCY-sgc.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1796299478766641152/pu/img/yJ-ICmxplhysgJZ2.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/1796391126133539248/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1796392381333590383": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1798852433596338394": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1809578589547090227": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1816820987306103113": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1822066294960922682": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1823552781221028249": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1824049267247390982": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1824670989889790196": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1829634703672164820": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1832807074310603105": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1836652797598797996": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1837425744227786802": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1837408950733754368/vid/avc1/1280x720/cG3HOx1EZfMWkWrO.mp4?tag=16",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1837408950733754368/img/3tq06ghMNrERDAS-.jpg",
+      "fallback": "https://twitter.com/maggyosatou/status/1837425744227786802/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "1838737198742655208": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1838707798898864128/pu/vid/avc1/1280x720/mrHu0i8f3gL0ftWW.mp4?tag=12",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1838707798898864128/pu/img/jMum-9rLc8uynylp.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/1838737198742655208/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1867946931584159814": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1882059980322611237": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1888604222977171828": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1890766576862842949": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1907754431988285731": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1931123814567710905": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1930832946883395584/vid/avc1/1080x1920/3ltFU4mcSWurDcpZ.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1930832946883395584/img/KDcxTrYlSuExLVc-.jpg",
+      "fallback": "https://twitter.com/403_net/status/1931123814567710905/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    "1944388545344602345": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1952984897943159001": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1956351319276654874": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1957977100750909907": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1957873942343086082/vid/avc1/1920x1080/SQMk3LSyly8KcWtN.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1957873942343086082/img/JAlCIbEZ-2FnMV2b.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/1957977100750909907/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1958012820832096645": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1960576584328601733": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1963582483909534086": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1966480389511475535": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1964854064774291457/vid/avc1/3840x2160/6Fm9W_CHx5e4RmFw.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1964854064774291457/img/Cwh6Mtmj5AWN7J-q.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/1966480389511475535/video/1",
+      "content_type": "video/mp4",
+      "width": 3840,
+      "height": 2160
+    },
+    "1970992381089677539": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1970856650602143744/vid/avc1/1920x1080/UJ_4rhp-eEu3awwJ.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1970856650602143744/img/mBLhZvPWdP0OkaTN.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/1970992381089677539/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1975197626128842981": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1975065061409673216/vid/avc1/1920x1080/C3DdE1WuK4SV-eek.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1975065061409673216/img/r9VLUeKA9B8PiC33.jpg",
+      "fallback": "https://twitter.com/FF_XIV_JP/status/1975197626128842981/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1977342064175259992": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1982220091770261938": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1986275278520459500": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1986802227894522082": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1990001558130745741": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1991891376544649470": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1867945968488124417/pu/vid/avc1/1920x1080/-4U7zp7eU-p8ikLu.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1867945968488124417/pu/img/PS4h1zZqNgAB9jRg.jpg",
+      "fallback": "https://twitter.com/TsukasaTawada/status/1991891376544649470/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "1993516660486291816": {
+      "status": "unavailable",
+      "reason": "NO_VIDEO",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1996927720723472495": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "1997052709242020218": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2001867094821077277": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2001595419541766144/vid/avc1/1024x1262/wFLzMlfehsJIhq_S.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2001595419541766144/img/SPi_TSYMvlEo5Q6j.jpg",
+      "fallback": "https://twitter.com/sputnik_jp/status/2001867094821077277/video/1",
+      "content_type": "video/mp4",
+      "width": 1024,
+      "height": 1262
+    },
+    "2004789770594275761": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2010119257007501711": {
+      "status": "unavailable",
+      "reason": "HTTP 401",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2014847329438998684": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2017508793144553717": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2018158308058866057": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2021074286824522027": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2021029207309213696/vid/avc1/1920x1080/_EzgcT-YlrreUb4I.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2021029207309213696/img/lCpa36k_7KjdGxkb.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/2021074286824522027/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "2023336565767053752": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2026073162618945970": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2027757705465934110": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2030041218298826807": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/1963958880637202432/vid/avc1/1920x1080/pIm0t8eousrY_6bC.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/1963958880637202432/img/508YVlMPAUZ74o1L.jpg",
+      "fallback": "https://twitter.com/rauszero/status/2030041218298826807/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "2032432788348326011": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2033273750591090915": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2033281204829692169": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2032788695141793792/vid/avc1/1920x1080/3YwgQy99GK1nAPMm.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2032788695141793792/img/WuFOokcdVLkKkwf-.jpg",
+      "fallback": "https://twitter.com/TomatSource/status/2033281204829692169/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "2039475844171927970": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2039129066939555840/vid/avc1/1920x1080/qzRrNita-AHD21Lq.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2039129066939555840/img/u5p_uzYatLSPUJZ6.jpg",
+      "fallback": "https://twitter.com/mattariver2/status/2039475844171927970/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "2043315611233857593": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2044440089238085813": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2043660332879478785/vid/avc1/1410x1080/UZtI9nAKmpQqsgM0.mp4?tag=21",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2043660332879478785/img/vxwlTbfSNkLVf8a9.jpg",
+      "fallback": "https://twitter.com/Templozeldero/status/2044440089238085813/video/1",
+      "content_type": "video/mp4",
+      "width": 1410,
+      "height": 1080
+    },
+    "2045485788646031640": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2052609437354147844": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2063267173813137844": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2066491964699410806": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2073626155618623607": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2079926433754005726": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2092751407497797875": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2096932215687176676": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2120167174476337189": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2122005241545757048": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2122014056496369999": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/2063944097304305664/pu/vid/avc1/1080x1080/pPmVxtPfyu-G9r2e.mp4?tag=25",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2063944097304305664/pu/img/6HfDuT9AdG8Jv8qB.jpg",
+      "fallback": "https://twitter.com/PigeonGoGaming/status/2122014056496369999/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    "2123007500199080242": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2123268263434158231": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2128388699473981502": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2127660710335549440/vid/avc1/1080x1080/gu-HRJ2EdzY1h6-r.mp4?tag=29",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127660710335549440/img/IP9MR-dGmaPBcgil.jpg",
+      "fallback": "https://twitter.com/beard_papa/status/2128388699473981502/video/1",
+      "content_type": "video/mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    "2130314296492191835": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/ext_tw_video/1867945968488124417/pu/vid/avc1/1920x1080/-4U7zp7eU-p8ikLu.mp4?tag=14",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1867945968488124417/pu/img/PS4h1zZqNgAB9jRg.jpg",
+      "fallback": "https://twitter.com/TsukasaTawada/status/2130314296492191835/video/1",
+      "content_type": "video/mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    "2131089629927665938": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2131317560058810846": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2131188216145625088/vid/avc1/3840x2160/f547v4QJVq6jaApX.mp4?tag=29",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131188216145625088/img/UGARYbvEYpRT2dxF.jpg",
+      "fallback": "https://twitter.com/MH_Wilds/status/2131317560058810846/video/1",
+      "content_type": "video/mp4",
+      "width": 3840,
+      "height": 2160
+    },
+    "2131793111928172859": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2132778260266463608": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2134498602903056740": {
+      "status": "not_found",
+      "reason": "NOT_FOUND",
+      "mp4": "",
+      "thumbnail": "",
+      "fallback": ""
+    },
+    "2138510918241947705": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2138510878349967360/vid/avc1/1280x720/M0eAx9vcvSu-qYwh.mp4?tag=29",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2138510878349967360/img/hR-coDO1kbZoZfGA.jpg",
+      "fallback": "https://twitter.com/rauszero/status/2138510918241947705/video/1",
+      "content_type": "video/mp4",
+      "width": 1280,
+      "height": 720
+    },
+    "2138586428766568461": {
+      "status": "ok",
+      "mp4": "https://video.twimg.com/amplify_video/2138586406775840768/vid/avc1/1280x720/E6aLk34mphrSlzVC.mp4?tag=29",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2138586406775840768/img/y6EejCuKun6wdGTJ.jpg",
+      "fallback": "https://twitter.com/rauszero/status/2138586428766568461/video/1",
       "content_type": "video/mp4",
       "width": 1280,
       "height": 720

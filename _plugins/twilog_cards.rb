@@ -595,7 +595,7 @@ module TwilogCards
         img = timeline_img(match[2], alt, ctx[:lazy])
         hit = matches[index]
         video = ctx[:pending_video]
-        if multi && hit && !used[video_use_key(hit)]
+        if hit && !used[video_use_key(hit)]
           used[video_use_key(hit)] = true
           link = hit["fallback"].to_s
           link = video.to_s if link.empty?
@@ -1195,7 +1195,19 @@ module TwilogCards
       next unless record.is_a?(Hash)
 
       list = Array(record["videos"]).select { |item| item.is_a?(Hash) && !item["mp4"].to_s.empty? }
-      next if list.length < 2
+      if list.empty? && record["status"] == "ok" && !record["mp4"].to_s.empty?
+        list = [{
+          "index" => 1,
+          "mp4" => record["mp4"],
+          "thumbnail" => record["thumbnail"],
+          "fallback" => record["fallback"],
+          "content_type" => record["content_type"],
+          "width" => record["width"],
+          "height" => record["height"],
+          "media_id" => thumb_media_id(record["thumbnail"].to_s)
+        }]
+      end
+      next if list.empty?
 
       list.each do |entry|
         item = entry.merge("tweet_id" => id.to_s)
@@ -1230,7 +1242,6 @@ module TwilogCards
 
       hit = lookup_video(src, ctx)
       next unless hit
-      next if !pending_id.empty? && hit["tweet_id"].to_s != pending_id
 
       matches[index] = hit
     end
