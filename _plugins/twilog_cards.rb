@@ -351,7 +351,24 @@ module TwilogCards
           heading.scrollIntoView({ block: "start" });
           root.style.scrollBehavior = previous;
           if (history.replaceState) history.replaceState(null, "", "#" + id);
+          markSelected();
         });
+        function markSelected() {
+          var raw = (location.hash || "").replace(/^#/, "");
+          var id = raw;
+          try { id = decodeURIComponent(raw); } catch (e) {}
+          cal.querySelectorAll("a.twilog-cal-day").forEach(function (day) {
+            var href = (day.getAttribute("href") || "").replace(/^#/, "");
+            var target = href;
+            try { target = decodeURIComponent(href); } catch (e) {}
+            var on = id !== "" && (target === id || href === id || target === raw);
+            day.classList.toggle("is-selected", on);
+            if (on) day.setAttribute("aria-current", "date");
+            else day.removeAttribute("aria-current");
+          });
+        }
+        window.addEventListener("hashchange", markSelected);
+        markSelected();
         document.addEventListener("keydown", function (event) {
           if (event.key === "Escape") setOpen(false);
         });
@@ -466,7 +483,7 @@ module TwilogCards
     date = info["reply_to_date"].to_s
     date = snowflake_date(info["reply_to_status"]) if date.empty?
     html = +%(<p class="twilog-reply-to">返信先 @#{escape(handle)})
-    html << %( · #{escape(date)}) unless date.empty?
+    html << %( · #{date_markup(date, handle, "reply")}) unless date.empty?
     html << "</p>\n"
     html
   end
@@ -477,13 +494,72 @@ module TwilogCards
     html << %(<span class="twilog-handle">@#{escape(handle)}</span>) unless handle.to_s.empty?
     unless source_date.to_s.empty?
       html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
-      html << %(<span class="twilog-quote-date">#{escape(source_date)}</span>)
+      html << %(<span class="twilog-quote-date">#{date_markup(source_date, handle, "repost")}</span>)
     end
     html << "</header>\n"
     html
   end
 
   OWN_HANDLES = %w[rauszero raus9 rausfive].freeze
+  JP_DATE_RE = /\A(\d{4})年(\d{1,2})月(\d{1,2})日(?:\([^)]{1,12}\))?\z/
+
+  def own_handle?(handle)
+    OWN_HANDLES.any? { |item| item.casecmp(handle.to_s).zero? }
+  end
+
+  def day_index
+    @day_index ||= {}
+  end
+
+  def day_index=(index)
+    @day_index = index
+  end
+
+  def link_stats
+    @link_stats ||= Hash.new(0)
+  end
+
+  def reset_link_stats
+    @link_stats = Hash.new(0)
+  end
+
+  def parse_jp_date(text)
+    match = JP_DATE_RE.match(text.to_s.strip)
+    return nil unless match
+
+    Date.new(match[1].to_i, match[2].to_i, match[3].to_i)
+  rescue ArgumentError
+    nil
+  end
+
+  def day_target(date_text)
+    date = parse_jp_date(date_text)
+    return nil unless date
+
+    day_index[date.strftime("%Y-%m-%d")]
+  end
+
+  # Own posts only. Other accounts stay plain text, with no outbound link.
+  # A missing month page or date heading also stays plain text.
+  def date_markup(date_text, handle, kind)
+    text = date_text.to_s.strip
+    escaped = escape(text)
+    return escaped if text.empty? || !own_handle?(handle)
+    unless parse_jp_date(text)
+      link_stats["#{kind}_unparsed"] += 1
+      return escaped
+    end
+
+    target = day_target(text)
+    if target && !target["url"].to_s.empty? && !target["id"].to_s.empty? && target["id"] != "section"
+      link_stats["#{kind}_linked"] += 1
+      href = "#{target["url"]}##{target["id"]}"
+      %(<a class="twilog-day-link" href="#{escape_attr(href)}">#{escaped}</a>)
+    else
+      link_stats["#{kind}_missing"] += 1
+      escaped
+    end
+  end
 
   def self_source_date(lines, handle)
     return nil unless OWN_HANDLES.any? { |item| item.casecmp(handle.to_s).zero? }
@@ -689,7 +765,7 @@ module TwilogCards
       html << %(<header class="twilog-head">)
       html << %(<span class="twilog-handle">@#{escape(head[2])}</span>)
       html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
-      html << %(<span class="twilog-quote-date">#{escape(head[3])}</span></header>\n)
+      html << %(<span class="twilog-quote-date">#{date_markup(head[3], head[2], "quote")}</span></header>\n)
     end
     previous = ctx[:in_quote]
     previous_image = ctx[:quote_has_image]
@@ -709,7 +785,7 @@ module TwilogCards
     html << %(<header class="twilog-head">)
     html << %(<span class="twilog-handle">@#{escape(record["handle"])}</span>)
     html << %(<span class="twilog-dot" aria-hidden="true">·</span>)
-    html << %(<span class="twilog-quote-date">#{escape(record["date"])}</span>) unless record["date"].to_s.empty?
+    html << %(<span class="twilog-quote-date">#{date_markup(record["date"], record["handle"], "quote")}</span>) unless record["date"].to_s.empty?
     html << "</header>\n"
     text = without_status_urls(record["text"].to_s)
     youtube_ids = []
@@ -1358,15 +1434,38 @@ module TwilogCards
 end
 
 Jekyll::Hooks.register :site, :pre_render do |site|
+  index = {}
+  TwilogCards.reset_link_stats
   site.posts.docs.each do |post|
     next unless post.data["slug"].to_s.match?(/\Atwilog\d{4}\z/)
 
     raw = post.content.to_s
+    url = post.url.to_s
+    raw.each_line do |line|
+      match = TwilogCards::DATE_RE.match(line.strip)
+      next unless match
+
+      text = line.strip.sub(/\A####\s+/, "")
+      iso = format("%04d-%02d-%02d", match[1].to_i, match[2].to_i, match[3].to_i)
+      index[iso] = { "url" => url, "id" => TwilogCards.heading_id(text) }
+    end
     excerpt = TwilogCards.excerpt_text(raw, post.data["title"])
     post.data["twilog_excerpt"] = excerpt
     post.data["excerpt"] = excerpt
     post.data["twilog_index_text"] = TwilogCards.index_text(raw)
   end
+  TwilogCards.day_index = index
+end
+
+Jekyll::Hooks.register :site, :post_render do |_site|
+  stats = TwilogCards.link_stats
+  Jekyll.logger.info(
+    "Twilog day links:",
+    "quote linked=#{stats['quote_linked']} missing=#{stats['quote_missing']} unparsed=#{stats['quote_unparsed']} " \
+    "repost linked=#{stats['repost_linked']} missing=#{stats['repost_missing']} unparsed=#{stats['repost_unparsed']} " \
+    "reply linked=#{stats['reply_linked']} missing=#{stats['reply_missing']} unparsed=#{stats['reply_unparsed']} " \
+    "days=#{TwilogCards.day_index.length}"
+  )
 end
 
 Jekyll::Hooks.register :posts, :pre_render do |post|
