@@ -1212,7 +1212,7 @@ module TwilogCards
       list.each do |entry|
         item = entry.merge("tweet_id" => id.to_s)
         media = item["media_id"].to_s
-        media = thumb_media_id(item["thumbnail"].to_s) if media.empty?
+        media = thumb_media_id(item["thumbnail"].to_s).to_s if media.empty?
         by_media[media] = item unless media.empty? || by_media[media]
         token = thumb_token(item["thumbnail"].to_s)
         by_token[token] = item if token && token.length >= 8 && !by_token[token]
