@@ -745,11 +745,7 @@ $btn-mb: 0.5rem;
     /* fixed the zoom in Safari */
 
     img {
-      transition: transform 0.5s;
-
-      &:hover {
-        transform: scale(1.2);
-      }
+      /* no hover zoom */
     }
   }
 
@@ -890,9 +886,13 @@ $btn-mb: 0.5rem;
       @extend %button;
       @extend %sidebar-links;
       @extend %sidebar-link-hover;
+
+      margin-right: $sb-btn-gap;
     }
 
     .icon-border {
+      display: none;
+
       @extend %no-cursor;
       @include ml-mr(calc(($sb-btn-gap - $btn-border-width) / 2));
 
